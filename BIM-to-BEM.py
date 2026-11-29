@@ -1,4 +1,16 @@
 # BIM-to-BEM.py
+#
+# Table of contents - jump with Ctrl+Shift+O (Go to Symbol) or search for "#  1 ".
+#
+#   1  CONSTANTS AND DATA     tables and fixed values, no logic
+#   2  PURE CALCULATIONS      maths only: no bpy, no IFC entities
+#   3  IFC READING            IfcOpenShell / Bonsai access, no Blender UI
+#   4  BEM READINESS CHECK    exporter requirements and checks (milestone 1)
+#   5  ENERGYPLUS             epJSON writer and simulation run (milestone 4)
+#   6  BLENDER                scene properties, viewport, operators, panels, registration
+#
+# Rule: a section may only use the sections above it, never the ones below.
+# Section 6 is the only place that touches bpy, the scene or the UI.
 
 bl_info = {
     "name": "BIM to BEM",
@@ -23,8 +35,419 @@ from bpy.props import (
     EnumProperty,
 )
 
+
+# =========================================================================== #
+#  1  CONSTANTS AND DATA
+#  Tables and fixed values only - no logic.
+# =========================================================================== #
+
+
 # --------------------------------------------------------------------------- #
-# Deferred imports
+# U-value constants (ISO 6946) and IFC property locations
+# --------------------------------------------------------------------------- #
+
+_UVAL_R_SI = 0.13   # m²K/W — internal surface resistance (ISO 6946)
+_UVAL_R_SE = 0.04   # m²K/W — external surface resistance
+
+_UVAL_PSET = {
+    "Wall":   ("Pset_WallCommon",   "ThermalTransmittance"),
+    "Window": ("Pset_WindowCommon", "ThermalTransmittance"),
+    "Door":   ("Pset_DoorCommon",   "ThermalTransmittance"),
+    "Roof":   ("Pset_SlabCommon",   "ThermalTransmittance"),
+    "Floor":  ("Pset_SlabCommon",   "ThermalTransmittance"),
+}
+
+
+# --------------------------------------------------------------------------- #
+# Orientation
+# --------------------------------------------------------------------------- #
+
+CARDINALS = ("N", "NE", "E", "SE", "S", "SW", "W", "NW")
+
+# Solar-gain weights per cardinal (northern hemisphere, 8-direction).
+# S = most direct sun → 1.0; N = almost none → 0.2.
+# Diagonal directions interpolated between their neighbours.
+# Criticality = Σ(opening_area × weight) / total_floor_area.
+ORIENT_WEIGHTS = {
+    "N":  0.2, "NE": 0.4,
+    "E":  0.6, "SE": 0.8,
+    "S":  1.0, "SW": 0.8,
+    "W":  0.6, "NW": 0.4,
+}
+
+
+# --------------------------------------------------------------------------- #
+# DIN 4108-2 tables
+# --------------------------------------------------------------------------- #
+
+# S1 table: (nutzung, nachtlueftung, bauart) -> (A, B, C)
+_S1 = {
+    'wohn': {
+        'ohne':   {'leicht': (0.071, 0.056, 0.041),
+                   'mittel': (0.080, 0.067, 0.054),
+                   'schwer': (0.087, 0.074, 0.061)},
+        'erhoht': {'leicht': (0.098, 0.088, 0.078),
+                   'mittel': (0.114, 0.103, 0.092),
+                   'schwer': (0.125, 0.113, 0.101)},
+        'hoch':   {'leicht': (0.128, 0.117, 0.105),
+                   'mittel': (0.160, 0.152, 0.143),
+                   'schwer': (0.181, 0.171, 0.160)},
+    },
+    'nichtwohn': {
+        'ohne':   {'leicht': (0.013, 0.007, 0.000),
+                   'mittel': (0.020, 0.013, 0.006),
+                   'schwer': (0.025, 0.018, 0.011)},
+        'erhoht': {'leicht': (0.071, 0.060, 0.048),
+                   'mittel': (0.089, 0.081, 0.072),
+                   'schwer': (0.101, 0.092, 0.083)},
+        'hoch':   {'leicht': (0.090, 0.082, 0.074),
+                   'mittel': (0.135, 0.124, 0.113),
+                   'schwer': (0.170, 0.158, 0.145)},
+    },
+}
+_KLIMA_IDX = {'A': 0, 'B': 1, 'C': 2}
+
+# S2 parameters: nutzung -> (a, b)  where S2 = a - b * f_WG
+_S2_PARAMS = {'wohn': (0.060, 0.231), 'nichtwohn': (0.030, 0.115)}
+
+# S6: bauart -> value when passive cooling is active
+_S6_VALS = {'leicht': 0.02, 'mittel': 0.04, 'schwer': 0.06}
+
+# F_C table (DIN 4108-2 Tab. 7): sonnenschutz_type -> (g≤0.40, g>0.40 dreifach, g>0.40 zweifach)
+_FC_TABLE = {
+    'none':  (1.00, 1.00, 1.00),  # ohne Sonnenschutzvorrichtung
+    '2_1':   (0.65, 0.70, 0.65),  # innen: weiß / hoch reflektierend, geringe Transparenz
+    '2_2':   (0.75, 0.80, 0.75),  # innen: helle Farben / geringe Transparenz
+    '2_3':   (0.90, 0.90, 0.85),  # innen: dunkle Farben / höhere Transparenz
+    '3_1_1': (0.40, 0.35, 0.35),  # außen: Fensterläden / Rollläden ¾ geschlossen
+    '3_1_2': (0.15, 0.10, 0.10),  # außen: Fensterläden / Rollläden geschlossen
+    '3_2_1': (0.30, 0.25, 0.25),  # außen: Jalousie/Raffstore 45° Lamellenstellung
+    '3_2_2': (0.20, 0.15, 0.15),  # außen: Jalousie/Raffstore 10° Lamellenstellung
+    '3_3':   (0.30, 0.25, 0.25),  # außen: Markise, parallel zur Verglasung
+    '3_4':   (0.55, 0.50, 0.50),  # außen: Vordächer / Markisen allgemein
+}
+
+
+# --------------------------------------------------------------------------- #
+# Colour maps
+# --------------------------------------------------------------------------- #
+
+# 11 control points sampled from the viridis colormap (t = 0..1)
+_VIRIDIS = [
+    (0.267, 0.005, 0.329),   # t=0.0  dark purple  <- highest WFR (most critical)
+    (0.282, 0.100, 0.422),   # t=0.1
+    (0.263, 0.196, 0.492),   # t=0.2
+    (0.220, 0.292, 0.532),   # t=0.3
+    (0.177, 0.390, 0.553),   # t=0.4
+    (0.139, 0.488, 0.551),   # t=0.5
+    (0.128, 0.587, 0.526),   # t=0.6
+    (0.219, 0.682, 0.471),   # t=0.7
+    (0.399, 0.763, 0.367),   # t=0.8
+    (0.620, 0.826, 0.226),   # t=0.9
+    (0.993, 0.906, 0.144),   # t=1.0  bright yellow <- lowest non-zero WFR
+]
+
+
+# Distinct colors for the heating-condition colorize mode.
+_COLOR_HEATED     = (0.90, 0.42, 0.05)   # warm orange
+_COLOR_LOW_HEATED = (0.80, 0.70, 0.10)   # amber yellow
+_COLOR_UNHEATED   = (0.15, 0.50, 0.85)   # cool blue
+
+# Per-zone color palettes per condition category.
+_WARM_ZONE_COLORS = [
+    (0.90, 0.42, 0.05),
+    (0.85, 0.20, 0.15),
+    (0.95, 0.70, 0.10),
+    (0.80, 0.55, 0.15),
+    (0.70, 0.30, 0.05),
+    (0.95, 0.45, 0.35),
+    (0.75, 0.15, 0.30),
+    (0.90, 0.60, 0.20),
+]
+_LOW_ZONE_COLORS = [
+    (0.80, 0.70, 0.10),
+    (0.75, 0.62, 0.08),
+    (0.85, 0.75, 0.15),
+    (0.70, 0.58, 0.12),
+]
+_COOL_ZONE_COLORS = [
+    (0.15, 0.50, 0.85),
+    (0.10, 0.65, 0.75),
+    (0.20, 0.35, 0.80),
+    (0.05, 0.55, 0.55),
+    (0.30, 0.60, 0.90),
+    (0.15, 0.45, 0.65),
+    (0.25, 0.75, 0.85),
+    (0.10, 0.30, 0.70),
+]
+
+
+# --------------------------------------------------------------------------- #
+# Tags and names written by the add-on
+# --------------------------------------------------------------------------- #
+
+_BEM_ZONE_TAG = "BIM_to_BEM_auto_zone"
+_BEM_ZONE_COLL = "BEM Zones"
+
+
+# =========================================================================== #
+#  2  PURE CALCULATIONS
+#  Maths only: numbers and lists in, numbers out. No bpy, no IFC entities.
+# =========================================================================== #
+
+
+# --------------------------------------------------------------------------- #
+# Polygon geometry
+# --------------------------------------------------------------------------- #
+
+def _polygon_area(pts):
+    n = len(pts)
+    if n < 3:
+        return 0.0
+    s = 0.0
+    for i in range(n):
+        x1, y1 = pts[i]
+        x2, y2 = pts[(i + 1) % n]
+        s += x1 * y2 - x2 * y1
+    return abs(s) * 0.5
+
+
+def _polygon_centroid_2d(pts):
+    if not pts:
+        return (0.0, 0.0)
+    return (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
+
+
+def _polygon_intersection_area_3d(wall_verts, win_verts, wall_normal, np):
+    """Compute the area of (window polygon ∩ wall polygon) for two coplanar polygons.
+
+    Both vertex arrays must be in the same 3D coordinate frame (space-local).
+    Returns the intersection area in the same square units as the inputs (i.e.
+    project-unit², so caller must still apply unit_scale²), or None on failure.
+
+    Uses Sutherland-Hodgman clipping; works correctly for convex wall polygons
+    (the typical case for rectangular wall boundary surfaces).
+    Non-convex wall polygons are flagged in the returned tuple so the caller
+    can surface a warning — results remain best-effort.
+    Returns (area_or_None, non_convex_warning: bool).
+    """
+    non_convex = False
+    try:
+        n = np.array(wall_normal, dtype=float)
+        n_len = float(np.linalg.norm(n))
+        if n_len < 1e-9:
+            return None, False
+        n /= n_len
+
+        # Build an orthonormal basis (u, v) in the wall plane.
+        ref = np.array([0.0, 0.0, 1.0]) if abs(n[2]) < 0.9 else np.array([1.0, 0.0, 0.0])
+        u = np.cross(n, ref)
+        u /= np.linalg.norm(u)
+        v = np.cross(n, u)
+
+        origin = np.array(wall_verts[0], dtype=float)
+
+        def _to_2d(verts):
+            result = []
+            for p in verts:
+                d = np.array(p, dtype=float) - origin
+                result.append((float(np.dot(d, u)), float(np.dot(d, v))))
+            return result
+
+        wall_2d = _to_2d(wall_verts)
+        win_2d  = _to_2d(win_verts)
+
+        # Convexity check: all cross-products of consecutive edges must have the
+        # same sign for a convex polygon.
+        nw = len(wall_2d)
+        if nw >= 3:
+            signs = []
+            for i in range(nw):
+                ax, ay = wall_2d[(i+1)%nw][0]-wall_2d[i][0], wall_2d[(i+1)%nw][1]-wall_2d[i][1]
+                bx, by = wall_2d[(i+2)%nw][0]-wall_2d[(i+1)%nw][0], wall_2d[(i+2)%nw][1]-wall_2d[(i+1)%nw][1]
+                cross = ax*by - ay*bx
+                if abs(cross) > 1e-10:
+                    signs.append(cross > 0)
+            if signs and not (all(signs) or not any(signs)):
+                non_convex = True
+
+        # Sutherland-Hodgman: clip subject (window) against each edge of clip (wall).
+        def _inside(p, a, b):
+            return (b[0]-a[0])*(p[1]-a[1]) - (b[1]-a[1])*(p[0]-a[0]) >= -1e-12
+
+        def _edge_intersect(p1, p2, a, b):
+            dx1, dy1 = p2[0]-p1[0], p2[1]-p1[1]
+            dxa, dya = b[0]-a[0], b[1]-a[1]
+            denom = dx1*dya - dy1*dxa
+            if abs(denom) < 1e-14:
+                return ((p1[0]+p2[0])*0.5, (p1[1]+p2[1])*0.5)
+            t = ((a[0]-p1[0])*dya - (a[1]-p1[1])*dxa) / denom
+            return (p1[0]+t*dx1, p1[1]+t*dy1)
+
+        clipped = list(win_2d)
+        for i in range(nw):
+            if not clipped:
+                return 0.0, non_convex
+            a, b = wall_2d[i], wall_2d[(i+1) % nw]
+            out_pts = []
+            nc = len(clipped)
+            for j in range(nc):
+                c, d = clipped[j], clipped[(j+1) % nc]
+                c_in, d_in = _inside(c, a, b), _inside(d, a, b)
+                if c_in:
+                    out_pts.append(c)
+                if c_in != d_in:
+                    out_pts.append(_edge_intersect(c, d, a, b))
+            clipped = out_pts
+
+        return (_polygon_area(clipped) if len(clipped) >= 3 else 0.0), non_convex
+    except Exception:
+        return None, False
+
+
+def _orientation(normal_local, centroid_local, center_local, space_rot, tn_offset, np):
+    nlx, nly = float(normal_local[0]), float(normal_local[1])
+    if math.hypot(nlx, nly) < 1e-6:
+        return None, None
+    out_x = float(centroid_local[0] - center_local[0])
+    out_y = float(centroid_local[1] - center_local[1])
+    n = np.array(normal_local, dtype=float)
+    if (nlx * out_x + nly * out_y) < 0.0:
+        n = -n
+    g = space_rot @ n[:3]
+    gx, gy = float(g[0]), float(g[1])
+    if math.hypot(gx, gy) < 1e-9:
+        return None, None
+    proj_az = math.degrees(math.atan2(gx, gy))
+    az = (proj_az - tn_offset) % 360.0
+    idx = int((az + 22.5) // 45.0) % 8
+    return az, CARDINALS[idx]
+
+
+def _outward_normal(normal_local, centroid, space_center, np_mod):
+    """Return normal pointing away from the space interior."""
+    n = np_mod.array(normal_local, dtype=float)
+    nlen = float(np_mod.linalg.norm(n))
+    if nlen < 1e-10:
+        return n
+    n = n / nlen
+    if space_center is not None:
+        to_face = np_mod.array(centroid, dtype=float) - np_mod.array(space_center, dtype=float)
+        if float(np_mod.dot(n, to_face)) < 0.0:
+            n = -n
+    return n
+
+
+def _compute_wall_offset(normal, centroid, space_ctr, world_xf, offset_m, np_mod):
+    """Return an (dx, dy, dz) offset tuple in world metres for wall-slab extrusion.
+
+    Ensures the normal points *outward* from the space interior before
+    rotating it from space-local to world frame.  Returns None when the
+    normal vector is degenerate.
+
+    Used by:
+      Stage EXT – full wall thickness T   for exterior walls.
+      Stage 2   – half wall thickness T/2 for cross-zone internal walls.
+    """
+    n = np_mod.array(normal[:3], dtype=float)
+    nlen = float(np_mod.linalg.norm(n))
+    if nlen < 1e-9:
+        return None
+    n /= nlen
+    # Flip if the normal points toward the space interior rather than away.
+    if space_ctr is not None:
+        to_face = np_mod.array(centroid[:3]) - space_ctr[:3]
+        if float(np_mod.dot(n, to_face)) < 0.0:
+            n = -n
+    # Rotate from space-local frame to world frame.
+    if world_xf is not None:
+        rot_n = world_xf[:3, :3] @ n
+        rlen = float(np_mod.linalg.norm(rot_n))
+        if rlen > 1e-9:
+            n = rot_n / rlen
+    return (float(n[0]) * offset_m,
+            float(n[1]) * offset_m,
+            float(n[2]) * offset_m)
+
+
+# --------------------------------------------------------------------------- #
+# DIN 4108-2 S_zul components
+# --------------------------------------------------------------------------- #
+
+def _din_s2(f_wg, nutzung):
+    a, b = _S2_PARAMS.get(nutzung, (0.060, 0.231))
+    return a - b * f_wg
+
+
+def _din_s3(g_value):
+    return 0.03 if g_value <= 0.40 else 0.0
+
+
+def _din_s4(f_neig):
+    return -0.035 * f_neig
+
+
+def _din_s5(f_nord):
+    return 0.10 * f_nord
+
+
+# --------------------------------------------------------------------------- #
+# Colour scales and labels
+# --------------------------------------------------------------------------- #
+
+def _u_color(u_val, u_min, u_max):
+    """Viridis: bright yellow (low U, good insulation) → dark purple (high U, poor)."""
+    t = (u_val - u_min) / max(u_max - u_min, 1e-6)
+    return _viridis_color(1.0 - max(0.0, min(1.0, t)))
+
+
+def _viridis_color(t):
+    """Linearly interpolate the viridis colormap. t ∈ [0, 1]."""
+    t = max(0.0, min(1.0, t))
+    n = len(_VIRIDIS) - 1
+    fi = t * n
+    lo, hi = int(fi), min(int(fi) + 1, n)
+    f = fi - lo
+    r = _VIRIDIS[lo][0] + f * (_VIRIDIS[hi][0] - _VIRIDIS[lo][0])
+    g = _VIRIDIS[lo][1] + f * (_VIRIDIS[hi][1] - _VIRIDIS[lo][1])
+    b = _VIRIDIS[lo][2] + f * (_VIRIDIS[hi][2] - _VIRIDIS[lo][2])
+    return (r, g, b)
+
+
+def _wfr_to_color(wfr_pct):
+    """Map WFR percentage to RGB.
+    0%  → neutral grey.
+    >0% → viridis inverted in 5% steps (higher WFR = darker / more purple).
+    Steps cap at 50%+."""
+    if wfr_pct <= 0.0:
+        return (0.55, 0.55, 0.55)
+    step = min(int(wfr_pct / 5.0), 10)   # 1..10 for 5%..50%+
+    t = 1.0 - step / 10.0                 # invert: step 10 → t=0 (dark)
+    return _viridis_color(t)
+
+
+def _zone_color(idx, condition):
+    if condition == "low_heated":
+        palette = _LOW_ZONE_COLORS
+    elif condition == "unheated":
+        palette = _COOL_ZONE_COLORS
+    else:
+        palette = _WARM_ZONE_COLORS
+    return palette[idx % len(palette)]
+
+
+def _cond_label(condition):
+    return {"heated": "beheizt", "low_heated": "niedrig beheizt", "unheated": "unbeheizt"}.get(condition, condition)
+
+
+# =========================================================================== #
+#  3  IFC READING
+#  Access to the IFC model via IfcOpenShell / Bonsai. No Blender UI or scene settings.
+# =========================================================================== #
+
+
+# --------------------------------------------------------------------------- #
+# Library access (deferred imports)
 # --------------------------------------------------------------------------- #
 
 def _get_ifc_tools():
@@ -34,29 +457,6 @@ def _get_ifc_tools():
         return tool, ue
     except Exception:
         return None, None
-
-
-def _set_view3d_shading(shd, shading_type, color_type):
-    """Set viewport shading type and solid colour mode.
-
-    Bonsai subscribes (bpy.msgbus) to every write of ``shading.type`` and,
-    when the type is SOLID, resets ``color_type`` to MATERIAL in a deferred
-    callback — even if the written value was unchanged.  So only write the
-    type when it really changes, and in that case re-apply the colour mode
-    after Bonsai's callback has run.
-    """
-    if shd.type != shading_type:
-        shd.type = shading_type
-
-        def _reapply():
-            try:
-                shd.color_type = color_type
-            except Exception:
-                pass   # viewport closed in the meantime
-            return None   # one-shot timer
-
-        bpy.app.timers.register(_reapply, first_interval=0.1)
-    shd.color_type = color_type
 
 
 def _get_geom_tools():
@@ -69,7 +469,7 @@ def _get_geom_tools():
 
 
 # --------------------------------------------------------------------------- #
-# Unit helpers
+# Units
 # --------------------------------------------------------------------------- #
 
 def _get_unit_scale(model):
@@ -117,7 +517,7 @@ def _find_quantity(element, ue, names):
 
 
 # --------------------------------------------------------------------------- #
-# Element / boundary helpers
+# Elements and boundaries
 # --------------------------------------------------------------------------- #
 
 def _is_external_wall(wall, ue):
@@ -315,20 +715,8 @@ def _opening_quantity_area(el, ue, scale=1.0):
 
 
 # --------------------------------------------------------------------------- #
-# U-value helpers
+# U-values from IFC data
 # --------------------------------------------------------------------------- #
-
-_UVAL_R_SI = 0.13   # m²K/W — internal surface resistance (ISO 6946)
-_UVAL_R_SE = 0.04   # m²K/W — external surface resistance
-
-_UVAL_PSET = {
-    "Wall":   ("Pset_WallCommon",   "ThermalTransmittance"),
-    "Window": ("Pset_WindowCommon", "ThermalTransmittance"),
-    "Door":   ("Pset_DoorCommon",   "ThermalTransmittance"),
-    "Roof":   ("Pset_SlabCommon",   "ThermalTransmittance"),
-    "Floor":  ("Pset_SlabCommon",   "ThermalTransmittance"),
-}
-
 
 def _classify_element_kind(el, rel=None):
     """Return 'Wall', 'Window', 'Door', 'Roof', 'Floor', or None."""
@@ -425,11 +813,9 @@ def _u_from_layers(el, ue, unit_scale):
     return 1.0 / R if R > _UVAL_R_SI + _UVAL_R_SE else None
 
 
-def _u_color(u_val, u_min, u_max):
-    """Viridis: bright yellow (low U, good insulation) → dark purple (high U, poor)."""
-    t = (u_val - u_min) / max(u_max - u_min, 1e-6)
-    return _viridis_color(1.0 - max(0.0, min(1.0, t)))
-
+# --------------------------------------------------------------------------- #
+# Spaces and storeys
+# --------------------------------------------------------------------------- #
 
 def _get_space_usage_type(entity):
     for rel in (getattr(entity, "IsTypedBy", None) or []):
@@ -444,112 +830,29 @@ def _get_space_usage_type(entity):
     return ""
 
 
-# --------------------------------------------------------------------------- #
-# OWR colormap (viridis, inverted: higher WFR -> darker / more purple)
-# --------------------------------------------------------------------------- #
+def _get_storey(entity):
+    """Return the Name of the IfcBuildingStorey containing this space, or ''.
 
-# 11 control points sampled from the viridis colormap (t = 0..1)
-_VIRIDIS = [
-    (0.267, 0.005, 0.329),   # t=0.0  dark purple  <- highest WFR (most critical)
-    (0.282, 0.100, 0.422),   # t=0.1
-    (0.263, 0.196, 0.492),   # t=0.2
-    (0.220, 0.292, 0.532),   # t=0.3
-    (0.177, 0.390, 0.553),   # t=0.4
-    (0.139, 0.488, 0.551),   # t=0.5
-    (0.128, 0.587, 0.526),   # t=0.6
-    (0.219, 0.682, 0.471),   # t=0.7
-    (0.399, 0.763, 0.367),   # t=0.8
-    (0.620, 0.826, 0.226),   # t=0.9
-    (0.993, 0.906, 0.144),   # t=1.0  bright yellow <- lowest non-zero WFR
-]
-
-
-def _viridis_color(t):
-    """Linearly interpolate the viridis colormap. t ∈ [0, 1]."""
-    t = max(0.0, min(1.0, t))
-    n = len(_VIRIDIS) - 1
-    fi = t * n
-    lo, hi = int(fi), min(int(fi) + 1, n)
-    f = fi - lo
-    r = _VIRIDIS[lo][0] + f * (_VIRIDIS[hi][0] - _VIRIDIS[lo][0])
-    g = _VIRIDIS[lo][1] + f * (_VIRIDIS[hi][1] - _VIRIDIS[lo][1])
-    b = _VIRIDIS[lo][2] + f * (_VIRIDIS[hi][2] - _VIRIDIS[lo][2])
-    return (r, g, b)
-
-
-def _wfr_to_color(wfr_pct):
-    """Map WFR percentage to RGB.
-    0%  → neutral grey.
-    >0% → viridis inverted in 5% steps (higher WFR = darker / more purple).
-    Steps cap at 50%+."""
-    if wfr_pct <= 0.0:
-        return (0.55, 0.55, 0.55)
-    step = min(int(wfr_pct / 5.0), 10)   # 1..10 for 5%..50%+
-    t = 1.0 - step / 10.0                 # invert: step 10 → t=0 (dark)
-    return _viridis_color(t)
+    Checks both relationship types used in IFC files:
+    - IfcRelContainedInSpatialStructure (ContainedInStructure) — IFC4 elements
+    - IfcRelAggregates (Decomposes) — how most IFC2x3/4 files nest spaces
+    """
+    try:
+        for rel in (getattr(entity, "ContainedInStructure", None) or []):
+            container = getattr(rel, "RelatingStructure", None)
+            if container is not None and container.is_a("IfcBuildingStorey"):
+                return getattr(container, "Name", None) or ""
+        for rel in (getattr(entity, "Decomposes", None) or []):
+            container = getattr(rel, "RelatingObject", None)
+            if container is not None and container.is_a("IfcBuildingStorey"):
+                return getattr(container, "Name", None) or ""
+    except Exception:
+        pass
+    return ""
 
 
 # --------------------------------------------------------------------------- #
-# Material-slot override helpers (non-destructive: only changes link level)
-# --------------------------------------------------------------------------- #
-
-_VIZ_SLOT_KEY = "bim_bem_viz_slot"
-_bim_bem_backup = {}
-_bim_bem_shading = {}
-_bim_bem_hidden = set()   # names of objects hidden by zone visualization
-
-
-def _apply_mat_override(obj, mat):
-    if not obj.material_slots:
-        obj.data.materials.append(None)
-        obj.material_slots[0].link = 'OBJECT'
-        obj.material_slots[0].material = mat
-        obj[_VIZ_SLOT_KEY] = "added"
-    else:
-        obj[_VIZ_SLOT_KEY] = obj.material_slots[0].link
-        obj.material_slots[0].link = 'OBJECT'
-        obj.material_slots[0].material = mat
-
-
-def _restore_mat_override(obj):
-    marker = obj.get(_VIZ_SLOT_KEY)
-    if marker is None:
-        return
-    if marker == "added":
-        obj.material_slots[0].link = 'DATA'
-    else:
-        obj.material_slots[0].link = marker
-    del obj[_VIZ_SLOT_KEY]
-
-
-def _make_bim_material(name, rgb, alpha, opaque):
-    mat = bpy.data.materials.get(name) or bpy.data.materials.new(name)
-    mat.use_nodes = True
-    nodes = mat.node_tree.nodes
-    links = mat.node_tree.links
-
-    if opaque:
-        nodes.clear()
-        emit = nodes.new("ShaderNodeEmission")
-        out  = nodes.new("ShaderNodeOutputMaterial")
-        links.new(emit.outputs["Emission"], out.inputs["Surface"])
-        emit.inputs["Color"].default_value    = (rgb[0], rgb[1], rgb[2], 1.0)
-        emit.inputs["Strength"].default_value = 1.0
-        mat.blend_method = 'OPAQUE'
-    else:
-        nodes.clear()
-        bsdf = nodes.new("ShaderNodeBsdfPrincipled")
-        out  = nodes.new("ShaderNodeOutputMaterial")
-        links.new(bsdf.outputs["BSDF"], out.inputs["Surface"])
-        bsdf.inputs["Base Color"].default_value = (rgb[0], rgb[1], rgb[2], 1.0)
-        bsdf.inputs["Alpha"].default_value = alpha
-        bsdf.inputs["Roughness"].default_value = 0.85
-        mat.blend_method = 'BLEND'
-    return mat
-
-
-# --------------------------------------------------------------------------- #
-# Geometry: boundary surface area + centroid + normal (space-local frame)
+# Boundary geometry (space-local frame)
 # --------------------------------------------------------------------------- #
 
 def _boundary_plane(rel):
@@ -597,111 +900,6 @@ def _curve_points_2d(curve):
     return pts
 
 
-def _polygon_area(pts):
-    n = len(pts)
-    if n < 3:
-        return 0.0
-    s = 0.0
-    for i in range(n):
-        x1, y1 = pts[i]
-        x2, y2 = pts[(i + 1) % n]
-        s += x1 * y2 - x2 * y1
-    return abs(s) * 0.5
-
-
-def _polygon_centroid_2d(pts):
-    if not pts:
-        return (0.0, 0.0)
-    return (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
-
-
-def _polygon_intersection_area_3d(wall_verts, win_verts, wall_normal, np):
-    """Compute the area of (window polygon ∩ wall polygon) for two coplanar polygons.
-
-    Both vertex arrays must be in the same 3D coordinate frame (space-local).
-    Returns the intersection area in the same square units as the inputs (i.e.
-    project-unit², so caller must still apply unit_scale²), or None on failure.
-
-    Uses Sutherland-Hodgman clipping; works correctly for convex wall polygons
-    (the typical case for rectangular wall boundary surfaces).
-    Non-convex wall polygons are flagged in the returned tuple so the caller
-    can surface a warning — results remain best-effort.
-    Returns (area_or_None, non_convex_warning: bool).
-    """
-    non_convex = False
-    try:
-        n = np.array(wall_normal, dtype=float)
-        n_len = float(np.linalg.norm(n))
-        if n_len < 1e-9:
-            return None, False
-        n /= n_len
-
-        # Build an orthonormal basis (u, v) in the wall plane.
-        ref = np.array([0.0, 0.0, 1.0]) if abs(n[2]) < 0.9 else np.array([1.0, 0.0, 0.0])
-        u = np.cross(n, ref)
-        u /= np.linalg.norm(u)
-        v = np.cross(n, u)
-
-        origin = np.array(wall_verts[0], dtype=float)
-
-        def _to_2d(verts):
-            result = []
-            for p in verts:
-                d = np.array(p, dtype=float) - origin
-                result.append((float(np.dot(d, u)), float(np.dot(d, v))))
-            return result
-
-        wall_2d = _to_2d(wall_verts)
-        win_2d  = _to_2d(win_verts)
-
-        # Convexity check: all cross-products of consecutive edges must have the
-        # same sign for a convex polygon.
-        nw = len(wall_2d)
-        if nw >= 3:
-            signs = []
-            for i in range(nw):
-                ax, ay = wall_2d[(i+1)%nw][0]-wall_2d[i][0], wall_2d[(i+1)%nw][1]-wall_2d[i][1]
-                bx, by = wall_2d[(i+2)%nw][0]-wall_2d[(i+1)%nw][0], wall_2d[(i+2)%nw][1]-wall_2d[(i+1)%nw][1]
-                cross = ax*by - ay*bx
-                if abs(cross) > 1e-10:
-                    signs.append(cross > 0)
-            if signs and not (all(signs) or not any(signs)):
-                non_convex = True
-
-        # Sutherland-Hodgman: clip subject (window) against each edge of clip (wall).
-        def _inside(p, a, b):
-            return (b[0]-a[0])*(p[1]-a[1]) - (b[1]-a[1])*(p[0]-a[0]) >= -1e-12
-
-        def _edge_intersect(p1, p2, a, b):
-            dx1, dy1 = p2[0]-p1[0], p2[1]-p1[1]
-            dxa, dya = b[0]-a[0], b[1]-a[1]
-            denom = dx1*dya - dy1*dxa
-            if abs(denom) < 1e-14:
-                return ((p1[0]+p2[0])*0.5, (p1[1]+p2[1])*0.5)
-            t = ((a[0]-p1[0])*dya - (a[1]-p1[1])*dxa) / denom
-            return (p1[0]+t*dx1, p1[1]+t*dy1)
-
-        clipped = list(win_2d)
-        for i in range(nw):
-            if not clipped:
-                return 0.0, non_convex
-            a, b = wall_2d[i], wall_2d[(i+1) % nw]
-            out_pts = []
-            nc = len(clipped)
-            for j in range(nc):
-                c, d = clipped[j], clipped[(j+1) % nc]
-                c_in, d_in = _inside(c, a, b), _inside(d, a, b)
-                if c_in:
-                    out_pts.append(c)
-                if c_in != d_in:
-                    out_pts.append(_edge_intersect(c, d, a, b))
-            clipped = out_pts
-
-        return (_polygon_area(clipped) if len(clipped) >= 3 else 0.0), non_convex
-    except Exception:
-        return None, False
-
-
 def _boundary_geometry(rel, np, placement, scale=1.0):
     plane, outer = _boundary_plane(rel)
     if plane is None or outer is None:
@@ -732,22 +930,8 @@ def _boundary_geometry(rel, np, placement, scale=1.0):
 
 
 # --------------------------------------------------------------------------- #
-# Orientation: surface normal -> compass azimuth + cardinal
+# True north
 # --------------------------------------------------------------------------- #
-
-CARDINALS = ("N", "NE", "E", "SE", "S", "SW", "W", "NW")
-
-# Solar-gain weights per cardinal (northern hemisphere, 8-direction).
-# S = most direct sun → 1.0; N = almost none → 0.2.
-# Diagonal directions interpolated between their neighbours.
-# Criticality = Σ(opening_area × weight) / total_floor_area.
-ORIENT_WEIGHTS = {
-    "N":  0.2, "NE": 0.4,
-    "E":  0.6, "SE": 0.8,
-    "S":  1.0, "SW": 0.8,
-    "W":  0.6, "NW": 0.4,
-}
-
 
 def _true_north_offset_deg(model):
     try:
@@ -761,25 +945,6 @@ def _true_north_offset_deg(model):
     except Exception:
         pass
     return 0.0
-
-
-def _orientation(normal_local, centroid_local, center_local, space_rot, tn_offset, np):
-    nlx, nly = float(normal_local[0]), float(normal_local[1])
-    if math.hypot(nlx, nly) < 1e-6:
-        return None, None
-    out_x = float(centroid_local[0] - center_local[0])
-    out_y = float(centroid_local[1] - center_local[1])
-    n = np.array(normal_local, dtype=float)
-    if (nlx * out_x + nly * out_y) < 0.0:
-        n = -n
-    g = space_rot @ n[:3]
-    gx, gy = float(g[0]), float(g[1])
-    if math.hypot(gx, gy) < 1e-9:
-        return None, None
-    proj_az = math.degrees(math.atan2(gx, gy))
-    az = (proj_az - tn_offset) % 360.0
-    idx = int((az + 22.5) // 45.0) % 8
-    return az, CARDINALS[idx]
 
 
 # --------------------------------------------------------------------------- #
@@ -1135,153 +1300,164 @@ def query_space(space, model, ue):
 
 
 # --------------------------------------------------------------------------- #
-# DIN 4108-2 S_zul calculation
+# Zones and walls
 # --------------------------------------------------------------------------- #
 
-# S1 table: (nutzung, nachtlueftung, bauart) -> (A, B, C)
-_S1 = {
-    'wohn': {
-        'ohne':   {'leicht': (0.071, 0.056, 0.041),
-                   'mittel': (0.080, 0.067, 0.054),
-                   'schwer': (0.087, 0.074, 0.061)},
-        'erhoht': {'leicht': (0.098, 0.088, 0.078),
-                   'mittel': (0.114, 0.103, 0.092),
-                   'schwer': (0.125, 0.113, 0.101)},
-        'hoch':   {'leicht': (0.128, 0.117, 0.105),
-                   'mittel': (0.160, 0.152, 0.143),
-                   'schwer': (0.181, 0.171, 0.160)},
-    },
-    'nichtwohn': {
-        'ohne':   {'leicht': (0.013, 0.007, 0.000),
-                   'mittel': (0.020, 0.013, 0.006),
-                   'schwer': (0.025, 0.018, 0.011)},
-        'erhoht': {'leicht': (0.071, 0.060, 0.048),
-                   'mittel': (0.089, 0.081, 0.072),
-                   'schwer': (0.101, 0.092, 0.083)},
-        'hoch':   {'leicht': (0.090, 0.082, 0.074),
-                   'mittel': (0.135, 0.124, 0.113),
-                   'schwer': (0.170, 0.158, 0.145)},
-    },
-}
-_KLIMA_IDX = {'A': 0, 'B': 1, 'C': 2}
+def _get_wall_thickness(wall, ue, unit_scale=1.0, wall_obj=None):
+    """Return wall thickness in metres, or None if not found.
 
-# S2 parameters: nutzung -> (a, b)  where S2 = a - b * f_WG
-_S2_PARAMS = {'wohn': (0.060, 0.231), 'nichtwohn': (0.030, 0.115)}
-
-# S6: bauart -> value when passive cooling is active
-_S6_VALS = {'leicht': 0.02, 'mittel': 0.04, 'schwer': 0.06}
-
-# F_C table (DIN 4108-2 Tab. 7): sonnenschutz_type -> (g≤0.40, g>0.40 dreifach, g>0.40 zweifach)
-_FC_TABLE = {
-    'none':  (1.00, 1.00, 1.00),  # ohne Sonnenschutzvorrichtung
-    '2_1':   (0.65, 0.70, 0.65),  # innen: weiß / hoch reflektierend, geringe Transparenz
-    '2_2':   (0.75, 0.80, 0.75),  # innen: helle Farben / geringe Transparenz
-    '2_3':   (0.90, 0.90, 0.85),  # innen: dunkle Farben / höhere Transparenz
-    '3_1_1': (0.40, 0.35, 0.35),  # außen: Fensterläden / Rollläden ¾ geschlossen
-    '3_1_2': (0.15, 0.10, 0.10),  # außen: Fensterläden / Rollläden geschlossen
-    '3_2_1': (0.30, 0.25, 0.25),  # außen: Jalousie/Raffstore 45° Lamellenstellung
-    '3_2_2': (0.20, 0.15, 0.15),  # außen: Jalousie/Raffstore 10° Lamellenstellung
-    '3_3':   (0.30, 0.25, 0.25),  # außen: Markise, parallel zur Verglasung
-    '3_4':   (0.55, 0.50, 0.50),  # außen: Vordächer / Markisen allgemein
-}
-
-
-def _get_fc(scene):
-    """Look up F_C from the DIN 4108-2 table given current project settings."""
-    vals = _FC_TABLE.get(scene.bim_project_sonnenschutz, (1.0, 1.0, 1.0))
-    if scene.bim_project_g_value <= 0.40:
-        return vals[0]
-    return vals[1] if scene.bim_project_verglasung == 'dreifach' else vals[2]
-
-
-def _effective_frame_fraction(item, scene):
-    if scene.bim_project_frame_override:
-        return scene.bim_project_frame_fraction / 100.0
-    return item.frame_fraction
-
-
-def _s_vorh(item, scene):
-    """S_vorh = WFR × (1 - frame_fraction) × g × F_C."""
-    if not item.has_wfr or item.net_floor_area <= 0:
-        return None
-    glass = 1.0 - _effective_frame_fraction(item, scene)
-    return item.wfr * glass * scene.bim_project_g_value * _get_fc(scene)
-
-
-def _din_s1(scene):
+    Lookup order:
+    1. IFC quantity sets (Qto_WallBaseQuantities Width / Thickness).
+    2. Pset_WallCommon.Thickness.
+    3. Blender bounding-box fallback: smallest dimension of *wall_obj*
+       (typical for walls modelled as flat extrusions where the thin edge
+       is the thickness, 5 cm – 1 m sanity range).
+    """
+    qtos = ue.get_psets(wall, qtos_only=True) or {}
+    for qset in qtos.values():
+        for name in ("Width", "Thickness"):
+            val = qset.get(name)
+            if isinstance(val, (int, float)) and not isinstance(val, bool) and val > 0:
+                return float(val) * unit_scale
     try:
-        idx = _KLIMA_IDX[scene.bim_project_klimaregion]
-        return _S1[scene.bim_project_nutzung][scene.bim_project_nachtlueftung][scene.bim_project_bauart][idx]
-    except (KeyError, IndexError):
-        return 0.0
+        pset = ue.get_pset(wall, "Pset_WallCommon") or {}
+        val = pset.get("Thickness")
+        if isinstance(val, (int, float)) and not isinstance(val, bool) and val > 0:
+            return float(val) * unit_scale
+    except Exception:
+        pass
+    # Fallback: smallest Blender object dimension (in Blender world metres).
+    if wall_obj is not None and wall_obj.type == 'MESH':
+        try:
+            dims = sorted(d for d in wall_obj.dimensions if d > 0.001)
+            if dims and 0.05 <= dims[0] <= 1.0:
+                return float(dims[0])
+        except Exception:
+            pass
+    return None
 
 
-def _din_s2(f_wg, nutzung):
-    a, b = _S2_PARAMS.get(nutzung, (0.060, 0.231))
-    return a - b * f_wg
+def _check_zone_connectivity(model, zone_groups):
+    """Superseded: connectivity is now resolved in _build_zone_groups.
+
+    Each zone_group entry is already a single connected component, so this
+    function always returns an empty list and is kept only for API compatibility.
+    """
+    return []
 
 
-def _din_s3(g_value):
-    return 0.03 if g_value <= 0.40 else 0.0
+def _remove_existing_bem_zones(model):
+    """Delete any IfcZone entities previously created by this tool."""
+    for zone in list(model.by_type("IfcZone")):
+        if (getattr(zone, "Description", None) or "") == _BEM_ZONE_TAG:
+            for rel in list(model.by_type("IfcRelAssignsToGroup")):
+                if getattr(rel, "RelatingGroup", None) == zone:
+                    model.remove(rel)
+            model.remove(zone)
 
 
-def _din_s4(f_neig):
-    return -0.035 * f_neig
+# =========================================================================== #
+#  4  BEM READINESS CHECK
+#  Requirements of the exporters and the checks built from them (milestone 1).
+# =========================================================================== #
+
+# (nothing here yet)
 
 
-def _din_s5(f_nord):
-    return 0.10 * f_nord
+# =========================================================================== #
+#  5  ENERGYPLUS
+#  epJSON writer, simulation run and result reading (milestone 4).
+# =========================================================================== #
+
+# (nothing here yet)
 
 
-def _din_s6(scene):
-    return _S6_VALS.get(scene.bim_project_bauart, 0.0) if scene.bim_project_passive_kuehlung else 0.0
+# =========================================================================== #
+#  6  BLENDER
+#  Scene properties, viewport, operators, panels and registration.
+# =========================================================================== #
 
 
-def _din_szul_components(scene, f_wg, f_neig=0.0, f_nord=0.0):
-    """Return (s1, s2, s3, s4, s5, s6, s_zul).
-    f_neig and f_nord are per-space values computed from IFC data;
-    f_neig defaults to 0.0 (vertical windows assumed)."""
-    s1 = _din_s1(scene)
-    s2 = _din_s2(f_wg, scene.bim_project_nutzung)
-    s3 = _din_s3(scene.bim_project_g_value)
-    s4 = _din_s4(f_neig)
-    s5 = _din_s5(f_nord)
-    s6 = _din_s6(scene)
-    return s1, s2, s3, s4, s5, s6, s1 + s2 + s3 + s4 + s5 + s6
+# --------------------------------------------------------------------------- #
+# Viewport shading and colour state
+# --------------------------------------------------------------------------- #
+
+def _set_view3d_shading(shd, shading_type, color_type):
+    """Set viewport shading type and solid colour mode.
+
+    Bonsai subscribes (bpy.msgbus) to every write of ``shading.type`` and,
+    when the type is SOLID, resets ``color_type`` to MATERIAL in a deferred
+    callback — even if the written value was unchanged.  So only write the
+    type when it really changes, and in that case re-apply the colour mode
+    after Bonsai's callback has run.
+    """
+    if shd.type != shading_type:
+        shd.type = shading_type
+
+        def _reapply():
+            try:
+                shd.color_type = color_type
+            except Exception:
+                pass   # viewport closed in the meantime
+            return None   # one-shot timer
+
+        bpy.app.timers.register(_reapply, first_interval=0.1)
+    shd.color_type = color_type
 
 
-def _space_f_nord(item):
-    """Fraction of total opening area facing north (DIN 4108-2 f_nord proxy).
-    Uses the N, NE and NW cardinal bins (8-direction scheme)."""
-    if item.total_opening_area <= 0.0:
-        return 0.0
-    north_area = sum(
-        o.opening_area for o in item.orient if o.cardinal in ('N', 'NE', 'NW')
-    )
-    return north_area / item.total_opening_area
+_VIZ_SLOT_KEY = "bim_bem_viz_slot"
+_bim_bem_backup = {}
+_bim_bem_shading = {}
+_bim_bem_hidden = set()   # names of objects hidden by zone visualization
 
 
-def _space_szul(item, scene):
-    """Compute S_zul for a single space given current project settings."""
-    if not item.has_wfr:
-        return None
-    _, _, _, _, _, _, szul = _din_szul_components(
-        scene, item.wfr, f_neig=0.0, f_nord=_space_f_nord(item)
-    )
-    return szul
+def _apply_mat_override(obj, mat):
+    if not obj.material_slots:
+        obj.data.materials.append(None)
+        obj.material_slots[0].link = 'OBJECT'
+        obj.material_slots[0].material = mat
+        obj[_VIZ_SLOT_KEY] = "added"
+    else:
+        obj[_VIZ_SLOT_KEY] = obj.material_slots[0].link
+        obj.material_slots[0].link = 'OBJECT'
+        obj.material_slots[0].material = mat
 
 
-def _space_condition(item, scene):
-    """Return 'heated', 'low_heated', or 'unheated' for the space's group."""
-    key = _item_group_key(item, scene)
-    for f in _active_filters(scene):
-        if f.name == key:
-            return f.condition if f.condition in ("heated", "low_heated", "unheated") else "heated"
-    return "heated"
+def _restore_mat_override(obj):
+    marker = obj.get(_VIZ_SLOT_KEY)
+    if marker is None:
+        return
+    if marker == "added":
+        obj.material_slots[0].link = 'DATA'
+    else:
+        obj.material_slots[0].link = marker
+    del obj[_VIZ_SLOT_KEY]
 
 
-def _is_space_heated(item, scene):
-    return _space_condition(item, scene) == "heated"
+def _make_bim_material(name, rgb, alpha, opaque):
+    mat = bpy.data.materials.get(name) or bpy.data.materials.new(name)
+    mat.use_nodes = True
+    nodes = mat.node_tree.nodes
+    links = mat.node_tree.links
+
+    if opaque:
+        nodes.clear()
+        emit = nodes.new("ShaderNodeEmission")
+        out  = nodes.new("ShaderNodeOutputMaterial")
+        links.new(emit.outputs["Emission"], out.inputs["Surface"])
+        emit.inputs["Color"].default_value    = (rgb[0], rgb[1], rgb[2], 1.0)
+        emit.inputs["Strength"].default_value = 1.0
+        mat.blend_method = 'OPAQUE'
+    else:
+        nodes.clear()
+        bsdf = nodes.new("ShaderNodeBsdfPrincipled")
+        out  = nodes.new("ShaderNodeOutputMaterial")
+        links.new(bsdf.outputs["BSDF"], out.inputs["Surface"])
+        bsdf.inputs["Base Color"].default_value = (rgb[0], rgb[1], rgb[2], 1.0)
+        bsdf.inputs["Alpha"].default_value = alpha
+        bsdf.inputs["Roughness"].default_value = 0.85
+        mat.blend_method = 'BLEND'
+    return mat
 
 
 # --------------------------------------------------------------------------- #
@@ -1434,6 +1610,91 @@ def _store_result(item, res):
     item.has_result = True
 
 
+# --------------------------------------------------------------------------- #
+# Scene settings -> calculations
+# --------------------------------------------------------------------------- #
+
+def _get_fc(scene):
+    """Look up F_C from the DIN 4108-2 table given current project settings."""
+    vals = _FC_TABLE.get(scene.bim_project_sonnenschutz, (1.0, 1.0, 1.0))
+    if scene.bim_project_g_value <= 0.40:
+        return vals[0]
+    return vals[1] if scene.bim_project_verglasung == 'dreifach' else vals[2]
+
+
+def _effective_frame_fraction(item, scene):
+    if scene.bim_project_frame_override:
+        return scene.bim_project_frame_fraction / 100.0
+    return item.frame_fraction
+
+
+def _s_vorh(item, scene):
+    """S_vorh = WFR × (1 - frame_fraction) × g × F_C."""
+    if not item.has_wfr or item.net_floor_area <= 0:
+        return None
+    glass = 1.0 - _effective_frame_fraction(item, scene)
+    return item.wfr * glass * scene.bim_project_g_value * _get_fc(scene)
+
+
+def _din_s1(scene):
+    try:
+        idx = _KLIMA_IDX[scene.bim_project_klimaregion]
+        return _S1[scene.bim_project_nutzung][scene.bim_project_nachtlueftung][scene.bim_project_bauart][idx]
+    except (KeyError, IndexError):
+        return 0.0
+
+
+def _din_s6(scene):
+    return _S6_VALS.get(scene.bim_project_bauart, 0.0) if scene.bim_project_passive_kuehlung else 0.0
+
+
+def _din_szul_components(scene, f_wg, f_neig=0.0, f_nord=0.0):
+    """Return (s1, s2, s3, s4, s5, s6, s_zul).
+    f_neig and f_nord are per-space values computed from IFC data;
+    f_neig defaults to 0.0 (vertical windows assumed)."""
+    s1 = _din_s1(scene)
+    s2 = _din_s2(f_wg, scene.bim_project_nutzung)
+    s3 = _din_s3(scene.bim_project_g_value)
+    s4 = _din_s4(f_neig)
+    s5 = _din_s5(f_nord)
+    s6 = _din_s6(scene)
+    return s1, s2, s3, s4, s5, s6, s1 + s2 + s3 + s4 + s5 + s6
+
+
+def _space_f_nord(item):
+    """Fraction of total opening area facing north (DIN 4108-2 f_nord proxy).
+    Uses the N, NE and NW cardinal bins (8-direction scheme)."""
+    if item.total_opening_area <= 0.0:
+        return 0.0
+    north_area = sum(
+        o.opening_area for o in item.orient if o.cardinal in ('N', 'NE', 'NW')
+    )
+    return north_area / item.total_opening_area
+
+
+def _space_szul(item, scene):
+    """Compute S_zul for a single space given current project settings."""
+    if not item.has_wfr:
+        return None
+    _, _, _, _, _, _, szul = _din_szul_components(
+        scene, item.wfr, f_neig=0.0, f_nord=_space_f_nord(item)
+    )
+    return szul
+
+
+def _space_condition(item, scene):
+    """Return 'heated', 'low_heated', or 'unheated' for the space's group."""
+    key = _item_group_key(item, scene)
+    for f in _active_filters(scene):
+        if f.name == key:
+            return f.condition if f.condition in ("heated", "low_heated", "unheated") else "heated"
+    return "heated"
+
+
+def _is_space_heated(item, scene):
+    return _space_condition(item, scene) == "heated"
+
+
 def _weights_dict(scene):
     return {
         'N': scene.bim_query_weight_n,
@@ -1533,8 +1794,104 @@ def _on_group_by_change(self, context):
     _sync_usage_filters(context.scene)
 
 
+def _build_zone_groups(scene, model=None):
+    """Return dict: (condition, usage_key, storey_key, component_idx) -> [BIMQuerySpaceItem].
+
+    condition   : 'heated' / 'low_heated' / 'unheated'
+    usage_key   : item.usage_type when bim_transform_group_by_usage, else ''
+    storey_key  : storey name when NOT bim_transform_cross_storey, else ''
+    component_idx: 0-based index of spatially disconnected components within the bin
+    """
+    filters_coll = _active_filters(scene)
+    enabled_types = {f.name for f in filters_coll if f.enabled}
+    has_filters = len(filters_coll) > 0
+    cross_storey   = getattr(scene, "bim_transform_cross_storey",   True)
+    group_by_usage = getattr(scene, "bim_transform_group_by_usage", True)
+
+    raw_groups = {}
+    for item in scene.bim_query_spaces:
+        if not item.has_result:
+            continue
+        gk = _item_group_key(item, scene)
+        if has_filters and gk not in enabled_types:
+            continue
+        condition = _space_condition(item, scene)
+        usage_key = item.usage_type if group_by_usage else ""
+        storey_key = ""
+        if not cross_storey and model is not None:
+            try:
+                storey_key = _get_storey(model.by_guid(item.global_id))
+            except Exception:
+                pass
+        raw_groups.setdefault((condition, usage_key, storey_key), []).append(item)
+
+    groups = {}
+    for (condition, usage_key, storey_key), items in raw_groups.items():
+        if model is None or len(items) <= 1:
+            groups[(condition, usage_key, storey_key, 0)] = list(items)
+            continue
+
+        gid_to_item = {item.global_id: item for item in items}
+        adj = {gid: set() for gid in gid_to_item}
+        wall_to_gids = {}
+        for item in items:
+            try:
+                entity = model.by_guid(item.global_id)
+            except Exception:
+                continue
+            for rel in (getattr(entity, "BoundedBy", None) or []):
+                if not rel.is_a("IfcRelSpaceBoundary"):
+                    continue
+                el = getattr(rel, "RelatedBuildingElement", None)
+                if el is not None and el.is_a("IfcWall"):
+                    wall_to_gids.setdefault(el.GlobalId, []).append(item.global_id)
+        for sgids in wall_to_gids.values():
+            in_bin = [g for g in sgids if g in gid_to_item]
+            for i in range(len(in_bin)):
+                for j in range(i + 1, len(in_bin)):
+                    adj[in_bin[i]].add(in_bin[j])
+                    adj[in_bin[j]].add(in_bin[i])
+
+        visited = set()
+        comp_idx = 0
+        for start_gid in gid_to_item:
+            if start_gid in visited:
+                continue
+            component = []
+            queue = [start_gid]
+            while queue:
+                cur = queue.pop()
+                if cur in visited:
+                    continue
+                visited.add(cur)
+                component.append(gid_to_item[cur])
+                queue.extend(adj[cur] - visited)
+            groups[(condition, usage_key, storey_key, comp_idx)] = component
+            comp_idx += 1
+
+    return groups
+
+
+def _build_zone_adjacency(model, zone_groups):
+    """Return dict: wall GlobalId -> set of zone_keys (heated, group_name) that border it."""
+    wall_to_zones = {}
+    for key, items in zone_groups.items():
+        for item in items:
+            try:
+                entity = model.by_guid(item.global_id)
+            except Exception:
+                continue
+            for rel in (getattr(entity, "BoundedBy", None) or []):
+                if not rel.is_a("IfcRelSpaceBoundary"):
+                    continue
+                el = getattr(rel, "RelatedBuildingElement", None)
+                if el is not None and el.is_a("IfcWall"):
+                    wall_to_zones.setdefault(el.GlobalId, set()).add(key)
+    return wall_to_zones
+
+
 # --------------------------------------------------------------------------- #
-# Operators
+# Operators: room selector, zones, export
 # --------------------------------------------------------------------------- #
 
 class BIM_OT_enable_spatial_decomposition(Operator):
@@ -1883,303 +2240,9 @@ class BIM_OT_export_zones(Operator):
         return {"FINISHED"}
 
 
-def _apply_colorize(context, compliance_mode):
-    """Shared colorize logic. Returns FINISHED or CANCELLED string."""
-    global _bim_bem_backup, _bim_bem_shading, _bim_bem_hidden
-    tool, ue = _get_ifc_tools()
-    if tool is None or tool.Ifc.get() is None:
-        return "CANCELLED", "No IFC project loaded."
-    model = tool.Ifc.get()
-    scene = context.scene
-    scene.bim_query_colorize_mode = 'compliance' if compliance_mode else 'ranking'
-
-    for obj in scene.objects:
-        if obj.name in _bim_bem_hidden:
-            obj.hide_viewport = False
-    _bim_bem_hidden = set()
-
-    filters_coll = _active_filters(scene)
-    enabled_types = {f.name for f in filters_coll if f.enabled}
-    has_filters = len(filters_coll) > 0
-
-    colored_objs = {}
-    for item in scene.bim_query_spaces:
-        if not item.has_result:
-            continue
-        try:
-            entity = model.by_guid(item.global_id)
-            obj = tool.Ifc.get_object(entity)
-        except Exception:
-            obj = None
-        if obj is None:
-            continue
-        if not ((not has_filters) or (_item_group_key(item, scene) in enabled_types)):
-            continue
-        if compliance_mode:
-            sv = _s_vorh(item, scene)
-            sz = _space_szul(item, scene)
-            if sv is not None and sz is not None:
-                colored_objs[obj] = _VIRIDIS[0] if sv > sz else _VIRIDIS[-1]
-        else:
-            colored_objs[obj] = _wfr_to_color(_ranking_score(item, scene) * 100.0)
-
-    if not colored_objs:
-        return "CANCELLED", "No space objects found in the 3D viewport."
-
-    if not scene.bim_query_viz_active:
-        _bim_bem_backup = {o.name: tuple(o.color) for o in scene.objects if o.type == 'MESH'}
-
-    for area in context.screen.areas:
-        if area.type == 'VIEW_3D':
-            shd = area.spaces[0].shading
-            if not scene.bim_query_viz_active:
-                _bim_bem_shading = {
-                    'type':       shd.type,
-                    'color_type': getattr(shd, 'color_type', 'MATERIAL'),
-                }
-            _set_view3d_shading(shd, 'SOLID', 'OBJECT')
-            break
-
-    space_set = set(colored_objs.keys())
-    for obj, rgb in colored_objs.items():
-        obj.color = (rgb[0], rgb[1], rgb[2], 1.0)
-    for obj in scene.objects:
-        if obj.type == 'MESH' and obj not in space_set:
-            obj.color = (0.7, 0.7, 0.7, 0.1)
-
-    scene.bim_query_viz_active = True
-    return "FINISHED", f"Colored {len(colored_objs)} space(s)."
-
-
-# Distinct colors for the heating-condition colorize mode.
-_COLOR_HEATED     = (0.90, 0.42, 0.05)   # warm orange
-_COLOR_LOW_HEATED = (0.80, 0.70, 0.10)   # amber yellow
-_COLOR_UNHEATED   = (0.15, 0.50, 0.85)   # cool blue
-
-# Per-zone color palettes per condition category.
-_WARM_ZONE_COLORS = [
-    (0.90, 0.42, 0.05),
-    (0.85, 0.20, 0.15),
-    (0.95, 0.70, 0.10),
-    (0.80, 0.55, 0.15),
-    (0.70, 0.30, 0.05),
-    (0.95, 0.45, 0.35),
-    (0.75, 0.15, 0.30),
-    (0.90, 0.60, 0.20),
-]
-_LOW_ZONE_COLORS = [
-    (0.80, 0.70, 0.10),
-    (0.75, 0.62, 0.08),
-    (0.85, 0.75, 0.15),
-    (0.70, 0.58, 0.12),
-]
-_COOL_ZONE_COLORS = [
-    (0.15, 0.50, 0.85),
-    (0.10, 0.65, 0.75),
-    (0.20, 0.35, 0.80),
-    (0.05, 0.55, 0.55),
-    (0.30, 0.60, 0.90),
-    (0.15, 0.45, 0.65),
-    (0.25, 0.75, 0.85),
-    (0.10, 0.30, 0.70),
-]
-
-
-def _zone_color(idx, condition):
-    if condition == "low_heated":
-        palette = _LOW_ZONE_COLORS
-    elif condition == "unheated":
-        palette = _COOL_ZONE_COLORS
-    else:
-        palette = _WARM_ZONE_COLORS
-    return palette[idx % len(palette)]
-
-
-def _cond_label(condition):
-    return {"heated": "beheizt", "low_heated": "niedrig beheizt", "unheated": "unbeheizt"}.get(condition, condition)
-
-
-def _build_zone_groups(scene, model=None):
-    """Return dict: (condition, usage_key, storey_key, component_idx) -> [BIMQuerySpaceItem].
-
-    condition   : 'heated' / 'low_heated' / 'unheated'
-    usage_key   : item.usage_type when bim_transform_group_by_usage, else ''
-    storey_key  : storey name when NOT bim_transform_cross_storey, else ''
-    component_idx: 0-based index of spatially disconnected components within the bin
-    """
-    filters_coll = _active_filters(scene)
-    enabled_types = {f.name for f in filters_coll if f.enabled}
-    has_filters = len(filters_coll) > 0
-    cross_storey   = getattr(scene, "bim_transform_cross_storey",   True)
-    group_by_usage = getattr(scene, "bim_transform_group_by_usage", True)
-
-    raw_groups = {}
-    for item in scene.bim_query_spaces:
-        if not item.has_result:
-            continue
-        gk = _item_group_key(item, scene)
-        if has_filters and gk not in enabled_types:
-            continue
-        condition = _space_condition(item, scene)
-        usage_key = item.usage_type if group_by_usage else ""
-        storey_key = ""
-        if not cross_storey and model is not None:
-            try:
-                storey_key = _get_storey(model.by_guid(item.global_id))
-            except Exception:
-                pass
-        raw_groups.setdefault((condition, usage_key, storey_key), []).append(item)
-
-    groups = {}
-    for (condition, usage_key, storey_key), items in raw_groups.items():
-        if model is None or len(items) <= 1:
-            groups[(condition, usage_key, storey_key, 0)] = list(items)
-            continue
-
-        gid_to_item = {item.global_id: item for item in items}
-        adj = {gid: set() for gid in gid_to_item}
-        wall_to_gids = {}
-        for item in items:
-            try:
-                entity = model.by_guid(item.global_id)
-            except Exception:
-                continue
-            for rel in (getattr(entity, "BoundedBy", None) or []):
-                if not rel.is_a("IfcRelSpaceBoundary"):
-                    continue
-                el = getattr(rel, "RelatedBuildingElement", None)
-                if el is not None and el.is_a("IfcWall"):
-                    wall_to_gids.setdefault(el.GlobalId, []).append(item.global_id)
-        for sgids in wall_to_gids.values():
-            in_bin = [g for g in sgids if g in gid_to_item]
-            for i in range(len(in_bin)):
-                for j in range(i + 1, len(in_bin)):
-                    adj[in_bin[i]].add(in_bin[j])
-                    adj[in_bin[j]].add(in_bin[i])
-
-        visited = set()
-        comp_idx = 0
-        for start_gid in gid_to_item:
-            if start_gid in visited:
-                continue
-            component = []
-            queue = [start_gid]
-            while queue:
-                cur = queue.pop()
-                if cur in visited:
-                    continue
-                visited.add(cur)
-                component.append(gid_to_item[cur])
-                queue.extend(adj[cur] - visited)
-            groups[(condition, usage_key, storey_key, comp_idx)] = component
-            comp_idx += 1
-
-    return groups
-
-
-_BEM_ZONE_TAG = "BIM_to_BEM_auto_zone"
-_BEM_ZONE_COLL = "BEM Zones"
-
-
 # --------------------------------------------------------------------------- #
-# DIN V 18599-1 zone geometry helpers
+# Zone boundary objects (DIN V 18599-1 / VDI 6020 / VDI 2078 / ASHRAE 140)
 # --------------------------------------------------------------------------- #
-
-def _get_wall_thickness(wall, ue, unit_scale=1.0, wall_obj=None):
-    """Return wall thickness in metres, or None if not found.
-
-    Lookup order:
-    1. IFC quantity sets (Qto_WallBaseQuantities Width / Thickness).
-    2. Pset_WallCommon.Thickness.
-    3. Blender bounding-box fallback: smallest dimension of *wall_obj*
-       (typical for walls modelled as flat extrusions where the thin edge
-       is the thickness, 5 cm – 1 m sanity range).
-    """
-    qtos = ue.get_psets(wall, qtos_only=True) or {}
-    for qset in qtos.values():
-        for name in ("Width", "Thickness"):
-            val = qset.get(name)
-            if isinstance(val, (int, float)) and not isinstance(val, bool) and val > 0:
-                return float(val) * unit_scale
-    try:
-        pset = ue.get_pset(wall, "Pset_WallCommon") or {}
-        val = pset.get("Thickness")
-        if isinstance(val, (int, float)) and not isinstance(val, bool) and val > 0:
-            return float(val) * unit_scale
-    except Exception:
-        pass
-    # Fallback: smallest Blender object dimension (in Blender world metres).
-    if wall_obj is not None and wall_obj.type == 'MESH':
-        try:
-            dims = sorted(d for d in wall_obj.dimensions if d > 0.001)
-            if dims and 0.05 <= dims[0] <= 1.0:
-                return float(dims[0])
-        except Exception:
-            pass
-    return None
-
-
-def _get_storey(entity):
-    """Return the Name of the IfcBuildingStorey containing this space, or ''.
-
-    Checks both relationship types used in IFC files:
-    - IfcRelContainedInSpatialStructure (ContainedInStructure) — IFC4 elements
-    - IfcRelAggregates (Decomposes) — how most IFC2x3/4 files nest spaces
-    """
-    try:
-        for rel in (getattr(entity, "ContainedInStructure", None) or []):
-            container = getattr(rel, "RelatingStructure", None)
-            if container is not None and container.is_a("IfcBuildingStorey"):
-                return getattr(container, "Name", None) or ""
-        for rel in (getattr(entity, "Decomposes", None) or []):
-            container = getattr(rel, "RelatingObject", None)
-            if container is not None and container.is_a("IfcBuildingStorey"):
-                return getattr(container, "Name", None) or ""
-    except Exception:
-        pass
-    return ""
-
-
-def _build_zone_adjacency(model, zone_groups):
-    """Return dict: wall GlobalId -> set of zone_keys (heated, group_name) that border it."""
-    wall_to_zones = {}
-    for key, items in zone_groups.items():
-        for item in items:
-            try:
-                entity = model.by_guid(item.global_id)
-            except Exception:
-                continue
-            for rel in (getattr(entity, "BoundedBy", None) or []):
-                if not rel.is_a("IfcRelSpaceBoundary"):
-                    continue
-                el = getattr(rel, "RelatedBuildingElement", None)
-                if el is not None and el.is_a("IfcWall"):
-                    wall_to_zones.setdefault(el.GlobalId, set()).add(key)
-    return wall_to_zones
-
-
-def _outward_normal(normal_local, centroid, space_center, np_mod):
-    """Return normal pointing away from the space interior."""
-    n = np_mod.array(normal_local, dtype=float)
-    nlen = float(np_mod.linalg.norm(n))
-    if nlen < 1e-10:
-        return n
-    n = n / nlen
-    if space_center is not None:
-        to_face = np_mod.array(centroid, dtype=float) - np_mod.array(space_center, dtype=float)
-        if float(np_mod.dot(n, to_face)) < 0.0:
-            n = -n
-    return n
-
-
-def _check_zone_connectivity(model, zone_groups):
-    """Superseded: connectivity is now resolved in _build_zone_groups.
-
-    Each zone_group entry is already a single connected component, so this
-    function always returns an empty list and is kept only for API compatibility.
-    """
-    return []
-
 
 def _remove_bem_zone_objects():
     """Delete Blender objects and collection previously created by this tool."""
@@ -2245,38 +2308,6 @@ def _add_slab_to_bm(bm, inner_w, outer_w):
                           bm.verts.new(outer_w[i])])
         except Exception:
             pass
-
-
-def _compute_wall_offset(normal, centroid, space_ctr, world_xf, offset_m, np_mod):
-    """Return an (dx, dy, dz) offset tuple in world metres for wall-slab extrusion.
-
-    Ensures the normal points *outward* from the space interior before
-    rotating it from space-local to world frame.  Returns None when the
-    normal vector is degenerate.
-
-    Used by:
-      Stage EXT – full wall thickness T   for exterior walls.
-      Stage 2   – half wall thickness T/2 for cross-zone internal walls.
-    """
-    n = np_mod.array(normal[:3], dtype=float)
-    nlen = float(np_mod.linalg.norm(n))
-    if nlen < 1e-9:
-        return None
-    n /= nlen
-    # Flip if the normal points toward the space interior rather than away.
-    if space_ctr is not None:
-        to_face = np_mod.array(centroid[:3]) - space_ctr[:3]
-        if float(np_mod.dot(n, to_face)) < 0.0:
-            n = -n
-    # Rotate from space-local frame to world frame.
-    if world_xf is not None:
-        rot_n = world_xf[:3, :3] @ n
-        rlen = float(np_mod.linalg.norm(rot_n))
-        if rlen > 1e-9:
-            n = rot_n / rlen
-    return (float(n[0]) * offset_m,
-            float(n[1]) * offset_m,
-            float(n[2]) * offset_m)
 
 
 def _create_zone_boundary_objects(context, zone_groups, space_color_map,
@@ -2807,16 +2838,6 @@ def _create_zone_boundary_objects(context, zone_groups, space_color_map,
     return n_created, warnings
 
 
-def _remove_existing_bem_zones(model):
-    """Delete any IfcZone entities previously created by this tool."""
-    for zone in list(model.by_type("IfcZone")):
-        if (getattr(zone, "Description", None) or "") == _BEM_ZONE_TAG:
-            for rel in list(model.by_type("IfcRelAssignsToGroup")):
-                if getattr(rel, "RelatingGroup", None) == zone:
-                    model.remove(rel)
-            model.remove(zone)
-
-
 def _create_and_visualize_zones(context):
     """Create IfcZone entities and colorize the viewport. Returns (status, msg)."""
     global _bim_bem_backup, _bim_bem_shading, _bim_bem_hidden
@@ -2945,6 +2966,78 @@ def _create_and_visualize_zones(context):
     if all_warnings:
         msg += "  Warnings: " + "  |  ".join(all_warnings)
     return "FINISHED", msg
+
+
+# --------------------------------------------------------------------------- #
+# Colorize operators
+# --------------------------------------------------------------------------- #
+
+def _apply_colorize(context, compliance_mode):
+    """Shared colorize logic. Returns FINISHED or CANCELLED string."""
+    global _bim_bem_backup, _bim_bem_shading, _bim_bem_hidden
+    tool, ue = _get_ifc_tools()
+    if tool is None or tool.Ifc.get() is None:
+        return "CANCELLED", "No IFC project loaded."
+    model = tool.Ifc.get()
+    scene = context.scene
+    scene.bim_query_colorize_mode = 'compliance' if compliance_mode else 'ranking'
+
+    for obj in scene.objects:
+        if obj.name in _bim_bem_hidden:
+            obj.hide_viewport = False
+    _bim_bem_hidden = set()
+
+    filters_coll = _active_filters(scene)
+    enabled_types = {f.name for f in filters_coll if f.enabled}
+    has_filters = len(filters_coll) > 0
+
+    colored_objs = {}
+    for item in scene.bim_query_spaces:
+        if not item.has_result:
+            continue
+        try:
+            entity = model.by_guid(item.global_id)
+            obj = tool.Ifc.get_object(entity)
+        except Exception:
+            obj = None
+        if obj is None:
+            continue
+        if not ((not has_filters) or (_item_group_key(item, scene) in enabled_types)):
+            continue
+        if compliance_mode:
+            sv = _s_vorh(item, scene)
+            sz = _space_szul(item, scene)
+            if sv is not None and sz is not None:
+                colored_objs[obj] = _VIRIDIS[0] if sv > sz else _VIRIDIS[-1]
+        else:
+            colored_objs[obj] = _wfr_to_color(_ranking_score(item, scene) * 100.0)
+
+    if not colored_objs:
+        return "CANCELLED", "No space objects found in the 3D viewport."
+
+    if not scene.bim_query_viz_active:
+        _bim_bem_backup = {o.name: tuple(o.color) for o in scene.objects if o.type == 'MESH'}
+
+    for area in context.screen.areas:
+        if area.type == 'VIEW_3D':
+            shd = area.spaces[0].shading
+            if not scene.bim_query_viz_active:
+                _bim_bem_shading = {
+                    'type':       shd.type,
+                    'color_type': getattr(shd, 'color_type', 'MATERIAL'),
+                }
+            _set_view3d_shading(shd, 'SOLID', 'OBJECT')
+            break
+
+    space_set = set(colored_objs.keys())
+    for obj, rgb in colored_objs.items():
+        obj.color = (rgb[0], rgb[1], rgb[2], 1.0)
+    for obj in scene.objects:
+        if obj.type == 'MESH' and obj not in space_set:
+            obj.color = (0.7, 0.7, 0.7, 0.1)
+
+    scene.bim_query_viz_active = True
+    return "FINISHED", f"Colored {len(colored_objs)} space(s)."
 
 
 def _apply_colorize_heating(context):
@@ -3311,6 +3404,10 @@ class BIM_OT_colorize_u_values(Operator):
         return {"FINISHED"}
 
 
+# --------------------------------------------------------------------------- #
+# UI: U-value calculator
+# --------------------------------------------------------------------------- #
+
 class BIM_UL_u_value_results(UIList):
     sort_by: EnumProperty(  # type: ignore[assignment]
         items=[
@@ -3553,7 +3650,7 @@ class BIM_PT_u_value(Panel):
 
 
 # --------------------------------------------------------------------------- #
-# UI
+# UI: room selector, space transformation, overheating
 # --------------------------------------------------------------------------- #
 
 class BIM_UL_query_spaces(UIList):
