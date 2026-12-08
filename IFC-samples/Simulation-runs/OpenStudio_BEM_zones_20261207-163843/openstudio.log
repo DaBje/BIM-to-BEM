@@ -1,0 +1,15 @@
+EnergyPlus Starting
+EnergyPlus, Version 26.2.0-4bd7a1f26f, YMD=2026.12.07 16:38
+Converted input file format. Exiting.
+EnergyPlus Run Time=00hr 00min  0.03sec
+EnergyPlus Completed Successfully.
+[openstudio.EpwFile] <0> Expected 69 design condition fields rather than the 81 fields in the EPW file '/Users/db/Developer/BIM to BEM/IFC-samples/Simulation-runs/OpenStudio_BEM_zones_20261207-163843/DEU_BW_Penzing.AB.108570_TMYx.epw'. Design conditions will not be parsed.
+[openstudio.model.DesignDay] <0> As of 3.3.0, bool openstudio::model::DesignDay::setHumidityIndicatingType(const std::string &) is deprecated. Use setHumidityConditionType instead.
+[openstudio.model.DesignDay] <0> As of 3.3.0, bool openstudio::model::DesignDay::setHumidityIndicatingType(const std::string &) is deprecated. Use setHumidityConditionType instead.
+NOTE: OpenStudio 3.11.0+241b8abb4d, EnergyPlus 25.2.0
+NOTE: model written for EnergyPlus 26.2, OpenStudio uses 25.2 - converted best effort.
+NOTE: 2 design day(s) from the EPW design conditions.
+NOTE: 20 heated zone(s) start with ideal air loads - replace them with your HVAC.
+NOTE: ground temperatures from the EPW set.
+NOTE: 30 window ventilation object(s) (day/night) re-created.
+NOTE: saved /Users/db/Developer/BIM to BEM/IFC-samples/Simulation-runs/OpenStudio_BEM_zones_20261207-163843/model.osm

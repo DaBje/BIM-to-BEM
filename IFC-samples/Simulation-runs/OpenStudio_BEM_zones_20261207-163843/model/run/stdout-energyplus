@@ -1,0 +1,224 @@
+ExpandObjects Started.
+ Begin reading Energy+.idd file.
+ Done reading Energy+.idd file.
+ExpandObjects Finished. Time:     0.042
+EnergyPlus Starting
+EnergyPlus, Version 25.2.0-cf7368216c, YMD=2026.12.07 16:38
+Initializing Response Factors
+Calculating CTFs for "1OG-A-1-1 #100886"
+Calculating CTFs for "1OG-A-1-2 #101483"
+Calculating CTFs for "1OG-A-1-2 #117694"
+Calculating CTFs for "1OG-A-1-4 #102504"
+Calculating CTFs for "1OG-A-1-4 #118727"
+Calculating CTFs for "1OG-A-2-1 #101367"
+Calculating CTFs for "1OG-A-2-2 #100990"
+Calculating CTFs for "1OG-A-2-2 #117201"
+Calculating CTFs for "1OG-A-2-4 #116240"
+Calculating CTFs for "1OG-A-2-4 #99327"
+Calculating CTFs for "1OG-A-3-2 #89972"
+Calculating CTFs for "1OG-A-3-4 #115115"
+Calculating CTFs for "1OG-A-3-4 #98201"
+Calculating CTFs for "1OG-A-4-2 #89278"
+Calculating CTFs for "1OG-A-4-4 #113235"
+Calculating CTFs for "1OG-A-4-4 #88205"
+Calculating CTFs for "1OG-A-5-2 #107377"
+Calculating CTFs for "1OG-A-5-2 #123756"
+Calculating CTFs for "1OG-A-5-3 #118073"
+Calculating CTFs for "1OG-A-5-4 #100410"
+Calculating CTFs for "1OG-A-5-4 #116621"
+Calculating CTFs for "2OG-A-1-1 #134108"
+Calculating CTFs for "2OG-A-1-2 #137010"
+Calculating CTFs for "2OG-A-1-2 #152686"
+Calculating CTFs for "2OG-A-1-4 #136626"
+Calculating CTFs for "2OG-A-1-4 #152302"
+Calculating CTFs for "2OG-A-2-2 #133729"
+Calculating CTFs for "2OG-A-2-2 #149755"
+Calculating CTFs for "2OG-A-2-4 #134896"
+Calculating CTFs for "2OG-A-2-4 #150918"
+Calculating CTFs for "2OG-A-3-2 #133249"
+Calculating CTFs for "2OG-A-3-2 #149275"
+Calculating CTFs for "2OG-A-3-4 #132865"
+Calculating CTFs for "2OG-A-3-4 #148891"
+Calculating CTFs for "2OG-A-4-2 #131490"
+Calculating CTFs for "2OG-A-4-2 #147516"
+Calculating CTFs for "2OG-A-4-4 #130308"
+Calculating CTFs for "2OG-A-4-4 #146334"
+Calculating CTFs for "2OG-A-5-2 #130788"
+Calculating CTFs for "2OG-A-5-2 #146814"
+Calculating CTFs for "2OG-A-5-3 #144648 (HALF)"
+Calculating CTFs for "2OG-A-5-4 #128801"
+Calculating CTFs for "2OG-A-5-4 #145170"
+Calculating CTFs for "BODEN-2OG-1 #126734 (HALF)"
+Calculating CTFs for "DACH-1 U0.20 #156226"
+Calculating CTFs for "DACH-2 U0.20 #156324"
+Calculating CTFs for "DACH-2 U0.20 #156668"
+Calculating CTFs for "DACH-3 U0.20 #156410"
+Calculating CTFs for "DACH-3 U0.20 #156754"
+Calculating CTFs for "DACH-3 U0.20 #156926"
+Calculating CTFs for "DACH-4 U0.20 #156496"
+Calculating CTFs for "DACH-4 U0.20 #156840"
+Calculating CTFs for "DACH-4 U0.20 #157012"
+Calculating CTFs for "DACH-5 U0.20 #156582"
+Calculating CTFs for "DEFAULT WALL"
+Calculating CTFs for "DEFAULT WALL (HALF)"
+Calculating CTFs for "EG-A-01-1 #55159"
+Calculating CTFs for "EG-A-01-2 #57316"
+Calculating CTFs for "EG-A-01-4 #55532"
+Calculating CTFs for "EG-A-02-2 #56182"
+Calculating CTFs for "EG-A-02-4 #54419"
+Calculating CTFs for "EG-A-03-2 #49906"
+Calculating CTFs for "EG-A-03-4 #50806"
+Calculating CTFs for "EG-A-04-2 #49168"
+Calculating CTFs for "EG-A-04-4 #48282"
+Calculating CTFs for "EG-A-05-2 #46733"
+Calculating CTFs for "EG-A-05-3 #37781"
+Calculating CTFs for "EG-A-06-2 #72846"
+Calculating CTFs for "EG-A-06-4 #71062"
+Calculating CTFs for "EG-A-07-2 #71712"
+Calculating CTFs for "EG-A-07-4 #69949"
+Calculating CTFs for "EG-A-08-2 #65785"
+Calculating CTFs for "EG-A-08-4 #66685"
+Calculating CTFs for "EG-A-09-2 #65047"
+Calculating CTFs for "EG-A-09-4 #64507"
+Calculating CTFs for "EG-A-10-2 #63174"
+Calculating CTFs for "EG-A-10-3 #61801"
+Calculating CTFs for "EG-A-10-3 #62162"
+Calculating CTFs for "EG-BODEN-01 #31561"
+Calculating CTFs for "KELLER-A-01-1 U0.28 #15043"
+Calculating CTFs for "KELLER-A-01-2 U0.28 #16210"
+Calculating CTFs for "KELLER-A-01-3 #15859"
+Calculating CTFs for "KELLER-A-01-4 U0.28 #16728"
+Calculating CTFs for "KELLER-A-02-2 U0.28 #15612"
+Calculating CTFs for "KELLER-A-02-4 U0.28 #15256"
+Calculating CTFs for "KELLER-A-03-2 U0.28 #14335"
+Calculating CTFs for "KELLER-A-03-4 U0.28 #11873"
+Calculating CTFs for "KELLER-A-04-2 U0.28 #13504"
+Calculating CTFs for "KELLER-A-04-4 U0.28 #13256"
+Calculating CTFs for "KELLER-A-05-2 U0.28 #17955"
+Calculating CTFs for "KELLER-A-05-4 U0.28 #18557"
+Calculating CTFs for "KELLER-A-06-2 U0.28 #25309"
+Calculating CTFs for "KELLER-A-06-4 U0.28 #25800"
+Calculating CTFs for "KELLER-A-07-2 U0.28 #24711"
+Calculating CTFs for "KELLER-A-07-4 U0.28 #24355"
+Calculating CTFs for "KELLER-A-08-2 U0.28 #23434"
+Calculating CTFs for "KELLER-A-08-4 U0.28 #21903"
+Calculating CTFs for "KELLER-A-09-2 U0.28 #22949"
+Calculating CTFs for "KELLER-A-09-4 U0.28 #22701"
+Calculating CTFs for "KELLER-A-10-2 U0.28 #27027"
+Calculating CTFs for "KELLER-A-10-3 U0.28 #27518"
+Calculating CTFs for "KELLER-A-10-4 U0.28 #27629"
+Calculating CTFs for "KELLER-BODEN-01 U0.35 #11373"
+Calculating CTFs for "KELLER-BODEN-02 U0.35 #11497"
+Calculating CTFs for "KELLER-BODEN-03 U0.35 #11586"
+Calculating CTFs for "KELLER-BODEN-04 U0.35 #11675"
+Calculating CTFs for "KELLER-BODEN-05 U0.35 #11764"
+Calculating CTFs for "KELLER-BODEN-06 U0.35 #21448"
+Calculating CTFs for "KELLER-BODEN-07 U0.35 #21537"
+Calculating CTFs for "KELLER-BODEN-08 U0.35 #21626"
+Calculating CTFs for "KELLER-BODEN-09 U0.35 #21715"
+Calculating CTFs for "KELLER-BODEN-10 U0.35 #21804"
+Initializing Window Optical Properties
+Initializing Solar Calculations
+Allocate Solar Module Arrays
+Initializing Zone and Enclosure Report Variables
+Initializing Surface (Shading) Report Variables
+Computing Interior Solar Absorption Factors
+Determining Shadowing Combinations
+Computing Window Shade Absorption Factors
+Proceeding with Initializing Solar Calculations
+Initializing Surfaces
+Initializing Outdoor environment for Surfaces
+Setting up Surface Reporting Variables
+Initializing Temperature and Flux Histories
+Initializing Window Shading
+Computing Interior Absorption Factors
+Computing Interior Diffuse Solar Absorption Factors
+Initializing Solar Heat Gains
+Initializing Internal Heat Gains
+Initializing Interior Solar Distribution
+Initializing Interior Convection Coefficients
+Gathering Information for Predefined Reporting
+Completed Initializing Surface Heat Balance
+Calculate Outside Surface Heat Balance
+Calculate Inside Surface Heat Balance
+Calculate Air Heat Balance
+Initializing HVAC
+Warming up
+Warming up
+Warming up
+Warming up
+Warming up
+Warming up
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #1 COOLING 0.4% (EPW)
+Warming up
+Warming up
+Warming up
+Warming up
+Warming up
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #2 HEATING 99.6% (EPW)
+Adjusting Air System Sizing
+Adjusting Standard 62.1 Ventilation Sizing
+Initializing Simulation
+Reporting Surfaces
+Beginning Primary Simulation
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Warming up {4}
+Warming up {5}
+Warming up {6}
+Warming up {7}
+Warming up {8}
+Starting Simulation at 01/01/2006 for YEAR
+Updating Shadowing Calculations, Start Date=01/21/2006
+Continuing Simulation at 01/21/2006 for YEAR
+Updating Shadowing Calculations, Start Date=02/10/2006
+Continuing Simulation at 02/10/2006 for YEAR
+Updating Shadowing Calculations, Start Date=03/02/2006
+Continuing Simulation at 03/02/2006 for YEAR
+Updating Shadowing Calculations, Start Date=03/22/2006
+Continuing Simulation at 03/22/2006 for YEAR
+Updating Shadowing Calculations, Start Date=04/11/2006
+Continuing Simulation at 04/11/2006 for YEAR
+Updating Shadowing Calculations, Start Date=05/01/2006
+Continuing Simulation at 05/01/2006 for YEAR
+Updating Shadowing Calculations, Start Date=05/21/2006
+Continuing Simulation at 05/21/2006 for YEAR
+Updating Shadowing Calculations, Start Date=06/10/2006
+Continuing Simulation at 06/10/2006 for YEAR
+Updating Shadowing Calculations, Start Date=06/30/2006
+Continuing Simulation at 06/30/2006 for YEAR
+Updating Shadowing Calculations, Start Date=07/20/2006
+Continuing Simulation at 07/20/2006 for YEAR
+Updating Shadowing Calculations, Start Date=08/09/2006
+Continuing Simulation at 08/09/2006 for YEAR
+Updating Shadowing Calculations, Start Date=08/29/2006
+Continuing Simulation at 08/29/2006 for YEAR
+Updating Shadowing Calculations, Start Date=09/18/2006
+Continuing Simulation at 09/18/2006 for YEAR
+Updating Shadowing Calculations, Start Date=10/08/2006
+Continuing Simulation at 10/08/2006 for YEAR
+Updating Shadowing Calculations, Start Date=10/28/2006
+Continuing Simulation at 10/28/2006 for YEAR
+Updating Shadowing Calculations, Start Date=11/17/2006
+Continuing Simulation at 11/17/2006 for YEAR
+Updating Shadowing Calculations, Start Date=12/07/2006
+Continuing Simulation at 12/07/2006 for YEAR
+Updating Shadowing Calculations, Start Date=12/27/2006
+Continuing Simulation at 12/27/2006 for YEAR
+Writing tabular output file results using HTML format.
+Computing Life Cycle Costs and Reporting
+Writing final SQL reports
+EnergyPlus Run Time=00hr 00min 12.44sec
+EnergyPlus Completed Successfully.

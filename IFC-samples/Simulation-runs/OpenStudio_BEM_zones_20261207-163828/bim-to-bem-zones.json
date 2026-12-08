@@ -1,0 +1,513 @@
+{
+ "kind": "building",
+ "theta_b": 26.0,
+ "usage": [
+  "all",
+  0,
+  24
+ ],
+ "limit": 1200.0,
+ "zones": [
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen",
+   "net_floor_area": 4.5819411277771,
+   "guids": [
+    "3J6Xtu8ADFswR9Oak1jINL"
+   ],
+   "profile": "Lager/Nebenraum",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (2)",
+   "net_floor_area": 4.5819411277771,
+   "guids": [
+    "2T_M6_XR187OavaBkY$qZE"
+   ],
+   "profile": "Lager/Nebenraum",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (3)",
+   "net_floor_area": 4.5819411277771,
+   "guids": [
+    "196SywVbz0lxaUbAB86s5P"
+   ],
+   "profile": "Lager/Nebenraum",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (4)",
+   "net_floor_area": 4.5819411277771,
+   "guids": [
+    "0lIAUK79v1Qgtpm$NL4pX8"
+   ],
+   "profile": "Lager/Nebenraum",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (5)",
+   "net_floor_area": 4.5819411277771,
+   "guids": [
+    "16BKatYNb0095YK2zxt57p"
+   ],
+   "profile": "Lager/Nebenraum",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (6)",
+   "net_floor_area": 4.5819411277771,
+   "guids": [
+    "3YQAkO3i541gbaBZyjgVtE"
+   ],
+   "profile": "Lager/Nebenraum",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (7)",
+   "net_floor_area": 4.5819411277771,
+   "guids": [
+    "2k$JIFVGf7Ixx06X27j0Te"
+   ],
+   "profile": "Lager/Nebenraum",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (8)",
+   "net_floor_area": 4.5819411277771,
+   "guids": [
+    "0jt6xzLS16APu2df6TC4F0"
+   ],
+   "profile": "Lager/Nebenraum",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (9)",
+   "net_floor_area": 4.5819411277771,
+   "guids": [
+    "3qQXrsDED4KwaYVxjd2ShY"
+   ],
+   "profile": "Lager/Nebenraum",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (10)",
+   "net_floor_area": 4.5819411277771,
+   "guids": [
+    "3fSw$_mWL9WeVHk5cPTM86"
+   ],
+   "profile": "Lager/Nebenraum",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt",
+   "net_floor_area": 152.1559352874756,
+   "guids": [
+    "0v_Ukvk3H8$ft080mz_3pK",
+    "14Xi6zQ5H4k9E6QQ0Mf9my",
+    "0seeBsvzbCsA2V7uLIcyKb",
+    "1s0C_q361D_ufLaGCTU9nJ",
+    "3Iwj2SKh1EY9eya8U_IOJh",
+    "2Uh4jhm8f4_vL1M3gaiGgj",
+    "2LmSEbvmjFfhqJ2_Wm1laO",
+    "3B4IVY1mL1OB855TfGPpKl",
+    "1xZCHUKgnDcuUGz1Sf6bw0",
+    "0p4XV31XH4nRP_0sGMByIc",
+    "0oATbNEJL0kuCUdYJTyTBK",
+    "2m3q9noR993uEdVygJK11m"
+   ],
+   "profile": "Wohnen",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (2)",
+   "net_floor_area": 152.1099579334259,
+   "guids": [
+    "0JepDr0cr6uOyUDL1uH8R3",
+    "1kOEi4kK189wDDX8d5mZWh",
+    "35yKaUayr2LPWpST3GOIZw",
+    "1WL_Ozt0f7KA1AZe_oBVDF",
+    "19_wX24lz2HgsjUlrtrRuT",
+    "2ffyspcUv4rxHDbLRlYw2u",
+    "3TzBuD$8DFx9Eo3XTZ8DFj",
+    "0W5B3PGT5Bx9sdEnCfiwmY",
+    "2tQbNfNw5ErBlIFlcWbE2S",
+    "37jI6CAIz8UOw$qo$BQNpy",
+    "3jZHtXj$X1wuktH$jfGS2_",
+    "0nb88XKz97ReFHUu5KDaxt"
+   ],
+   "profile": "Wohnen",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (3)",
+   "net_floor_area": 138.42792010307312,
+   "guids": [
+    "1guNLf$yP4XxVnvjjALBk5",
+    "3dN_UoiuPEoua6PhT2axsT",
+    "0_PtgAO3f3LfUgjAn6Hu6c",
+    "0zDs7RmCL8ZQTVHkltRv6w",
+    "2Xs6QlytPFWAeqZLKKOezP",
+    "1LaBUYUR53Pxq$OuwxUsod",
+    "1V0NY3m$XFIulBQ7rRUBma",
+    "0ZdLQ0aRb7$RxLLRWu7nQb",
+    "0EZhvaDun6GBGfyb_I7eyU",
+    "3JujP4PZb8ERUPExZc3LQp",
+    "3WfI2idZDBtfNIEwkbXu8M",
+    "05ZnuSGOD1Mf9W1inU9YZo"
+   ],
+   "profile": "Wohnen",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (4)",
+   "net_floor_area": 138.42791962623596,
+   "guids": [
+    "3U_MvK4Hn5v9qQ4x1xKj$X",
+    "0Ik$LeSlf5WRqyA$1Zjk8r",
+    "099dzJedbEgfA_jVJvvgiJ",
+    "0fwchbH1r5zR_O89iZ8ddS",
+    "3NyFDkHqTEhRMsJhmd0GFV",
+    "0_NR7mqGTDv8K9xdVwLtaV",
+    "0o9e6L43H3rgDeWFz6tuEz",
+    "33_o3qLuT6R813gZk2l2TJ",
+    "3ag6dIWSn53eKSpQdeBvW1",
+    "38c71qPSjCxOubBVqqU3ON",
+    "0xHZGfJ3z7CRlJWmfVRBik",
+    "2o06MMfBT6K9zjyA90D4Xe"
+   ],
+   "profile": "Wohnen",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (5)",
+   "net_floor_area": 152.1559352874756,
+   "guids": [
+    "1KKIXTWdT8heHZ3hsSZwZA",
+    "0O_UfCn_z8ewRPH$8f29Gb",
+    "1WK8MVm8X8L94RfnV1m1V6",
+    "2ksjHtO5DDGhKmT4AUwUI0",
+    "3FJYPzGsbFqOVwD6pSdemL",
+    "2_yslftrLCugVObUTlP2hg",
+    "0BKK6G5NT2fRAT989kGONH",
+    "1WN11damb5TPUsdK4_GYif",
+    "3sjLk6T$b3_OpDigmhkMCw",
+    "2qU65BXOjDMRghSnvl1$15",
+    "3Up9T7OpvA4weoaf2xxqnk",
+    "3Ewf5HxH5BcxhnQnPdmSKA"
+   ],
+   "profile": "Wohnen",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (6)",
+   "net_floor_area": 152.15874457359314,
+   "guids": [
+    "3SkZZMPuT7$89jqYZqSHf1",
+    "17VA86q0D8URCFrbTcEx6A",
+    "12mU_wKK5E_egTxH2C$KdI",
+    "2WnMPs5Xb17QiiJ0MF9q51",
+    "2n8EbY$rj1RQ$ya9rrqSXX",
+    "0h9eWIZszAPxlmsGb$uui1",
+    "1kXAW24bT8ehxAhZCgepH3",
+    "0rWfxolgP4lea5bh97P$8m",
+    "1_ZKmiyxb9bAvCYPaI8fyX",
+    "1Y6vtQKwbB$gq_wQBBgZaZ",
+    "01KxDcOyH0SeY37Iug96Ad",
+    "20fUy5xgL1K9KGDfrpf3OU"
+   ],
+   "profile": "Wohnen",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (7)",
+   "net_floor_area": 152.15588545799255,
+   "guids": [
+    "3PSyXEkf5E88ZNzHR8bi6k",
+    "2LnJPUTQX18AYhtI5UzJk9",
+    "0qf1mmZjTBMRMW8ttJqleG",
+    "2NENjR9A50iR7mhZi9QIky",
+    "2JhWAiemz8$vWCNCZRQ$7v",
+    "3uSBpk4gb47fDgxC$BrK2I",
+    "1uDNScR458nQb2Uji7vhOQ",
+    "1D5qDEDY5FURL6B66DMR_2",
+    "0bJ1uLaIzFOvpvhkN$XOpn",
+    "3uGi1h07PDxghqdhyj_CmA",
+    "3ksiAynETBF9oMFT_0a8w4",
+    "25gp_VVyD9lvFvbEG2imfd"
+   ],
+   "profile": "Wohnen",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (8)",
+   "net_floor_area": 152.15588545799255,
+   "guids": [
+    "2MUluHIS19hxl5xyeFBL$q",
+    "3VBv$6FjvFe8HwNEPUIZ$m",
+    "2JCJQULNz4I9OTEuogyg7J",
+    "0V95TNYbX1PfwH1RlgqMqt",
+    "1k4fS51mTETxzU0_YTXBbS",
+    "19AFpizAX06gIjmlbRQDfk",
+    "0XuK1zyDLBLfW3sPJOAJdq",
+    "0x37H8kND80QKgLN3tT4s6",
+    "0KZp_xspX8Wv5YWXqKI0MP",
+    "2qRIAnL2jBQQwrIkxhBMur",
+    "0Bcix2yknD4QQ4NucZ2LZ3",
+    "32Z942e9n2APjrpXe6Araw"
+   ],
+   "profile": "Wohnen",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (9)",
+   "net_floor_area": 152.11262822151184,
+   "guids": [
+    "0gGr2m0qP3JRljPKs7gpvI",
+    "2g9hM95gn7BAHEFC0y1yUa",
+    "1q4aYvpOb4ofO8dYjuyzP1",
+    "0wX3Bl_XTAJ8lER5kq87y0",
+    "2ElUjenkj6rPeXtjB4anPa",
+    "1dFkzi10v3yRLoKy5ClqDV",
+    "3BjGZwRYz4NPEGeGbaFcBg",
+    "32B38ytG18mxkajvn7tsMk",
+    "3hKTsopdvFF9O0PBtGakdR",
+    "0nWWP7D5f7POlX5wW_1VbQ",
+    "3$dO2Cqtf2ghjaWR_i7emg",
+    "0Tgpt8vVDCegvVMhCoCQxa"
+   ],
+   "profile": "Wohnen",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (10)",
+   "net_floor_area": 138.42791962623596,
+   "guids": [
+    "3UBvRQaabE3QS_tex4rt0f",
+    "2f3yFnZ7L1NvOHbRVc5cJV",
+    "05hRmziBT62v3jOhnxFT6Y",
+    "3PTZNBmtHBhvoBsTI2RxL_",
+    "1eFIAClp166Pj4rxKt9bST",
+    "3KV1JRspz8ouWexgf2wg7u",
+    "16WPXvPav859E6mauX8ifr",
+    "2axTLszwDBKh8IaEyVc95W",
+    "357OJ48xr4Bx6pAj7ukDyU",
+    "2LKK3EMPj9C9JwbMLN98ag",
+    "0pvRnLEFnDlgJwhVZiBzzI",
+    "33Uz3FAUrDrgPUbkgYR3Vf"
+   ],
+   "profile": "Wohnen",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen",
+   "net_floor_area": 29.506074905395508,
+   "guids": [
+    "2qWO03rLv6Ix3eFbAYbYRa"
+   ],
+   "profile": "Unbeheizt",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (2)",
+   "net_floor_area": 29.506074905395508,
+   "guids": [
+    "0QycqvFiTDUxZBTB$GNUm3"
+   ],
+   "profile": "Unbeheizt",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (3)",
+   "net_floor_area": 29.506074905395508,
+   "guids": [
+    "3T9X0t5i5CZwKzfxPnEmuw"
+   ],
+   "profile": "Unbeheizt",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (4)",
+   "net_floor_area": 29.506074905395508,
+   "guids": [
+    "3FzDDNoyP6eu6K83qp90ZI"
+   ],
+   "profile": "Unbeheizt",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (5)",
+   "net_floor_area": 29.506074905395508,
+   "guids": [
+    "03W07_Rff9HAdbckCRLIfj"
+   ],
+   "profile": "Unbeheizt",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (6)",
+   "net_floor_area": 29.506074905395508,
+   "guids": [
+    "2wq30flQf78hZ21neDLFBq"
+   ],
+   "profile": "Unbeheizt",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (7)",
+   "net_floor_area": 29.506074905395508,
+   "guids": [
+    "07DA0wYQfBeAEb4qwJTSTs"
+   ],
+   "profile": "Unbeheizt",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (8)",
+   "net_floor_area": 29.506074905395508,
+   "guids": [
+    "0qklr2fUL5CuAK2ZmNrggQ"
+   ],
+   "profile": "Unbeheizt",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (9)",
+   "net_floor_area": 29.506074905395508,
+   "guids": [
+    "3QF1zC91j7OBHP83s_syz0"
+   ],
+   "profile": "Unbeheizt",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (10)",
+   "net_floor_area": 29.506074905395508,
+   "guids": [
+    "0GE4N5HQLFzgffVCVrWaUY"
+   ],
+   "profile": "Unbeheizt",
+   "heating": null,
+   "cooling": null
+  }
+ ],
+ "info": {
+  "granularity": "OpenStudio - BEM zones",
+  "station": "Penzing.AB",
+  "version": "26.2",
+  "cooling": false,
+  "fc": null,
+  "notes": [
+   "beheizt Wohnen und Aufenthalt: footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt: footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (2): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (2): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (3): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (3): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (4): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (4): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (5): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (5): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (6): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (6): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (7): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (7): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (8): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (8): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (9): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (9): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (10): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt (10): footprint hole ignored for the walls.",
+   "beheizt Wohnen und Aufenthalt: OG-1-Tür-02-1 has no matching exterior wall; not simulated.",
+   "beheizt Wohnen und Aufenthalt (2): OG-1-Tür-03-1 has no matching exterior wall; not simulated.",
+   "beheizt Wohnen und Aufenthalt (5): OG-1-Tür-07-1 has no matching exterior wall; not simulated.",
+   "beheizt Wohnen und Aufenthalt (6): 1OG-Balkon-4-1 has no matching exterior wall; not simulated.",
+   "beheizt Wohnen und Aufenthalt (6): OG-1-Tür-09-1 has no matching exterior wall; not simulated.",
+   "beheizt Wohnen und Aufenthalt (6): 1OG-Balkon-4-2 has no matching exterior wall; not simulated.",
+   "beheizt Wohnen und Aufenthalt (7): OG-1-Tür-01-1 has no matching exterior wall; not simulated.",
+   "beheizt Wohnen und Aufenthalt (8): OG-1-Tür-10-1 has no matching exterior wall; not simulated.",
+   "beheizt Wohnen und Aufenthalt (9): 1OG-Balkon-3-2 has no matching exterior wall; not simulated.",
+   "beheizt Wohnen und Aufenthalt (9): OG-1-Tür-08-1 has no matching exterior wall; not simulated.",
+   "beheizt Wohnen und Aufenthalt (9): 1OG-Balkon-3-1 has no matching exterior wall; not simulated.",
+   "1× ground floor: IFC layers give U = 3.70 W/m²K (plausible 0.05–3) -> default U-value (U-Value Calculator)",
+   "1× outdoors wall: IFC layers give U = 4.00 W/m²K (plausible 0.05–3) -> default U-value (U-Value Calculator)",
+   "1× surface wall: λ missing: Gips 275646950 -> typical massive construction",
+   "Implausible, replaced by the default U-value: Keller-A-05-4: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-Boden-05: IFC layers give U = 3.70 W/m²K (plausible 0.05–3)",
+   "Layer order assumed: walls outside first, slabs bottom first.",
+   "Implausible, replaced by the default U-value: Keller-A-02-4: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-Boden-02: IFC layers give U = 3.70 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-03-4: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-Boden-03: IFC layers give U = 3.70 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-04-4: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-Boden-04: IFC layers give U = 3.70 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-01-4: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-Boden-01: IFC layers give U = 3.70 W/m²K (plausible 0.05–3)",
+   "1× ground wall: IFC layers give U = 4.00 W/m²K (plausible 0.05–3) -> default U-value (U-Value Calculator)",
+   "Implausible, replaced by the default U-value: Keller-A-10-3: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-10-4: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-Boden-10: IFC layers give U = 3.70 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-08-4: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-Boden-08: IFC layers give U = 3.70 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-09-4: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-Boden-09: IFC layers give U = 3.70 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-07-4: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-Boden-07: IFC layers give U = 3.70 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-06-4: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-Boden-06: IFC layers give U = 3.70 W/m²K (plausible 0.05–3)",
+   "1× outdoors roof: IFC layers give U = 5.84 W/m²K (plausible 0.05–3) -> default U-value (U-Value Calculator)",
+   "Implausible, replaced by the default U-value: Dach-2: IFC layers give U = 5.84 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Dach-3: IFC layers give U = 5.84 W/m²K (plausible 0.05–3)",
+   "2× surface wall: no IFC element found behind the surface -> typical massive construction",
+   "Implausible, replaced by the default U-value: Dach-4: IFC layers give U = 5.84 W/m²K (plausible 0.05–3)",
+   "1× adiabatic wall: no IFC element found behind the surface -> typical massive construction",
+   "1× surface wall: no IFC element found behind the surface -> typical massive construction",
+   "2× ground wall: IFC layers give U = 4.00 W/m²K (plausible 0.05–3) -> default U-value (U-Value Calculator)",
+   "Implausible, replaced by the default U-value: Dach-1: IFC layers give U = 5.84 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-01-1: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Dach-5: IFC layers give U = 5.84 W/m²K (plausible 0.05–3)",
+   "2× adiabatic wall: no IFC element found behind the surface -> typical massive construction",
+   "Implausible, replaced by the default U-value: Keller-A-03-2: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-05-2: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-02-2: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-04-2: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-10-2: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-01-2: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-09-2: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-08-2: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-07-2: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)",
+   "Implausible, replaced by the default U-value: Keller-A-06-2: IFC layers give U = 4.00 W/m²K (plausible 0.05–3)"
+  ],
+  "theta_b": 26.0,
+  "limit": 1200.0,
+  "region": "B"
+ }
+}
