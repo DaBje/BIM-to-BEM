@@ -1,0 +1,1060 @@
+Program Version,EnergyPlus, Version 26.2.0-4bd7a1f26f, YMD=2026.12.08 10:35
+! <Version>, Version ID
+ Version, 26.2
+! <Timesteps per Hour>, #TimeSteps, Minutes per TimeStep {minutes}
+ Timesteps per Hour,  6, 10
+! <System Convergence Limits>, Minimum System TimeStep {minutes}, Max HVAC Iterations, Minimum Plant Iterations, Maximum Plant Iterations
+ System Convergence Limits, 1, 20, 2, 8
+! <Simulation Control>, Do Zone Sizing, Do System Sizing, Do Plant Sizing, Do Design Days, Do Weather Simulation, Do HVAC Sizing Simulation
+ Simulation Control, No, No, No, No, Yes, No
+! <Performance Precision Tradeoffs>, Use Coil Direct Simulation, Zone Radiant Exchange Algorithm, Override Mode, Number of Timestep In Hour, Force Euler Method, Minimum Number of Warmup Days, Force Suppress All Begin Environment Resets, Minimum System Timestep, MaxZoneTempDiff, MaxAllowedDelTemp
+ Performance Precision Tradeoffs, No, ScriptF, Normal, 6, No, 1, No, 1.0, 0.300, 0.0020
+! <Output Reporting Tolerances>, Tolerance for Time Heating Setpoint Not Met, Tolerance for Zone Cooling Setpoint Not Met Time
+ Output Reporting Tolerances, 0.200, 0.200, 
+! <Site:GroundTemperature:BuildingSurface>,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+ Site:GroundTemperature:BuildingSurface,   5.74,   4.38,   4.08,   4.49,   6.54,   8.74,  10.75,  12.16,  12.49,  11.69,   9.94,   7.81
+! <Site:GroundTemperature:FCfactorMethod>,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+ Site:GroundTemperature:FCfactorMethod,   0.74,  -0.01,   1.31,   3.38,   8.77,  12.94,  15.75,  16.60,  15.15,  11.91,   7.59,   3.58
+! <Site:GroundTemperature:Shallow>,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+ Site:GroundTemperature:Shallow,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00
+! <Site:GroundTemperature:Deep>,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+ Site:GroundTemperature:Deep,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00
+! <Site:GroundReflectance>,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+ Site:GroundReflectance,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20
+! <Site:GroundReflectance:SnowModifier>, Normal, Daylighting {dimensionless}
+ Site:GroundReflectance:SnowModifier,   1.000,   1.000
+! <Site:GroundReflectance:Snow>,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+ Site:GroundReflectance:Snow,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20
+! <Site:GroundReflectance:Snow:Daylighting>,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+ Site:GroundReflectance:Snow:Daylighting,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20
+! <Environment:Weather Station>,Wind Sensor Height Above Ground {m},Wind Speed Profile Exponent {},Wind Speed Profile Boundary Layer Thickness {m},Air Temperature Sensor Height Above Ground {m},Wind Speed Modifier Coefficient-Internal,Temperature Modifier Coefficient-Internal
+Environment:Weather Station,10.000,0.140,270.000,1.500,1.586,0.010
+! <Site:Location>, Location Name, Latitude {N+/S- Deg}, Longitude {E+/W- Deg},  Time Zone Number {GMT+/-}, Elevation {m},  Standard Pressure at Elevation {Pa}, Standard RhoAir at Elevation
+Site:Location,Penzing.AB BW DEU SRC-TMYx WMO#=108570,48.07,10.91,1.00,627.70,94008,1.1173
+! <Site Water Mains Temperature Information>,Calculation Method{},Water Mains Temperature Schedule Name{},Annual Average Outdoor Air Temperature{C},Maximum Difference In Monthly Average Outdoor Air Temperatures{deltaC},Fixed Default Water Mains Temperature{C}
+Site Water Mains Temperature Information,FixedDefault,NA,NA,NA,10.0
+! <Building Information>, Building Name,North Axis {deg},Terrain,  Loads Convergence Tolerance Value,Temperature Convergence Tolerance Value,  Solar Distribution,Maximum Number of Warmup Days,Minimum Number of Warmup Days
+ Building Information,BIM to BPS,0.000,Suburbs,0.04000,0.40000,FullExterior,25,6
+! <Inside Convection Algorithm>, Algorithm {Simple | TARP | CeilingDiffuser | AdaptiveConvectionAlgorithm}
+Inside Convection Algorithm,TARP
+! <Outside Convection Algorithm>, Algorithm {SimpleCombined | TARP | MoWitt | DOE-2 | AdaptiveConvectionAlgorithm}
+Outside Convection Algorithm,DOE-2
+! <Sky Radiance Distribution>, Value {Anisotropic}
+Sky Radiance Distribution,Anisotropic
+! <Zone Air Solution Algorithm>, Algorithm {ThirdOrderBackwardDifference | AnalyticalSolution | EulerMethod}, Space Heat Balance Sizing, Space Heat Balance Simulation
+ Zone Air Solution Algorithm, ThirdOrderBackwardDifference, No, No
+! <Zone Air Carbon Dioxide Balance Simulation>, Simulation {Yes/No}, Carbon Dioxide Concentration
+ Zone Air Carbon Dioxide Balance Simulation, No,N/A
+! <Zone Air Generic Contaminant Balance Simulation>, Simulation {Yes/No}, Generic Contaminant Concentration
+ Zone Air Generic Contaminant Balance Simulation, No,N/A
+! <Zone Air Mass Flow Balance Simulation>, Enforce Mass Balance, Adjust Zone Mixing and Return {AdjustMixingOnly | AdjustReturnOnly | AdjustMixingThenReturn | AdjustReturnThenMixing | None}, Adjust Zone Infiltration {AddInfiltration | AdjustInfiltration | None}, Infiltration Zones {MixingSourceZonesOnly | AllZones}
+ Zone Air Mass Flow Balance Simulation, No,N/A,N/A,N/A
+! <HVACSystemRootFindingAlgorithm>, Value {RegulaFalsi | Bisection | BisectionThenRegulaFalsi | RegulaFalsiThenBisection}
+ HVACSystemRootFindingAlgorithm, RegulaFalsi
+! <Environment:Site Atmospheric Variation>,Wind Speed Profile Exponent {},Wind Speed Profile Boundary Layer Thickness {m},Air Temperature Gradient Coefficient {K/m}
+Environment:Site Atmospheric Variation,0.22000,370.000,0.00650
+! <Shadowing/Sun Position Calculations Annual Simulations>, Shading Calculation Method, Shading Calculation Update Frequency Method, Shading Calculation Update Frequency {days}, Maximum Figures in Shadow Overlap Calculations {}, Polygon Clipping Algorithm, Pixel Counting Resolution, Sky Diffuse Modeling Algorithm, Output External Shading Calculation Results, Disable Self-Shading Within Shading Zone Groups, Disable Self-Shading From Shading Zone Groups to Other Zones
+Shadowing/Sun Position Calculations Annual Simulations,PolygonClipping,Periodic,20,15000,SutherlandHodgman,512,SimpleSkyDiffuseModeling,No,No,No
+! <Surface Geometry>,Starting Corner,Vertex Input Direction,Coordinate System,Daylight Reference Point Coordinate System,Rectangular (Simple) Surface Coordinate System
+ Surface Geometry,UpperLeftCorner,Counterclockwise,WorldCoordinateSystem,RelativeCoordinateSystem,RelativeToZoneOrigin
+! <Surface Heat Transfer Algorithm>, Value {CTF - ConductionTransferFunction | EMPD - MoisturePenetrationDepthConductionTransferFunction | CondFD - ConductionFiniteDifference | HAMT - CombinedHeatAndMoistureFiniteElement} - Description,Inside Surface Max Temperature Limit{C}, Surface Convection Coefficient Lower Limit {W/m2-K}, Surface Convection Coefficient Upper Limit {W/m2-K}
+Surface Heat Transfer Algorithm, CTF - ConductionTransferFunction,200,0.10,1000.0
+! <Shading Summary>, Number of Fixed Detached Shades, Number of Building Detached Shades, Number of Attached Shades
+ Shading Summary,0,0,0
+! <Zone Summary>, Number of Zones, Number of Zone Surfaces, Number of SubSurfaces
+ Zone Summary,140,1315,146
+! <Zone Information>,Zone Name,North Axis {deg},Origin X-Coordinate {m},Origin Y-Coordinate {m},Origin Z-Coordinate {m},Centroid X-Coordinate {m},Centroid Y-Coordinate {m},Centroid Z-Coordinate {m},Type,Zone Multiplier,Zone List Multiplier,Minimum X {m},Maximum X {m},Minimum Y {m},Maximum Y {m},Minimum Z {m},Maximum Z {m},Ceiling Height {m},Volume {m3},Zone Inside Convection Algorithm {Simple-Detailed-CeilingDiffuser-TrombeWall},Zone Outside Convection Algorithm {Simple-Detailed-Tarp-MoWitt-DOE-2-BLAST}, Floor Area {m2},Exterior Gross Wall Area {m2},Exterior Net Wall Area {m2},Exterior Window Area {m2}, Number of Surfaces, Number of SubSurfaces, Number of Shading SubSurfaces,  Part of Total Building Area
+ Zone Information, 01.0.1 _ KELLERRAUM-01-1,0.0,0.00,0.00,0.00,-0.85,-6.00,-1.62,1,1,1,-5.01,3.71,-9.85,-2.03,-2.81,-0.43,2.38,80.09,TARP,DOE-2,33.65,17.80,17.32,0.47,7,1,0,Yes
+ Zone Information, 01.0.2 _ KELLERRAUM-01-2,0.0,0.00,0.00,0.00,-4.47,-4.34,-1.62,1,1,1,-6.31,-2.82,-6.05,-2.62,-2.81,-0.43,2.38,14.93,TARP,DOE-2,6.27,6.19,5.85,0.34,6,1,0,Yes
+ Zone Information, 01.0.3 _ FLUR-01-1,0.0,0.00,0.00,0.00,-1.40,-2.34,-1.60,1,1,1,-4.11,1.30,-4.65,0.00,-2.81,-0.43,2.38,27.99,TARP,DOE-2,11.76,0.00,0.00,0.00,8,0,0,Yes
+ Zone Information, 01.1.1 _ WOHNEN _ KOCHEN-01-1,0.0,0.00,0.00,0.00,-1.46,-5.50,1.11,1,1,1,-6.33,3.78,-9.89,-1.76,-0.25,2.35,2.60,109.12,TARP,DOE-2,41.85,38.79,29.78,9.01,15,3,0,Yes
+ Zone Information, 01.1.2 _ WC-01-1,0.0,0.00,0.00,0.00,-3.08,-3.30,1.18,1,1,1,-4.14,-2.02,-4.56,-2.03,-0.25,2.35,2.60,6.24,TARP,DOE-2,2.35,2.66,2.10,0.56,8,1,0,Yes
+ Zone Information, 01.1.3 _ FLUR-01-2,0.0,0.00,0.00,0.00,-0.96,-1.99,1.26,1,1,1,-3.28,1.28,-4.01,0.07,-0.25,2.35,2.60,13.44,TARP,DOE-2,8.87,16.27,13.36,0.00,7,1,0,Yes
+ Zone Information, 1.2.1 _ ZIMMER-1-1,0.0,0.00,0.00,0.00,0.98,-4.99,3.79,1,1,1,-1.92,3.78,-7.88,-1.91,2.53,5.05,2.52,44.54,TARP,DOE-2,17.67,21.30,17.56,3.74,6,1,0,Yes
+ Zone Information, 1.2.1 _ ZIMMER-1-1 2,0.0,0.00,0.00,0.00,-30.60,-25.15,3.79,1,1,1,-33.57,-27.91,-28.04,-22.10,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,7,1,0,Yes
+ Zone Information, 1.2.2 _ ZIMMER-1-2,0.0,0.00,0.00,0.00,-2.31,-6.95,3.79,1,1,1,-5.07,0.59,-9.89,-3.94,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,7,1,0,Yes
+ Zone Information, 1.2.2 _ ZIMMER-1-2 2,0.0,0.00,0.00,0.00,-33.94,-27.13,3.79,1,1,1,-36.72,-31.06,-30.05,-24.11,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,9,1,0,Yes
+ Zone Information, 1.2.3 _ BAD _ WC-1-1,0.0,0.00,0.00,0.00,-2.34,-2.94,3.77,1,1,1,-6.33,1.37,-6.10,0.07,2.53,5.05,2.52,37.77,TARP,DOE-2,19.77,25.33,22.86,2.47,11,2,0,Yes
+ Zone Information, 1.2.3 _ BAD _ WC-1-1 2,0.0,0.00,0.00,0.00,-36.18,-24.41,3.79,1,1,1,-37.98,-34.52,-26.12,-22.74,2.53,5.05,2.52,15.40,TARP,DOE-2,6.00,6.56,5.57,0.98,9,1,0,Yes
+ Zone Information, 1.2.4 _ FLUR-1-3,0.0,0.00,0.00,0.00,-2.30,-2.87,3.77,1,1,1,-6.33,1.28,-5.96,0.07,2.53,5.05,2.52,36.82,TARP,DOE-2,18.45,24.89,24.89,0.00,10,0,0,Yes
+ Zone Information, 1.2.4 _ FLUR-1-3 2,0.0,0.00,0.00,0.00,-33.10,-22.45,3.76,1,1,1,-35.79,-30.41,-24.72,-20.12,2.53,5.05,2.52,18.76,TARP,DOE-2,12.32,12.29,10.80,1.48,9,1,0,Yes
+ Zone Information, 1.3.1 _ ZIMMER-1-3,0.0,0.00,0.00,0.00,0.92,-4.88,6.48,1,1,1,-1.92,3.78,-7.88,-1.91,5.23,7.75,2.52,44.53,TARP,DOE-2,18.34,21.30,17.56,3.74,7,1,0,Yes
+ Zone Information, 1.3.1 _ ZIMMER-1-3 2,0.0,0.00,0.00,0.00,-30.82,-25.12,6.49,1,1,1,-33.57,-28.08,-28.04,-22.21,5.23,7.75,2.52,41.59,TARP,DOE-2,16.50,8.92,5.17,3.74,6,1,0,Yes
+ Zone Information, 1.3.2 _ ZIMMER-1-4,0.0,0.00,0.00,0.00,-2.17,-6.85,6.48,1,1,1,-4.90,0.59,-9.78,-3.94,5.23,7.75,2.52,41.60,TARP,DOE-2,17.13,8.92,5.18,3.74,8,1,0,Yes
+ Zone Information, 1.3.2 _ ZIMMER-1-4 2,0.0,0.00,0.00,0.00,-33.81,-27.02,6.49,1,1,1,-36.55,-31.06,-29.94,-24.11,5.23,7.75,2.52,41.60,TARP,DOE-2,16.50,8.92,5.18,3.74,7,1,0,Yes
+ Zone Information, 1.3.3 _ BAD _ WC-1-1,0.0,0.00,0.00,0.00,-4.65,-4.33,6.33,1,1,1,-6.16,-3.22,-5.85,-2.79,5.23,7.75,2.52,11.83,TARP,DOE-2,9.39,5.04,4.05,0.98,7,1,0,Yes
+ Zone Information, 1.3.3 _ BAD _ WC-1-1 2,0.0,0.00,0.00,0.00,-36.36,-24.45,6.49,1,1,1,-37.81,-34.86,-26.01,-22.95,5.23,7.75,2.52,11.83,TARP,DOE-2,4.69,5.04,4.05,0.98,6,1,0,Yes
+ Zone Information, 1.3.4 _ FLUR-1-4,0.0,0.00,0.00,0.00,-1.52,-2.31,6.28,1,1,1,-4.48,1.28,-4.77,0.07,5.23,7.75,2.52,31.55,TARP,DOE-2,25.04,19.35,17.87,1.48,8,1,0,Yes
+ Zone Information, 1.3.4 _ FLUR-1-4 2,0.0,0.00,0.00,0.00,-33.35,-22.58,6.49,1,1,1,-36.13,-30.58,-24.94,-20.23,5.23,7.75,2.52,30.07,TARP,DOE-2,11.94,12.80,11.31,1.48,8,1,0,Yes
+ Zone Information, 02.0.1 _ KELLERRAUM-02-1,0.0,0.00,0.00,0.00,-6.98,-9.97,-1.62,1,1,1,-11.34,-2.62,-13.88,-6.06,-2.81,-0.43,2.38,80.09,TARP,DOE-2,33.65,17.80,17.32,0.47,7,1,0,Yes
+ Zone Information, 02.0.2 _ KELLERRAUM-02-2,0.0,0.00,0.00,0.00,-10.80,-8.37,-1.62,1,1,1,-12.64,-9.14,-10.08,-6.65,-2.81,-0.43,2.38,14.93,TARP,DOE-2,6.27,6.19,5.85,0.34,6,1,0,Yes
+ Zone Information, 02.0.3 _ FLUR-02-1,0.0,0.00,0.00,0.00,-7.73,-6.37,-1.60,1,1,1,-10.44,-5.03,-8.69,-4.03,-2.81,-0.43,2.38,27.99,TARP,DOE-2,11.76,0.00,0.00,0.00,8,0,0,Yes
+ Zone Information, 02.1.1 _ WOHNEN _ KOCHEN-02-1,0.0,0.00,0.00,0.00,-7.61,-9.47,1.12,1,1,1,-12.66,-2.59,-13.92,-5.82,-0.25,2.35,2.60,108.48,TARP,DOE-2,41.23,26.07,17.07,9.01,14,3,0,Yes
+ Zone Information, 02.1.2 _ WC-02-1,0.0,0.00,0.00,0.00,-9.41,-7.33,1.18,1,1,1,-10.47,-8.35,-8.59,-6.06,-0.25,2.35,2.60,6.24,TARP,DOE-2,2.35,2.66,2.10,0.56,8,1,0,Yes
+ Zone Information, 02.1.3 _ FLUR-02-2,0.0,0.00,0.00,0.00,-7.35,-6.02,1.25,1,1,1,-9.61,-5.09,-8.04,-3.99,-0.25,2.35,2.60,13.13,TARP,DOE-2,8.87,10.03,7.12,0.00,7,1,0,Yes
+ Zone Information, 2.2.1 _ ZIMMER-2-1,0.0,0.00,0.00,0.00,-5.38,-9.04,3.79,1,1,1,-8.25,-2.59,-11.91,-5.97,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,7,1,0,Yes
+ Zone Information, 2.2.1 _ ZIMMER-2-1 2,0.0,0.00,0.00,0.00,-36.92,-29.18,3.79,1,1,1,-39.85,-34.24,-32.07,-26.21,2.53,5.05,2.52,43.12,TARP,DOE-2,17.11,9.42,5.68,3.74,9,1,0,Yes
+ Zone Information, 2.2.2 _ ZIMMER-2-2,0.0,0.00,0.00,0.00,-8.56,-10.94,3.79,1,1,1,-11.40,-5.74,-13.92,-7.98,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,7,1,0,Yes
+ Zone Information, 2.2.2 _ ZIMMER-2-2 2,0.0,0.00,0.00,0.00,-40.03,-31.24,3.79,1,1,1,-43.00,-37.39,-34.08,-28.21,2.53,5.05,2.52,43.12,TARP,DOE-2,17.11,9.42,5.68,3.74,8,1,0,Yes
+ Zone Information, 2.2.3 _ BAD _ WC-2-1,0.0,0.00,0.00,0.00,-8.69,-6.91,3.77,1,1,1,-12.66,-5.09,-9.99,-3.99,2.53,5.05,2.52,36.30,TARP,DOE-2,18.32,18.84,16.37,2.47,11,2,0,Yes
+ Zone Information, 2.2.3 _ BAD _ WC-2-1 2,0.0,0.00,0.00,0.00,-40.25,-26.88,3.78,1,1,1,-44.31,-36.79,-30.08,-24.15,2.53,5.05,2.52,34.64,TARP,DOE-2,13.88,18.84,18.84,0.00,15,0,0,Yes
+ Zone Information, 2.2.4 _ FLUR-2-3,0.0,0.00,0.00,0.00,-8.67,-6.95,3.78,1,1,1,-12.66,-5.00,-10.14,-3.99,2.53,5.05,2.52,37.45,TARP,DOE-2,19.63,18.84,18.84,0.00,12,0,0,Yes
+ Zone Information, 2.2.4 _ FLUR-2-3 2,0.0,0.00,0.00,0.00,-40.28,-26.83,3.78,1,1,1,-44.31,-36.79,-30.08,-24.15,2.53,5.05,2.52,32.49,TARP,DOE-2,13.03,18.84,16.37,2.47,15,2,0,Yes
+ Zone Information, 2.3.1 _ ZIMMER-2-3,0.0,0.00,0.00,0.00,-5.51,-8.98,6.48,1,1,1,-8.25,-2.76,-11.91,-6.08,5.23,7.75,2.52,41.59,TARP,DOE-2,17.13,8.92,5.17,3.74,7,1,0,Yes
+ Zone Information, 2.3.1 _ ZIMMER-2-3 2,0.0,0.00,0.00,0.00,-37.09,-29.25,6.50,1,1,1,-39.90,-34.41,-32.07,-26.24,5.23,7.75,2.52,41.59,TARP,DOE-2,16.19,8.92,5.17,3.74,6,1,0,Yes
+ Zone Information, 2.3.2 _ ZIMMER-2-4,0.0,0.00,0.00,0.00,-8.50,-10.88,6.48,1,1,1,-11.23,-5.74,-13.81,-7.98,5.23,7.75,2.52,41.60,TARP,DOE-2,17.13,8.92,5.18,3.74,8,1,0,Yes
+ Zone Information, 2.3.2 _ ZIMMER-2-4 2,0.0,0.00,0.00,0.00,-40.07,-31.10,6.50,1,1,1,-42.88,-37.39,-33.97,-28.14,5.23,7.75,2.52,41.60,TARP,DOE-2,16.20,8.92,5.18,3.74,7,1,0,Yes
+ Zone Information, 2.3.3 _ BAD _ WC-2-1,0.0,0.00,0.00,0.00,-10.98,-8.37,6.33,1,1,1,-12.49,-9.55,-9.88,-6.83,5.23,7.75,2.52,11.83,TARP,DOE-2,9.39,5.04,4.05,0.98,7,1,0,Yes
+ Zone Information, 2.3.3 _ BAD _ WC-2-1 2,0.0,0.00,0.00,0.00,-42.67,-28.51,6.33,1,1,1,-44.14,-41.19,-30.04,-26.99,5.23,7.75,2.52,11.83,TARP,DOE-2,9.21,5.04,4.05,0.98,8,1,0,Yes
+ Zone Information, 2.3.4 _ FLUR-2-4,0.0,0.00,0.00,0.00,-7.96,-6.36,6.28,1,1,1,-10.81,-5.26,-8.81,-4.10,5.23,7.75,2.52,30.07,TARP,DOE-2,23.87,12.80,11.31,1.48,8,1,0,Yes
+ Zone Information, 2.3.4 _ FLUR-2-4 2,0.0,0.00,0.00,0.00,-39.51,-26.49,6.35,1,1,1,-42.46,-36.91,-28.97,-24.26,5.23,7.75,2.52,30.07,TARP,DOE-2,19.40,12.80,11.31,1.48,9,1,0,Yes
+ Zone Information, 03.0.1 _ KELLERRAUM-03-1,0.0,0.00,0.00,0.00,-13.49,-14.09,-1.62,1,1,1,-17.67,-8.95,-17.91,-10.10,-2.81,-0.43,2.38,80.09,TARP,DOE-2,33.65,17.80,17.32,0.47,7,1,0,Yes
+ Zone Information, 03.0.2 _ KELLERRAUM-03-2,0.0,0.00,0.00,0.00,-17.13,-12.40,-1.62,1,1,1,-18.96,-15.47,-14.12,-10.68,-2.81,-0.43,2.38,14.93,TARP,DOE-2,6.27,6.19,5.85,0.34,6,1,0,Yes
+ Zone Information, 03.0.3 _ FLUR-03-1,0.0,0.00,0.00,0.00,-14.03,-10.34,-1.60,1,1,1,-16.77,-11.36,-12.72,-8.06,-2.81,-0.43,2.38,27.99,TARP,DOE-2,11.76,0.00,0.00,0.00,8,0,0,Yes
+ Zone Information, 03.1.1 _ WOHNEN _ KOCHEN-03-1,0.0,0.00,0.00,0.00,-14.06,-13.60,1.12,1,1,1,-18.99,-8.92,-17.95,-9.85,-0.25,2.35,2.60,108.49,TARP,DOE-2,41.23,26.07,17.07,9.01,14,3,0,Yes
+ Zone Information, 03.1.2 _ WC-03-1,0.0,0.00,0.00,0.00,-15.74,-11.36,1.18,1,1,1,-16.80,-14.68,-12.62,-10.09,-0.25,2.35,2.60,6.24,TARP,DOE-2,2.35,2.66,2.10,0.56,8,1,0,Yes
+ Zone Information, 03.1.3 _ FLUR-03-2,0.0,0.00,0.00,0.00,-13.65,-9.99,1.25,1,1,1,-15.94,-11.42,-12.08,-8.02,-0.25,2.35,2.60,13.13,TARP,DOE-2,8.87,10.03,7.12,0.00,7,1,0,Yes
+ Zone Information, 3.2.1 _ ZIMMER-3-1,0.0,0.00,0.00,0.00,-11.62,-13.06,3.79,1,1,1,-14.58,-8.92,-15.94,-10.00,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,7,1,0,Yes
+ Zone Information, 3.2.1 _ ZIMMER-3-1 2,0.0,0.00,0.00,0.00,-43.48,-33.04,3.79,1,1,1,-46.23,-40.70,-35.90,-30.16,2.53,5.05,2.52,41.59,TARP,DOE-2,16.50,0.00,0.00,0.00,8,0,0,Yes
+ Zone Information, 3.2.2 _ ZIMMER-3-2,0.0,0.00,0.00,0.00,-14.95,-15.03,3.79,1,1,1,-17.73,-12.07,-17.95,-12.01,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,7,1,0,Yes
+ Zone Information, 3.2.2 _ ZIMMER-3-2 2,0.0,0.00,0.00,0.00,-46.61,-35.03,3.79,1,1,1,-49.38,-43.85,-37.90,-32.17,2.53,5.05,2.52,41.59,TARP,DOE-2,16.50,0.00,0.00,0.00,7,0,0,Yes
+ Zone Information, 3.2.3 _ BAD _ WC-3-1,0.0,0.00,0.00,0.00,-15.07,-11.02,3.78,1,1,1,-18.99,-11.42,-14.02,-8.02,2.53,5.05,2.52,36.30,TARP,DOE-2,18.33,18.84,16.37,2.47,11,2,0,Yes
+ Zone Information, 3.2.3 _ BAD _ WC-3-1 2,0.0,0.00,0.00,0.00,-46.73,-31.21,3.78,1,1,1,-50.64,-43.07,-34.18,-28.18,2.53,5.05,2.52,36.30,TARP,DOE-2,18.33,18.84,18.84,0.00,12,0,0,Yes
+ Zone Information, 3.2.4 _ FLUR-3-3,0.0,0.00,0.00,0.00,-15.04,-11.04,3.78,1,1,1,-18.99,-11.33,-14.17,-8.02,2.53,5.05,2.52,37.45,TARP,DOE-2,19.63,18.84,18.84,0.00,13,0,0,Yes
+ Zone Information, 3.2.4 _ FLUR-3-3 2,0.0,0.00,0.00,0.00,-46.73,-31.21,3.78,1,1,1,-50.64,-42.98,-34.33,-28.18,2.53,5.05,2.52,37.45,TARP,DOE-2,19.64,18.84,16.37,2.47,13,2,0,Yes
+ Zone Information, 3.3.1 _ ZIMMER-3-3,0.0,0.00,0.00,0.00,-11.84,-13.01,6.48,1,1,1,-14.58,-9.09,-15.94,-10.11,5.23,7.75,2.52,41.59,TARP,DOE-2,17.13,8.92,5.17,3.74,7,1,0,Yes
+ Zone Information, 3.3.1 _ ZIMMER-3-3 2,0.0,0.00,0.00,0.00,-43.49,-33.16,6.48,1,1,1,-46.23,-40.74,-36.11,-30.27,5.23,7.75,2.52,41.59,TARP,DOE-2,17.13,8.92,5.17,3.74,8,1,0,Yes
+ Zone Information, 3.3.2 _ ZIMMER-3-4,0.0,0.00,0.00,0.00,-14.83,-14.91,6.48,1,1,1,-17.56,-12.07,-17.84,-12.01,5.23,7.75,2.52,41.60,TARP,DOE-2,17.13,8.92,5.18,3.74,8,1,0,Yes
+ Zone Information, 3.3.2 _ ZIMMER-3-4 2,0.0,0.00,0.00,0.00,-46.48,-35.06,6.48,1,1,1,-49.21,-43.72,-38.01,-32.17,5.23,7.75,2.52,41.60,TARP,DOE-2,17.13,8.92,5.18,3.74,9,1,0,Yes
+ Zone Information, 3.3.3 _ BAD _ WC-3-1,0.0,0.00,0.00,0.00,-17.31,-12.40,6.33,1,1,1,-18.82,-15.87,-13.91,-10.86,5.23,7.75,2.52,11.83,TARP,DOE-2,9.39,5.04,4.05,0.98,7,1,0,Yes
+ Zone Information, 3.3.3 _ BAD _ WC-3-1 2,0.0,0.00,0.00,0.00,-48.96,-32.56,6.33,1,1,1,-50.47,-47.52,-34.07,-31.02,5.23,7.75,2.52,11.83,TARP,DOE-2,9.39,5.04,4.05,0.98,7,1,0,Yes
+ Zone Information, 3.3.4 _ FLUR-3-4,0.0,0.00,0.00,0.00,-14.38,-10.54,6.28,1,1,1,-17.14,-11.59,-12.84,-8.13,5.23,7.75,2.52,30.07,TARP,DOE-2,23.87,12.80,11.32,1.48,8,1,0,Yes
+ Zone Information, 3.3.4 _ FLUR-3-4 2,0.0,0.00,0.00,0.00,-46.03,-30.70,6.28,1,1,1,-48.79,-43.24,-33.00,-28.29,5.23,7.75,2.52,30.07,TARP,DOE-2,23.87,12.80,11.32,1.48,8,1,0,Yes
+ Zone Information, 04.0.1 _ KELLERRAUM-04-1,0.0,0.00,0.00,0.00,-19.84,-18.10,-1.62,1,1,1,-24.00,-15.28,-21.94,-14.13,-2.81,-0.43,2.38,80.09,TARP,DOE-2,33.65,17.80,17.32,0.47,7,1,0,Yes
+ Zone Information, 04.0.2 _ KELLERRAUM-04-2,0.0,0.00,0.00,0.00,-23.46,-16.44,-1.62,1,1,1,-25.29,-21.80,-18.15,-14.72,-2.81,-0.43,2.38,14.93,TARP,DOE-2,6.27,6.19,5.85,0.34,6,1,0,Yes
+ Zone Information, 04.0.3 _ FLUR-04-1,0.0,0.00,0.00,0.00,-20.39,-14.44,-1.60,1,1,1,-23.10,-17.69,-16.75,-12.10,-2.81,-0.43,2.38,27.99,TARP,DOE-2,11.76,0.00,0.00,0.00,8,0,0,Yes
+ Zone Information, 04.1.1 _ WOHNEN _ KOCHEN-04-1,0.0,0.00,0.00,0.00,-20.44,-17.74,1.05,1,1,1,-25.32,-15.25,-21.98,-13.89,-0.25,2.35,2.60,108.49,TARP,DOE-2,41.61,26.07,17.07,9.01,15,3,0,Yes
+ Zone Information, 04.1.2 _ WC-04-1,0.0,0.00,0.00,0.00,-22.07,-15.37,1.05,1,1,1,-23.13,-21.00,-16.66,-14.13,-0.25,2.35,2.60,6.24,TARP,DOE-2,2.35,2.66,2.10,0.56,7,1,0,Yes
+ Zone Information, 04.1.3 _ FLUR-04-2,0.0,0.00,0.00,0.00,-20.01,-14.08,1.05,1,1,1,-22.27,-17.75,-16.11,-12.05,-0.25,2.35,2.60,13.13,TARP,DOE-2,8.87,10.03,7.12,0.00,6,1,0,Yes
+ Zone Information, 4.2.1 _ ZIMMER-4-1,0.0,0.00,0.00,0.00,-18.05,-17.11,3.79,1,1,1,-20.91,-15.25,-19.98,-14.03,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,7,1,0,Yes
+ Zone Information, 4.2.1 _ ZIMMER-4-1 2,0.0,0.00,0.00,0.00,-49.81,-37.07,3.79,1,1,1,-52.56,-47.03,-39.93,-34.20,2.53,5.05,2.52,41.59,TARP,DOE-2,16.50,0.00,0.00,0.00,7,0,0,Yes
+ Zone Information, 4.2.2 _ ZIMMER-4-2,0.0,0.00,0.00,0.00,-21.29,-19.04,3.79,1,1,1,-24.06,-18.40,-21.98,-16.04,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,8,1,0,Yes
+ Zone Information, 4.2.2 _ ZIMMER-4-2 2,0.0,0.00,0.00,0.00,-52.94,-39.06,3.79,1,1,1,-55.71,-50.18,-41.94,-36.20,2.53,5.05,2.52,41.59,TARP,DOE-2,16.50,0.00,0.00,0.00,7,0,0,Yes
+ Zone Information, 4.2.3 _ BAD _ WC-4-1,0.0,0.00,0.00,0.00,-23.52,-16.37,3.79,1,1,1,-25.32,-21.86,-18.05,-14.67,2.53,5.05,2.52,15.40,TARP,DOE-2,6.00,6.55,5.57,0.98,8,1,0,Yes
+ Zone Information, 4.2.3 _ BAD _ WC-4-1 2,0.0,0.00,0.00,0.00,-53.02,-35.23,3.78,1,1,1,-56.97,-49.40,-38.21,-32.22,2.53,5.05,2.52,36.30,TARP,DOE-2,18.33,18.84,18.84,0.00,11,0,0,Yes
+ Zone Information, 4.2.4 _ FLUR-4-3,0.0,0.00,0.00,0.00,-20.43,-14.41,3.76,1,1,1,-23.13,-17.75,-16.66,-12.05,2.53,5.05,2.52,18.76,TARP,DOE-2,12.32,12.29,10.81,1.48,9,1,0,Yes
+ Zone Information, 4.2.4 _ FLUR-4-3 2,0.0,0.00,0.00,0.00,-53.06,-35.25,3.78,1,1,1,-56.97,-49.31,-38.36,-32.22,2.53,5.05,2.52,37.46,TARP,DOE-2,19.64,18.84,16.37,2.47,12,2,0,Yes
+ Zone Information, 4.3.1 _ ZIMMER-4-3,0.0,0.00,0.00,0.00,-18.16,-17.06,6.49,1,1,1,-20.91,-15.42,-19.98,-14.14,5.23,7.75,2.52,41.59,TARP,DOE-2,16.50,8.92,5.17,3.74,6,1,0,Yes
+ Zone Information, 4.3.1 _ ZIMMER-4-3 2,0.0,0.00,0.00,0.00,-49.82,-37.19,6.48,1,1,1,-52.56,-47.07,-40.14,-34.30,5.23,7.75,2.52,41.59,TARP,DOE-2,17.13,8.92,5.17,3.74,8,1,0,Yes
+ Zone Information, 4.3.2 _ ZIMMER-4-4,0.0,0.00,0.00,0.00,-21.15,-18.96,6.49,1,1,1,-23.89,-18.40,-21.88,-16.04,5.23,7.75,2.52,41.60,TARP,DOE-2,16.50,8.92,5.18,3.74,7,1,0,Yes
+ Zone Information, 4.3.2 _ ZIMMER-4-4 2,0.0,0.00,0.00,0.00,-52.81,-39.09,6.48,1,1,1,-55.54,-50.05,-42.04,-36.20,5.23,7.75,2.52,41.60,TARP,DOE-2,17.13,8.92,5.18,3.74,9,1,0,Yes
+ Zone Information, 4.3.3 _ BAD _ WC-4-1,0.0,0.00,0.00,0.00,-23.65,-16.44,6.49,1,1,1,-25.15,-22.20,-17.94,-14.89,5.23,7.75,2.52,11.83,TARP,DOE-2,4.69,5.04,4.05,0.98,6,1,0,Yes
+ Zone Information, 4.3.3 _ BAD _ WC-4-1 2,0.0,0.00,0.00,0.00,-55.29,-36.59,6.33,1,1,1,-56.80,-53.85,-38.11,-35.05,5.23,7.75,2.52,11.83,TARP,DOE-2,9.39,5.04,4.05,0.98,7,1,0,Yes
+ Zone Information, 4.3.4 _ FLUR-4-4,0.0,0.00,0.00,0.00,-20.67,-14.55,6.49,1,1,1,-23.47,-17.92,-16.87,-12.16,5.23,7.75,2.52,30.07,TARP,DOE-2,11.94,12.80,11.31,1.48,8,1,0,Yes
+ Zone Information, 4.3.4 _ FLUR-4-4 2,0.0,0.00,0.00,0.00,-52.36,-34.73,6.28,1,1,1,-55.12,-49.57,-37.03,-32.32,5.23,7.75,2.52,30.07,TARP,DOE-2,23.87,12.80,11.32,1.48,8,1,0,Yes
+ Zone Information, 05.0.1 _ KELLERRAUM-05-1,0.0,0.00,0.00,0.00,-26.15,-22.16,-1.62,1,1,1,-30.33,-21.61,-25.98,-18.16,-2.81,-0.43,2.38,80.09,TARP,DOE-2,33.65,17.80,17.32,0.47,7,1,0,Yes
+ Zone Information, 05.0.2 _ KELLERRAUM-05-2,0.0,0.00,0.00,0.00,-29.79,-20.47,-1.62,1,1,1,-31.62,-28.13,-22.18,-18.75,-2.81,-0.43,2.38,14.93,TARP,DOE-2,6.27,6.19,5.85,0.34,6,1,0,Yes
+ Zone Information, 05.0.3 _ FLUR-05-1,0.0,0.00,0.00,0.00,-26.69,-18.41,-1.60,1,1,1,-29.43,-24.02,-20.78,-16.13,-2.81,-0.43,2.38,27.99,TARP,DOE-2,11.76,0.00,0.00,0.00,8,0,0,Yes
+ Zone Information, 05.1.1 _ WOHNEN _ KOCHEN-05-1,0.0,0.00,0.00,0.00,-26.69,-21.80,1.05,1,1,1,-31.65,-21.58,-26.02,-17.92,-0.25,2.35,2.60,108.49,TARP,DOE-2,41.61,26.07,17.07,9.01,15,3,0,Yes
+ Zone Information, 05.1.2 _ WC-05-1,0.0,0.00,0.00,0.00,-28.39,-19.45,1.05,1,1,1,-29.46,-27.33,-20.69,-18.16,-0.25,2.35,2.60,6.24,TARP,DOE-2,2.35,2.66,2.10,0.56,7,1,0,Yes
+ Zone Information, 05.1.3 _ FLUR-05-2,0.0,0.00,0.00,0.00,-26.30,-18.05,1.05,1,1,1,-28.60,-24.08,-20.14,-16.09,-0.25,2.35,2.60,13.13,TARP,DOE-2,8.87,10.03,7.12,0.00,6,1,0,Yes
+ Zone Information, 5.1.1 _ WOHNEN _ KOCHEN-5-1,0.0,0.00,0.00,0.00,-58.35,-41.78,1.11,1,1,1,-63.34,-53.23,-46.21,-38.08,-0.25,2.35,2.60,109.40,TARP,DOE-2,42.09,44.57,35.56,9.01,14,3,0,Yes
+ Zone Information, 5.2.1 _ ZIMMER-5-1,0.0,0.00,0.00,0.00,-24.28,-21.12,3.79,1,1,1,-27.24,-21.58,-24.01,-18.07,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,7,1,0,Yes
+ Zone Information, 5.2.1 _ ZIMMER-5-1 2,0.0,0.00,0.00,0.00,-56.03,-41.30,3.79,1,1,1,-58.89,-53.23,-44.17,-38.23,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,8,1,0,Yes
+ Zone Information, 5.2.2 _ ZIMMER-5-2,0.0,0.00,0.00,0.00,-27.61,-23.10,3.79,1,1,1,-30.39,-24.73,-26.02,-20.07,2.53,5.05,2.52,43.95,TARP,DOE-2,17.44,9.42,5.68,3.74,8,1,0,Yes
+ Zone Information, 5.2.2 _ ZIMMER-5-2 2,0.0,0.00,0.00,0.00,-59.29,-43.25,3.79,1,1,1,-62.08,-56.38,-46.21,-40.24,2.53,5.05,2.52,44.53,TARP,DOE-2,17.67,21.30,17.56,3.74,7,1,0,Yes
+ Zone Information, 5.2.3 _ BAD _ WC-5-1,0.0,0.00,0.00,0.00,-29.85,-20.38,3.79,1,1,1,-31.65,-28.19,-22.09,-18.71,2.53,5.05,2.52,15.40,TARP,DOE-2,6.00,6.56,5.57,0.98,8,1,0,Yes
+ Zone Information, 5.2.3 _ BAD _ WC-5-1 2,0.0,0.00,0.00,0.00,-59.40,-39.29,3.78,1,1,1,-63.34,-55.73,-42.27,-36.25,2.53,5.05,2.52,36.60,TARP,DOE-2,18.44,24.89,22.42,2.47,11,2,0,Yes
+ Zone Information, 5.2.4 _ FLUR-5-3,0.0,0.00,0.00,0.00,-26.77,-18.42,3.76,1,1,1,-29.46,-24.08,-20.69,-16.09,2.53,5.05,2.52,18.77,TARP,DOE-2,12.32,12.29,10.80,1.48,9,1,0,Yes
+ Zone Information, 5.2.4 _ FLUR-5-3 2,0.0,0.00,0.00,0.00,-59.41,-39.29,3.78,1,1,1,-63.34,-55.64,-42.42,-36.25,2.53,5.05,2.52,37.77,TARP,DOE-2,19.76,25.33,25.33,0.00,12,0,0,Yes
+ Zone Information, 5.3.1 _ ZIMMER-5-3,0.0,0.00,0.00,0.00,-24.49,-21.09,6.49,1,1,1,-27.24,-21.75,-24.01,-18.17,5.23,7.75,2.52,41.59,TARP,DOE-2,16.50,8.92,5.17,3.74,6,1,0,Yes
+ Zone Information, 5.3.1 _ ZIMMER-5-3 2,0.0,0.00,0.00,0.00,-56.15,-41.24,6.48,1,1,1,-58.89,-53.40,-44.17,-38.34,5.23,7.75,2.52,41.59,TARP,DOE-2,17.13,8.92,5.17,3.74,7,1,0,Yes
+ Zone Information, 5.3.2 _ ZIMMER-5-4,0.0,0.00,0.00,0.00,-27.48,-22.99,6.49,1,1,1,-30.22,-24.73,-25.91,-20.07,5.23,7.75,2.52,41.60,TARP,DOE-2,16.50,8.92,5.18,3.74,7,1,0,Yes
+ Zone Information, 5.3.2 _ ZIMMER-5-4 2,0.0,0.00,0.00,0.00,-59.13,-43.14,6.48,1,1,1,-61.87,-56.38,-46.07,-40.24,5.23,7.75,2.52,41.60,TARP,DOE-2,17.13,8.92,5.18,3.74,8,1,0,Yes
+ Zone Information, 5.3.3 _ BAD _ WC-5-1,0.0,0.00,0.00,0.00,-30.03,-20.42,6.49,1,1,1,-31.48,-28.53,-21.98,-18.92,5.23,7.75,2.52,11.83,TARP,DOE-2,4.69,5.04,4.05,0.98,6,1,0,Yes
+ Zone Information, 5.3.3 _ BAD _ WC-5-1 2,0.0,0.00,0.00,0.00,-61.62,-40.62,6.33,1,1,1,-63.13,-60.18,-42.14,-39.08,5.23,7.75,2.52,11.83,TARP,DOE-2,9.39,5.04,4.05,0.98,7,1,0,Yes
+ Zone Information, 5.3.4 _ FLUR-5-4,0.0,0.00,0.00,0.00,-27.03,-18.55,6.49,1,1,1,-29.80,-24.25,-20.90,-16.19,5.23,7.75,2.52,30.07,TARP,DOE-2,11.94,12.80,11.31,1.48,8,1,0,Yes
+ Zone Information, 5.3.4 _ FLUR-5-4 2,0.0,0.00,0.00,0.00,-58.68,-38.76,6.28,1,1,1,-61.45,-55.90,-41.07,-36.36,5.23,7.75,2.52,30.07,TARP,DOE-2,23.86,12.80,11.32,1.48,8,1,0,Yes
+ Zone Information, 06.0.1 _ KELLERRAUM-06-1,0.0,0.00,0.00,0.00,-32.48,-26.19,-1.62,1,1,1,-36.66,-27.93,-30.01,-22.19,-2.81,-0.43,2.38,80.09,TARP,DOE-2,33.65,17.80,17.32,0.47,7,1,0,Yes
+ Zone Information, 06.0.2 _ KELLERRAUM-06-2,0.0,0.00,0.00,0.00,-36.12,-24.50,-1.62,1,1,1,-37.95,-34.46,-26.21,-22.78,-2.81,-0.43,2.38,14.93,TARP,DOE-2,6.27,6.19,5.85,0.34,6,1,0,Yes
+ Zone Information, 06.0.3 _ FLUR-06-1,0.0,0.00,0.00,0.00,-33.02,-22.44,-1.60,1,1,1,-35.76,-30.35,-24.81,-20.16,-2.81,-0.43,2.38,27.99,TARP,DOE-2,11.76,0.00,0.00,0.00,8,0,0,Yes
+ Zone Information, 06.1.1 _ WOHNEN _ KOCHEN-06-1,0.0,0.00,0.00,0.00,-33.02,-25.83,1.05,1,1,1,-37.98,-27.91,-30.05,-21.95,-0.25,2.35,2.60,108.49,TARP,DOE-2,41.61,26.07,17.07,9.01,15,3,0,Yes
+ Zone Information, 06.1.2 _ WC-06-1,0.0,0.00,0.00,0.00,-34.72,-23.48,1.05,1,1,1,-35.79,-33.66,-24.72,-22.19,-0.25,2.35,2.60,6.24,TARP,DOE-2,2.35,2.66,2.10,0.56,7,1,0,Yes
+ Zone Information, 06.1.3 _ FLUR-06-2,0.0,0.00,0.00,0.00,-32.63,-22.08,1.05,1,1,1,-34.93,-30.41,-24.17,-20.12,-0.25,2.35,2.60,13.13,TARP,DOE-2,8.87,10.03,7.12,0.00,6,1,0,Yes
+ Zone Information, 07.0.1 _ KELLERRAUM-07-1,0.0,0.00,0.00,0.00,-38.51,-29.94,-1.62,1,1,1,-42.99,-34.26,-34.04,-26.23,-2.81,-0.43,2.38,80.09,TARP,DOE-2,33.65,17.80,17.32,0.47,7,1,0,Yes
+ Zone Information, 07.0.2 _ KELLERRAUM-07-2,0.0,0.00,0.00,0.00,-42.45,-28.53,-1.62,1,1,1,-44.28,-40.79,-30.24,-26.81,-2.81,-0.43,2.38,14.93,TARP,DOE-2,6.27,6.19,5.85,0.34,6,1,0,Yes
+ Zone Information, 07.0.3 _ FLUR-07-1,0.0,0.00,0.00,0.00,-39.38,-26.53,-1.60,1,1,1,-42.09,-36.68,-28.85,-24.19,-2.81,-0.43,2.38,27.99,TARP,DOE-2,11.76,0.00,0.00,0.00,8,0,0,Yes
+ Zone Information, 07.1.2 _ WC-07-1,0.0,0.00,0.00,0.00,-41.06,-27.49,1.17,1,1,1,-42.12,-39.99,-28.75,-26.22,-0.25,2.35,2.60,6.24,TARP,DOE-2,2.35,2.65,2.09,0.56,9,1,0,Yes
+ Zone Information, 07.1.3 _ FLUR-07-2,0.0,0.00,0.00,0.00,-38.89,-26.15,1.17,1,1,1,-41.26,-36.74,-28.21,-24.15,-0.25,2.35,2.60,13.13,TARP,DOE-2,8.87,10.03,7.12,0.00,8,1,0,Yes
+ Zone Information, 08.0.1 _ KELLERRAUM-08-1,0.0,0.00,0.00,0.00,-45.16,-34.22,-1.62,1,1,1,-49.32,-40.59,-38.07,-30.26,-2.81,-0.43,2.38,80.09,TARP,DOE-2,33.65,17.80,17.32,0.47,7,1,0,Yes
+ Zone Information, 08.0.2 _ KELLERRAUM-08-2,0.0,0.00,0.00,0.00,-48.78,-32.57,-1.62,1,1,1,-50.61,-47.12,-34.28,-30.85,-2.81,-0.43,2.38,14.93,TARP,DOE-2,6.27,6.19,5.85,0.34,6,1,0,Yes
+ Zone Information, 08.0.3 _ FLUR-08-1,0.0,0.00,0.00,0.00,-45.66,-30.53,-1.60,1,1,1,-48.42,-43.01,-32.88,-28.23,-2.81,-0.43,2.38,27.99,TARP,DOE-2,11.76,0.00,0.00,0.00,8,0,0,Yes
+ Zone Information, 08.1.1 _ WOHNEN _ KOCHEN-08-1,0.0,0.00,0.00,0.00,-45.81,-33.67,1.11,1,1,1,-50.64,-40.57,-38.11,-30.02,-0.25,2.35,2.60,108.49,TARP,DOE-2,41.61,26.07,17.07,9.01,16,3,0,Yes
+ Zone Information, 08.1.2 _ WC-08-1,0.0,0.00,0.00,0.00,-47.38,-31.52,1.18,1,1,1,-48.45,-46.32,-32.79,-30.26,-0.25,2.35,2.60,6.24,TARP,DOE-2,2.35,2.66,2.10,0.56,8,1,0,Yes
+ Zone Information, 08.1.3 _ FLUR-08-2,0.0,0.00,0.00,0.00,-45.24,-30.20,1.25,1,1,1,-47.59,-43.07,-32.24,-28.18,-0.25,2.35,2.60,13.13,TARP,DOE-2,8.87,10.03,7.12,0.00,7,1,0,Yes
+ Zone Information, 09.0.1 _ KELLERRAUM-09-1,0.0,0.00,0.00,0.00,-51.49,-38.26,-1.62,1,1,1,-55.65,-46.92,-42.10,-34.29,-2.81,-0.43,2.38,80.09,TARP,DOE-2,33.65,17.80,17.32,0.47,7,1,0,Yes
+ Zone Information, 09.0.2 _ KELLERRAUM-09-2,0.0,0.00,0.00,0.00,-55.11,-36.60,-1.62,1,1,1,-56.94,-53.45,-38.31,-34.88,-2.81,-0.43,2.38,14.93,TARP,DOE-2,6.27,6.19,5.85,0.34,6,1,0,Yes
+ Zone Information, 09.0.3 _ FLUR-09-1,0.0,0.00,0.00,0.00,-51.99,-34.57,-1.60,1,1,1,-54.75,-49.34,-36.91,-32.26,-2.81,-0.43,2.38,27.99,TARP,DOE-2,11.76,0.00,0.00,0.00,8,0,0,Yes
+ Zone Information, 09.1.1 _ WOHNEN _ KOCHEN-09-1,0.0,0.00,0.00,0.00,-52.12,-37.70,1.11,1,1,1,-56.97,-46.90,-42.15,-34.05,-0.25,2.35,2.60,108.49,TARP,DOE-2,41.61,26.07,17.07,9.01,16,3,0,Yes
+ Zone Information, 09.1.2 _ WC-09-1,0.0,0.00,0.00,0.00,-53.71,-35.55,1.18,1,1,1,-54.78,-52.65,-36.82,-34.29,-0.25,2.35,2.60,6.24,TARP,DOE-2,2.35,2.66,2.10,0.56,8,1,0,Yes
+ Zone Information, 10.0.1 _ KELLERRAUM-10-1,0.0,0.00,0.00,0.00,-57.62,-42.23,-1.62,1,1,1,-61.98,-53.25,-46.14,-38.32,-2.81,-0.43,2.38,80.09,TARP,DOE-2,33.65,17.80,17.32,0.47,7,1,0,Yes
+ Zone Information, 10.0.2 _ KELLERRAUM-10-2,0.0,0.00,0.00,0.00,-61.44,-40.63,-1.62,1,1,1,-63.27,-59.78,-42.34,-38.91,-2.81,-0.43,2.38,14.93,TARP,DOE-2,6.27,6.19,5.85,0.34,6,1,0,Yes
+ Zone Information, 10.0.3 _ FLUR-10-1,0.0,0.00,0.00,0.00,-58.32,-38.60,-1.60,1,1,1,-61.08,-55.67,-40.94,-36.29,-2.81,-0.43,2.38,27.99,TARP,DOE-2,11.76,0.00,0.00,0.00,8,0,0,Yes
+ Zone Information, 10.1.2 _ WC-10-1,0.0,0.00,0.00,0.00,-60.03,-39.60,1.18,1,1,1,-61.11,-58.98,-40.85,-38.32,-0.25,2.35,2.60,6.24,TARP,DOE-2,2.35,2.65,2.09,0.56,8,1,0,Yes
+ Zone Information, 10.1.3 _ FLUR-10-2,0.0,0.00,0.00,0.00,-57.90,-38.27,1.25,1,1,1,-60.25,-55.73,-40.30,-36.25,-0.25,2.35,2.60,13.13,TARP,DOE-2,8.87,10.03,7.12,0.00,7,1,0,Yes
+ Zone Information, 10.1.3 _ FLUR-10-2 2,0.0,0.00,0.00,0.00,-51.57,-34.23,1.25,1,1,1,-53.92,-49.40,-36.27,-32.22,-0.25,2.35,2.60,13.13,TARP,DOE-2,8.87,10.03,7.12,0.00,7,1,0,Yes
+ Zone Information, 067.1.1 _ WOHNEN _ KOCHEN-07-1,0.0,0.00,0.00,0.00,-39.13,-29.49,1.10,1,1,1,-44.31,-34.24,-34.08,-25.98,-0.25,2.35,2.60,108.48,TARP,DOE-2,41.23,26.07,17.07,9.01,15,3,0,Yes
+! <Zone Internal Gains Nominal>,Zone Name, Floor Area {m2},# Occupants,Area per Occupant {m2/person},Occupant per Area {person/m2},Interior Lighting {W/m2},Electric Load {W/m2},Gas Load {W/m2},Other Load {W/m2},Hot Water Eq {W/m2},Steam Equipment {W/m2},Sum Loads per Area {W/m2},Outdoor Controlled Baseboard Heat
+ Zone Internal Gains Nominal, 01.0.1 _ KELLERRAUM-01-1,33.65,0.00,N/A,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,No
+ Zone Internal Gains Nominal, 01.0.2 _ KELLERRAUM-01-2,6.27,0.00,N/A,0.00000,0.00000,0.730005,0.00000,0.00000,0.00000,0.00000,0.730005,No
+ Zone Internal Gains Nominal, 01.0.3 _ FLUR-01-1,11.76,0.00,N/A,0.00000,0.00000,3.21986,0.00000,0.00000,0.00000,0.00000,3.21986,No
+ Zone Internal Gains Nominal, 01.1.1 _ WOHNEN _ KOCHEN-01-1,41.85,0.00,N/A,0.00000,0.00000,3.46571,0.00000,0.00000,0.00000,0.00000,3.46571,No
+ Zone Internal Gains Nominal, 01.1.2 _ WC-01-1,2.35,0.00,N/A,0.00000,0.00000,3.20654,0.00000,0.00000,0.00000,0.00000,3.20654,No
+ Zone Internal Gains Nominal, 01.1.3 _ FLUR-01-2,8.87,0.00,N/A,0.00000,0.00000,3.36309,0.00000,0.00000,0.00000,0.00000,3.36309,No
+ Zone Internal Gains Nominal, 1.2.1 _ ZIMMER-1-1,17.67,0.00,N/A,0.00000,0.00000,3.47679,0.00000,0.00000,0.00000,0.00000,3.47679,No
+ Zone Internal Gains Nominal, 1.2.1 _ ZIMMER-1-1 2,17.44,0.00,N/A,0.00000,0.00000,3.52362,0.00000,0.00000,0.00000,0.00000,3.52362,No
+ Zone Internal Gains Nominal, 1.2.2 _ ZIMMER-1-2,17.44,0.00,N/A,0.00000,0.00000,3.52376,0.00000,0.00000,0.00000,0.00000,3.52376,No
+ Zone Internal Gains Nominal, 1.2.2 _ ZIMMER-1-2 2,17.44,0.00,N/A,0.00000,0.00000,3.52369,0.00000,0.00000,0.00000,0.00000,3.52369,No
+ Zone Internal Gains Nominal, 1.2.3 _ BAD _ WC-1-1,19.77,0.00,N/A,0.00000,0.00000,2.91637,0.00000,0.00000,0.00000,0.00000,2.91637,No
+ Zone Internal Gains Nominal, 1.2.3 _ BAD _ WC-1-1 2,6.00,0.00,N/A,0.00000,0.00000,3.20469,0.00000,0.00000,0.00000,0.00000,3.20469,No
+ Zone Internal Gains Nominal, 1.2.4 _ FLUR-1-3,18.45,0.00,N/A,0.00000,0.00000,3.12464,0.00000,0.00000,0.00000,0.00000,3.12464,No
+ Zone Internal Gains Nominal, 1.2.4 _ FLUR-1-3 2,12.32,0.00,N/A,0.00000,0.00000,3.11697,0.00000,0.00000,0.00000,0.00000,3.11697,No
+ Zone Internal Gains Nominal, 1.3.1 _ ZIMMER-1-3,18.34,0.00,N/A,0.00000,0.00000,3.34963,0.00000,0.00000,0.00000,0.00000,3.34963,No
+ Zone Internal Gains Nominal, 1.3.1 _ ZIMMER-1-3 2,16.50,0.00,N/A,0.00000,0.00000,3.72286,0.00000,0.00000,0.00000,0.00000,3.72286,No
+ Zone Internal Gains Nominal, 1.3.2 _ ZIMMER-1-4,17.13,0.00,N/A,0.00000,0.00000,3.58781,0.00000,0.00000,0.00000,0.00000,3.58781,No
+ Zone Internal Gains Nominal, 1.3.2 _ ZIMMER-1-4 2,16.50,0.00,N/A,0.00000,0.00000,3.72378,0.00000,0.00000,0.00000,0.00000,3.72378,No
+ Zone Internal Gains Nominal, 1.3.3 _ BAD _ WC-1-1,9.39,0.00,N/A,0.00000,0.00000,1.69754,0.00000,0.00000,0.00000,0.00000,1.69754,No
+ Zone Internal Gains Nominal, 1.3.3 _ BAD _ WC-1-1 2,4.69,0.00,N/A,0.00000,0.00000,3.39511,0.00000,0.00000,0.00000,0.00000,3.39511,No
+ Zone Internal Gains Nominal, 1.3.4 _ FLUR-1-4,25.04,0.00,N/A,0.00000,0.00000,1.66556,0.00000,0.00000,0.00000,0.00000,1.66556,No
+ Zone Internal Gains Nominal, 1.3.4 _ FLUR-1-4 2,11.94,0.00,N/A,0.00000,0.00000,3.49395,0.00000,0.00000,0.00000,0.00000,3.49395,No
+ Zone Internal Gains Nominal, 02.0.1 _ KELLERRAUM-02-1,33.65,0.00,N/A,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,No
+ Zone Internal Gains Nominal, 02.0.2 _ KELLERRAUM-02-2,6.27,0.00,N/A,0.00000,0.00000,0.72996,0.00000,0.00000,0.00000,0.00000,0.72996,No
+ Zone Internal Gains Nominal, 02.0.3 _ FLUR-02-1,11.76,0.00,N/A,0.00000,0.00000,3.22022,0.00000,0.00000,0.00000,0.00000,3.22022,No
+ Zone Internal Gains Nominal, 02.1.1 _ WOHNEN _ KOCHEN-02-1,41.23,0.00,N/A,0.00000,0.00000,3.51799,0.00000,0.00000,0.00000,0.00000,3.51799,No
+ Zone Internal Gains Nominal, 02.1.2 _ WC-02-1,2.35,0.00,N/A,0.00000,0.00000,3.20587,0.00000,0.00000,0.00000,0.00000,3.20587,No
+ Zone Internal Gains Nominal, 02.1.3 _ FLUR-02-2,8.87,0.00,N/A,0.00000,0.00000,3.36429,0.00000,0.00000,0.00000,0.00000,3.36429,No
+ Zone Internal Gains Nominal, 2.2.1 _ ZIMMER-2-1,17.44,0.00,N/A,0.00000,0.00000,3.52327,0.00000,0.00000,0.00000,0.00000,3.52327,No
+ Zone Internal Gains Nominal, 2.2.1 _ ZIMMER-2-1 2,17.11,0.00,N/A,0.00000,0.00000,3.59145,0.00000,0.00000,0.00000,0.00000,3.59145,No
+ Zone Internal Gains Nominal, 2.2.2 _ ZIMMER-2-2,17.44,0.00,N/A,0.00000,0.00000,3.52404,0.00000,0.00000,0.00000,0.00000,3.52404,No
+ Zone Internal Gains Nominal, 2.2.2 _ ZIMMER-2-2 2,17.11,0.00,N/A,0.00000,0.00000,3.59120,0.00000,0.00000,0.00000,0.00000,3.59120,No
+ Zone Internal Gains Nominal, 2.2.3 _ BAD _ WC-2-1,18.32,0.00,N/A,0.00000,0.00000,3.14684,0.00000,0.00000,0.00000,0.00000,3.14684,No
+ Zone Internal Gains Nominal, 2.2.3 _ BAD _ WC-2-1 2,13.88,0.00,N/A,0.00000,0.00000,4.15432,0.00000,0.00000,0.00000,0.00000,4.15432,No
+ Zone Internal Gains Nominal, 2.2.4 _ FLUR-2-3,19.63,0.00,N/A,0.00000,0.00000,2.93676,0.00000,0.00000,0.00000,0.00000,2.93676,No
+ Zone Internal Gains Nominal, 2.2.4 _ FLUR-2-3 2,13.03,0.00,N/A,0.00000,0.00000,4.42565,0.00000,0.00000,0.00000,0.00000,4.42565,No
+ Zone Internal Gains Nominal, 2.3.1 _ ZIMMER-2-3,17.13,0.00,N/A,0.00000,0.00000,3.58702,0.00000,0.00000,0.00000,0.00000,3.58702,No
+ Zone Internal Gains Nominal, 2.3.1 _ ZIMMER-2-3 2,16.19,0.00,N/A,0.00000,0.00000,3.79470,0.00000,0.00000,0.00000,0.00000,3.79470,No
+ Zone Internal Gains Nominal, 2.3.2 _ ZIMMER-2-4,17.13,0.00,N/A,0.00000,0.00000,3.58776,0.00000,0.00000,0.00000,0.00000,3.58776,No
+ Zone Internal Gains Nominal, 2.3.2 _ ZIMMER-2-4 2,16.20,0.00,N/A,0.00000,0.00000,3.79468,0.00000,0.00000,0.00000,0.00000,3.79468,No
+ Zone Internal Gains Nominal, 2.3.3 _ BAD _ WC-2-1,9.39,0.00,N/A,0.00000,0.00000,1.69760,0.00000,0.00000,0.00000,0.00000,1.69760,No
+ Zone Internal Gains Nominal, 2.3.3 _ BAD _ WC-2-1 2,9.21,0.00,N/A,0.00000,0.00000,1.72992,0.00000,0.00000,0.00000,0.00000,1.72992,No
+ Zone Internal Gains Nominal, 2.3.4 _ FLUR-2-4,23.87,0.00,N/A,0.00000,0.00000,1.74768,0.00000,0.00000,0.00000,0.00000,1.74768,No
+ Zone Internal Gains Nominal, 2.3.4 _ FLUR-2-4 2,19.40,0.00,N/A,0.00000,0.00000,2.14953,0.00000,0.00000,0.00000,0.00000,2.14953,No
+ Zone Internal Gains Nominal, 03.0.1 _ KELLERRAUM-03-1,33.65,0.00,N/A,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,No
+ Zone Internal Gains Nominal, 03.0.2 _ KELLERRAUM-03-2,6.27,0.00,N/A,0.00000,0.00000,0.730005,0.00000,0.00000,0.00000,0.00000,0.730005,No
+ Zone Internal Gains Nominal, 03.0.3 _ FLUR-03-1,11.76,0.00,N/A,0.00000,0.00000,3.22019,0.00000,0.00000,0.00000,0.00000,3.22019,No
+ Zone Internal Gains Nominal, 03.1.1 _ WOHNEN _ KOCHEN-03-1,41.23,0.00,N/A,0.00000,0.00000,3.52068,0.00000,0.00000,0.00000,0.00000,3.52068,No
+ Zone Internal Gains Nominal, 03.1.2 _ WC-03-1,2.35,0.00,N/A,0.00000,0.00000,3.20632,0.00000,0.00000,0.00000,0.00000,3.20632,No
+ Zone Internal Gains Nominal, 03.1.3 _ FLUR-03-2,8.87,0.00,N/A,0.00000,0.00000,3.32878,0.00000,0.00000,0.00000,0.00000,3.32878,No
+ Zone Internal Gains Nominal, 3.2.1 _ ZIMMER-3-1,17.44,0.00,N/A,0.00000,0.00000,3.52362,0.00000,0.00000,0.00000,0.00000,3.52362,No
+ Zone Internal Gains Nominal, 3.2.1 _ ZIMMER-3-1 2,16.50,0.00,N/A,0.00000,0.00000,3.72372,0.00000,0.00000,0.00000,0.00000,3.72372,No
+ Zone Internal Gains Nominal, 3.2.2 _ ZIMMER-3-2,17.44,0.00,N/A,0.00000,0.00000,3.52375,0.00000,0.00000,0.00000,0.00000,3.52375,No
+ Zone Internal Gains Nominal, 3.2.2 _ ZIMMER-3-2 2,16.50,0.00,N/A,0.00000,0.00000,3.72408,0.00000,0.00000,0.00000,0.00000,3.72408,No
+ Zone Internal Gains Nominal, 3.2.3 _ BAD _ WC-3-1,18.33,0.00,N/A,0.00000,0.00000,3.14624,0.00000,0.00000,0.00000,0.00000,3.14624,No
+ Zone Internal Gains Nominal, 3.2.3 _ BAD _ WC-3-1 2,18.33,0.00,N/A,0.00000,0.00000,3.14626,0.00000,0.00000,0.00000,0.00000,3.14626,No
+ Zone Internal Gains Nominal, 3.2.4 _ FLUR-3-3,19.63,0.00,N/A,0.00000,0.00000,2.93660,0.00000,0.00000,0.00000,0.00000,2.93660,No
+ Zone Internal Gains Nominal, 3.2.4 _ FLUR-3-3 2,19.64,0.00,N/A,0.00000,0.00000,2.93655,0.00000,0.00000,0.00000,0.00000,2.93655,No
+ Zone Internal Gains Nominal, 3.3.1 _ ZIMMER-3-3,17.13,0.00,N/A,0.00000,0.00000,3.58703,0.00000,0.00000,0.00000,0.00000,3.58703,No
+ Zone Internal Gains Nominal, 3.3.1 _ ZIMMER-3-3 2,17.13,0.00,N/A,0.00000,0.00000,3.58696,0.00000,0.00000,0.00000,0.00000,3.58696,No
+ Zone Internal Gains Nominal, 3.3.2 _ ZIMMER-3-4,17.13,0.00,N/A,0.00000,0.00000,3.58782,0.00000,0.00000,0.00000,0.00000,3.58782,No
+ Zone Internal Gains Nominal, 3.3.2 _ ZIMMER-3-4 2,17.13,0.00,N/A,0.00000,0.00000,3.58755,0.00000,0.00000,0.00000,0.00000,3.58755,No
+ Zone Internal Gains Nominal, 3.3.3 _ BAD _ WC-3-1,9.39,0.00,N/A,0.00000,0.00000,1.69753,0.00000,0.00000,0.00000,0.00000,1.69753,No
+ Zone Internal Gains Nominal, 3.3.3 _ BAD _ WC-3-1 2,9.39,0.00,N/A,0.00000,0.00000,1.69759,0.00000,0.00000,0.00000,0.00000,1.69759,No
+ Zone Internal Gains Nominal, 3.3.4 _ FLUR-3-4,23.87,0.00,N/A,0.00000,0.00000,1.74771,0.00000,0.00000,0.00000,0.00000,1.74771,No
+ Zone Internal Gains Nominal, 3.3.4 _ FLUR-3-4 2,23.87,0.00,N/A,0.00000,0.00000,1.74771,0.00000,0.00000,0.00000,0.00000,1.74771,No
+ Zone Internal Gains Nominal, 04.0.1 _ KELLERRAUM-04-1,33.65,0.00,N/A,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,No
+ Zone Internal Gains Nominal, 04.0.2 _ KELLERRAUM-04-2,6.27,0.00,N/A,0.00000,0.00000,0.72998,0.00000,0.00000,0.00000,0.00000,0.72998,No
+ Zone Internal Gains Nominal, 04.0.3 _ FLUR-04-1,11.76,0.00,N/A,0.00000,0.00000,3.21986,0.00000,0.00000,0.00000,0.00000,3.21986,No
+ Zone Internal Gains Nominal, 04.1.1 _ WOHNEN _ KOCHEN-04-1,41.61,0.00,N/A,0.00000,0.00000,3.48598,0.00000,0.00000,0.00000,0.00000,3.48598,No
+ Zone Internal Gains Nominal, 04.1.2 _ WC-04-1,2.35,0.00,N/A,0.00000,0.00000,3.20637,0.00000,0.00000,0.00000,0.00000,3.20637,No
+ Zone Internal Gains Nominal, 04.1.3 _ FLUR-04-2,8.87,0.00,N/A,0.00000,0.00000,3.36319,0.00000,0.00000,0.00000,0.00000,3.36319,No
+ Zone Internal Gains Nominal, 4.2.1 _ ZIMMER-4-1,17.44,0.00,N/A,0.00000,0.00000,3.52338,0.00000,0.00000,0.00000,0.00000,3.52338,No
+ Zone Internal Gains Nominal, 4.2.1 _ ZIMMER-4-1 2,16.50,0.00,N/A,0.00000,0.00000,3.72374,0.00000,0.00000,0.00000,0.00000,3.72374,No
+ Zone Internal Gains Nominal, 4.2.2 _ ZIMMER-4-2,17.44,0.00,N/A,0.00000,0.00000,3.52374,0.00000,0.00000,0.00000,0.00000,3.52374,No
+ Zone Internal Gains Nominal, 4.2.2 _ ZIMMER-4-2 2,16.50,0.00,N/A,0.00000,0.00000,3.72423,0.00000,0.00000,0.00000,0.00000,3.72423,No
+ Zone Internal Gains Nominal, 4.2.3 _ BAD _ WC-4-1,6.00,0.00,N/A,0.00000,0.00000,3.20475,0.00000,0.00000,0.00000,0.00000,3.20475,No
+ Zone Internal Gains Nominal, 4.2.3 _ BAD _ WC-4-1 2,18.33,0.00,N/A,0.00000,0.00000,3.14628,0.00000,0.00000,0.00000,0.00000,3.14628,No
+ Zone Internal Gains Nominal, 4.2.4 _ FLUR-4-3,12.32,0.00,N/A,0.00000,0.00000,3.11695,0.00000,0.00000,0.00000,0.00000,3.11695,No
+ Zone Internal Gains Nominal, 4.2.4 _ FLUR-4-3 2,19.64,0.00,N/A,0.00000,0.00000,2.93641,0.00000,0.00000,0.00000,0.00000,2.93641,No
+ Zone Internal Gains Nominal, 4.3.1 _ ZIMMER-4-3,16.50,0.00,N/A,0.00000,0.00000,3.72286,0.00000,0.00000,0.00000,0.00000,3.72286,No
+ Zone Internal Gains Nominal, 4.3.1 _ ZIMMER-4-3 2,17.13,0.00,N/A,0.00000,0.00000,3.58704,0.00000,0.00000,0.00000,0.00000,3.58704,No
+ Zone Internal Gains Nominal, 4.3.2 _ ZIMMER-4-4,16.50,0.00,N/A,0.00000,0.00000,3.72378,0.00000,0.00000,0.00000,0.00000,3.72378,No
+ Zone Internal Gains Nominal, 4.3.2 _ ZIMMER-4-4 2,17.13,0.00,N/A,0.00000,0.00000,3.58742,0.00000,0.00000,0.00000,0.00000,3.58742,No
+ Zone Internal Gains Nominal, 4.3.3 _ BAD _ WC-4-1,4.69,0.00,N/A,0.00000,0.00000,3.39519,0.00000,0.00000,0.00000,0.00000,3.39519,No
+ Zone Internal Gains Nominal, 4.3.3 _ BAD _ WC-4-1 2,9.39,0.00,N/A,0.00000,0.00000,1.69752,0.00000,0.00000,0.00000,0.00000,1.69752,No
+ Zone Internal Gains Nominal, 4.3.4 _ FLUR-4-4,11.94,0.00,N/A,0.00000,0.00000,3.49473,0.00000,0.00000,0.00000,0.00000,3.49473,No
+ Zone Internal Gains Nominal, 4.3.4 _ FLUR-4-4 2,23.87,0.00,N/A,0.00000,0.00000,1.74770,0.00000,0.00000,0.00000,0.00000,1.74770,No
+ Zone Internal Gains Nominal, 05.0.1 _ KELLERRAUM-05-1,33.65,0.00,N/A,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,No
+ Zone Internal Gains Nominal, 05.0.2 _ KELLERRAUM-05-2,6.27,0.00,N/A,0.00000,0.00000,0.72998,0.00000,0.00000,0.00000,0.00000,0.72998,No
+ Zone Internal Gains Nominal, 05.0.3 _ FLUR-05-1,11.76,0.00,N/A,0.00000,0.00000,3.22022,0.00000,0.00000,0.00000,0.00000,3.22022,No
+ Zone Internal Gains Nominal, 05.1.1 _ WOHNEN _ KOCHEN-05-1,41.61,0.00,N/A,0.00000,0.00000,3.48605,0.00000,0.00000,0.00000,0.00000,3.48605,No
+ Zone Internal Gains Nominal, 05.1.2 _ WC-05-1,2.35,0.00,N/A,0.00000,0.00000,3.20646,0.00000,0.00000,0.00000,0.00000,3.20646,No
+ Zone Internal Gains Nominal, 05.1.3 _ FLUR-05-2,8.87,0.00,N/A,0.00000,0.00000,3.36362,0.00000,0.00000,0.00000,0.00000,3.36362,No
+ Zone Internal Gains Nominal, 5.1.1 _ WOHNEN _ KOCHEN-5-1,42.09,0.00,N/A,0.00000,0.00000,3.44634,0.00000,0.00000,0.00000,0.00000,3.44634,No
+ Zone Internal Gains Nominal, 5.2.1 _ ZIMMER-5-1,17.44,0.00,N/A,0.00000,0.00000,3.52367,0.00000,0.00000,0.00000,0.00000,3.52367,No
+ Zone Internal Gains Nominal, 5.2.1 _ ZIMMER-5-1 2,17.44,0.00,N/A,0.00000,0.00000,3.52331,0.00000,0.00000,0.00000,0.00000,3.52331,No
+ Zone Internal Gains Nominal, 5.2.2 _ ZIMMER-5-2,17.44,0.00,N/A,0.00000,0.00000,3.52372,0.00000,0.00000,0.00000,0.00000,3.52372,No
+ Zone Internal Gains Nominal, 5.2.2 _ ZIMMER-5-2 2,17.67,0.00,N/A,0.00000,0.00000,3.47720,0.00000,0.00000,0.00000,0.00000,3.47720,No
+ Zone Internal Gains Nominal, 5.2.3 _ BAD _ WC-5-1,6.00,0.00,N/A,0.00000,0.00000,3.20475,0.00000,0.00000,0.00000,0.00000,3.20475,No
+ Zone Internal Gains Nominal, 5.2.3 _ BAD _ WC-5-1 2,18.44,0.00,N/A,0.00000,0.00000,3.12644,0.00000,0.00000,0.00000,0.00000,3.12644,No
+ Zone Internal Gains Nominal, 5.2.4 _ FLUR-5-3,12.32,0.00,N/A,0.00000,0.00000,3.11772,0.00000,0.00000,0.00000,0.00000,3.11772,No
+ Zone Internal Gains Nominal, 5.2.4 _ FLUR-5-3 2,19.76,0.00,N/A,0.00000,0.00000,2.91780,0.00000,0.00000,0.00000,0.00000,2.91780,No
+ Zone Internal Gains Nominal, 5.3.1 _ ZIMMER-5-3,16.50,0.00,N/A,0.00000,0.00000,3.72299,0.00000,0.00000,0.00000,0.00000,3.72299,No
+ Zone Internal Gains Nominal, 5.3.1 _ ZIMMER-5-3 2,17.13,0.00,N/A,0.00000,0.00000,3.58700,0.00000,0.00000,0.00000,0.00000,3.58700,No
+ Zone Internal Gains Nominal, 5.3.2 _ ZIMMER-5-4,16.50,0.00,N/A,0.00000,0.00000,3.72381,0.00000,0.00000,0.00000,0.00000,3.72381,No
+ Zone Internal Gains Nominal, 5.3.2 _ ZIMMER-5-4 2,17.13,0.00,N/A,0.00000,0.00000,3.58775,0.00000,0.00000,0.00000,0.00000,3.58775,No
+ Zone Internal Gains Nominal, 5.3.3 _ BAD _ WC-5-1,4.69,0.00,N/A,0.00000,0.00000,3.39514,0.00000,0.00000,0.00000,0.00000,3.39514,No
+ Zone Internal Gains Nominal, 5.3.3 _ BAD _ WC-5-1 2,9.39,0.00,N/A,0.00000,0.00000,1.69754,0.00000,0.00000,0.00000,0.00000,1.69754,No
+ Zone Internal Gains Nominal, 5.3.4 _ FLUR-5-4,11.94,0.00,N/A,0.00000,0.00000,3.49399,0.00000,0.00000,0.00000,0.00000,3.49399,No
+ Zone Internal Gains Nominal, 5.3.4 _ FLUR-5-4 2,23.86,0.00,N/A,0.00000,0.00000,1.74776,0.00000,0.00000,0.00000,0.00000,1.74776,No
+ Zone Internal Gains Nominal, 06.0.1 _ KELLERRAUM-06-1,33.65,0.00,N/A,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,No
+ Zone Internal Gains Nominal, 06.0.2 _ KELLERRAUM-06-2,6.27,0.00,N/A,0.00000,0.00000,0.729985,0.00000,0.00000,0.00000,0.00000,0.729985,No
+ Zone Internal Gains Nominal, 06.0.3 _ FLUR-06-1,11.76,0.00,N/A,0.00000,0.00000,3.22018,0.00000,0.00000,0.00000,0.00000,3.22018,No
+ Zone Internal Gains Nominal, 06.1.1 _ WOHNEN _ KOCHEN-06-1,41.61,0.00,N/A,0.00000,0.00000,3.48600,0.00000,0.00000,0.00000,0.00000,3.48600,No
+ Zone Internal Gains Nominal, 06.1.2 _ WC-06-1,2.35,0.00,N/A,0.00000,0.00000,3.20623,0.00000,0.00000,0.00000,0.00000,3.20623,No
+ Zone Internal Gains Nominal, 06.1.3 _ FLUR-06-2,8.87,0.00,N/A,0.00000,0.00000,3.36369,0.00000,0.00000,0.00000,0.00000,3.36369,No
+ Zone Internal Gains Nominal, 07.0.1 _ KELLERRAUM-07-1,33.65,0.00,N/A,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,No
+ Zone Internal Gains Nominal, 07.0.2 _ KELLERRAUM-07-2,6.27,0.00,N/A,0.00000,0.00000,0.73000,0.00000,0.00000,0.00000,0.00000,0.73000,No
+ Zone Internal Gains Nominal, 07.0.3 _ FLUR-07-1,11.76,0.00,N/A,0.00000,0.00000,3.21980,0.00000,0.00000,0.00000,0.00000,3.21980,No
+ Zone Internal Gains Nominal, 07.1.2 _ WC-07-1,2.35,0.00,N/A,0.00000,0.00000,3.20739,0.00000,0.00000,0.00000,0.00000,3.20739,No
+ Zone Internal Gains Nominal, 07.1.3 _ FLUR-07-2,8.87,0.00,N/A,0.00000,0.00000,3.36416,0.00000,0.00000,0.00000,0.00000,3.36416,No
+ Zone Internal Gains Nominal, 08.0.1 _ KELLERRAUM-08-1,33.65,0.00,N/A,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,No
+ Zone Internal Gains Nominal, 08.0.2 _ KELLERRAUM-08-2,6.27,0.00,N/A,0.00000,0.00000,0.72996,0.00000,0.00000,0.00000,0.00000,0.72996,No
+ Zone Internal Gains Nominal, 08.0.3 _ FLUR-08-1,11.76,0.00,N/A,0.00000,0.00000,3.21998,0.00000,0.00000,0.00000,0.00000,3.21998,No
+ Zone Internal Gains Nominal, 08.1.1 _ WOHNEN _ KOCHEN-08-1,41.61,0.00,N/A,0.00000,0.00000,3.48862,0.00000,0.00000,0.00000,0.00000,3.48862,No
+ Zone Internal Gains Nominal, 08.1.2 _ WC-08-1,2.35,0.00,N/A,0.00000,0.00000,3.20637,0.00000,0.00000,0.00000,0.00000,3.20637,No
+ Zone Internal Gains Nominal, 08.1.3 _ FLUR-08-2,8.87,0.00,N/A,0.00000,0.00000,3.32811,0.00000,0.00000,0.00000,0.00000,3.32811,No
+ Zone Internal Gains Nominal, 09.0.1 _ KELLERRAUM-09-1,33.65,0.00,N/A,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,No
+ Zone Internal Gains Nominal, 09.0.2 _ KELLERRAUM-09-2,6.27,0.00,N/A,0.00000,0.00000,0.730005,0.00000,0.00000,0.00000,0.00000,0.730005,No
+ Zone Internal Gains Nominal, 09.0.3 _ FLUR-09-1,11.76,0.00,N/A,0.00000,0.00000,3.21988,0.00000,0.00000,0.00000,0.00000,3.21988,No
+ Zone Internal Gains Nominal, 09.1.1 _ WOHNEN _ KOCHEN-09-1,41.61,0.00,N/A,0.00000,0.00000,3.48592,0.00000,0.00000,0.00000,0.00000,3.48592,No
+ Zone Internal Gains Nominal, 09.1.2 _ WC-09-1,2.35,0.00,N/A,0.00000,0.00000,3.20632,0.00000,0.00000,0.00000,0.00000,3.20632,No
+ Zone Internal Gains Nominal, 10.0.1 _ KELLERRAUM-10-1,33.65,0.00,N/A,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,No
+ Zone Internal Gains Nominal, 10.0.2 _ KELLERRAUM-10-2,6.27,0.00,N/A,0.00000,0.00000,0.72998,0.00000,0.00000,0.00000,0.00000,0.72998,No
+ Zone Internal Gains Nominal, 10.0.3 _ FLUR-10-1,11.76,0.00,N/A,0.00000,0.00000,3.21986,0.00000,0.00000,0.00000,0.00000,3.21986,No
+ Zone Internal Gains Nominal, 10.1.2 _ WC-10-1,2.35,0.00,N/A,0.00000,0.00000,3.20792,0.00000,0.00000,0.00000,0.00000,3.20792,No
+ Zone Internal Gains Nominal, 10.1.3 _ FLUR-10-2,8.87,0.00,N/A,0.00000,0.00000,3.36307,0.00000,0.00000,0.00000,0.00000,3.36307,No
+ Zone Internal Gains Nominal, 10.1.3 _ FLUR-10-2 2,8.87,0.00,N/A,0.00000,0.00000,3.36307,0.00000,0.00000,0.00000,0.00000,3.36307,No
+ Zone Internal Gains Nominal, 067.1.1 _ WOHNEN _ KOCHEN-07-1,41.23,0.00,N/A,0.00000,0.00000,3.51800,0.00000,0.00000,0.00000,0.00000,3.51800,No
+! <ElectricEquipment Internal Gains Nominal>,Name,Schedule Name,Zone Name,Zone Floor Area {m2},# Zone Occupants,Equipment Level {W},Equipment/Floor Area {W/m2},Equipment per person {W/person},Fraction Latent,Fraction Radiant,Fraction Lost,Fraction Convected,End-Use SubCategory,Minimum Equipment Level for All Day Types {W},Maximum Equipment Level for All Day Types {W},Minimum Equipment Level for Weekdays {W}, Maximum Equipment Level for Weekdays {W},Minimum Equipment Level for Weekends/Holidays {W}, Maximum Equipment Level for Weekends /Holidays {W},Minimum Equipment Level for Summer Design Days {W}, Maximum Equipment Level for Summer Design Days {W},Minimum Equipment Level for Winter Design Days {W}, Maximum Equipment Level for Winter Design Days {W}
+ ElectricEquipment Internal Gains Nominal, 01.0.2 _ KELLERRAUM-01-2 INTERNAL GAINS,01.0.2 _ KELLERRAUM-01-2 OCCUPANCY,01.0.2 _ KELLERRAUM-01-2,6.27,0.00,4.580,0.730005,N/A,0.000,0.300,0.000,0.700,General,0.000,4.580,0.000,4.580,0.000,0.000,0.000,0.000,0.000,0.000
+ ElectricEquipment Internal Gains Nominal, 01.0.3 _ FLUR-01-1 INTERNAL GAINS,01.0.3 _ FLUR-01-1 OCCUPANCY,01.0.3 _ FLUR-01-1,11.76,0.00,37.870,3.21986,N/A,0.000,0.300,0.000,0.700,General,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870
+ ElectricEquipment Internal Gains Nominal, 01.1.1 _ WOHNEN _ KOCHEN-01-1 INTERNAL GAINS,01.1.1 _ WOHNEN _ KOCHEN-01-1 OCCUPANCY,01.1.1 _ WOHNEN _ KOCHEN-01-1,41.85,0.00,145.050,3.46571,N/A,0.000,0.300,0.000,0.700,General,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050
+ ElectricEquipment Internal Gains Nominal, 01.1.2 _ WC-01-1 INTERNAL GAINS,01.1.2 _ WC-01-1 OCCUPANCY,01.1.2 _ WC-01-1,2.35,0.00,7.530,3.20654,N/A,0.000,0.300,0.000,0.700,General,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530
+ ElectricEquipment Internal Gains Nominal, 01.1.3 _ FLUR-01-2 INTERNAL GAINS,01.1.3 _ FLUR-01-2 OCCUPANCY,01.1.3 _ FLUR-01-2,8.87,0.00,29.830,3.36309,N/A,0.000,0.300,0.000,0.700,General,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830
+ ElectricEquipment Internal Gains Nominal, 1.2.1 _ ZIMMER-1-1 2 INTERNAL GAINS,1.2.1 _ ZIMMER-1-1 2 OCCUPANCY,1.2.1 _ ZIMMER-1-1 2,17.44,0.00,61.450,3.52362,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 1.2.1 _ ZIMMER-1-1 INTERNAL GAINS,1.2.1 _ ZIMMER-1-1 OCCUPANCY,1.2.1 _ ZIMMER-1-1,17.67,0.00,61.450,3.47679,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 1.2.2 _ ZIMMER-1-2 2 INTERNAL GAINS,1.2.2 _ ZIMMER-1-2 2 OCCUPANCY,1.2.2 _ ZIMMER-1-2 2,17.44,0.00,61.450,3.52369,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 1.2.2 _ ZIMMER-1-2 INTERNAL GAINS,1.2.2 _ ZIMMER-1-2 OCCUPANCY,1.2.2 _ ZIMMER-1-2,17.44,0.00,61.450,3.52376,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 1.2.3 _ BAD _ WC-1-1 2 INTERNAL GAINS,1.2.3 _ BAD _ WC-1-1 2 OCCUPANCY,1.2.3 _ BAD _ WC-1-1 2,6.00,0.00,19.240,3.20469,N/A,0.000,0.300,0.000,0.700,General,19.240,19.240,19.240,19.240,19.240,19.240,19.240,19.240,19.240,19.240
+ ElectricEquipment Internal Gains Nominal, 1.2.3 _ BAD _ WC-1-1 INTERNAL GAINS,1.2.3 _ BAD _ WC-1-1 OCCUPANCY,1.2.3 _ BAD _ WC-1-1,19.77,0.00,57.660,2.91637,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 1.2.4 _ FLUR-1-3 2 INTERNAL GAINS,1.2.4 _ FLUR-1-3 2 OCCUPANCY,1.2.4 _ FLUR-1-3 2,12.32,0.00,38.410,3.11697,N/A,0.000,0.300,0.000,0.700,General,38.410,38.410,38.410,38.410,38.410,38.410,38.410,38.410,38.410,38.410
+ ElectricEquipment Internal Gains Nominal, 1.2.4 _ FLUR-1-3 INTERNAL GAINS,1.2.4 _ FLUR-1-3 OCCUPANCY,1.2.4 _ FLUR-1-3,18.45,0.00,57.660,3.12464,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 1.3.1 _ ZIMMER-1-3 2 INTERNAL GAINS,1.3.1 _ ZIMMER-1-3 2 OCCUPANCY,1.3.1 _ ZIMMER-1-3 2,16.50,0.00,61.440,3.72286,N/A,0.000,0.300,0.000,0.700,General,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440
+ ElectricEquipment Internal Gains Nominal, 1.3.1 _ ZIMMER-1-3 INTERNAL GAINS,1.3.1 _ ZIMMER-1-3 OCCUPANCY,1.3.1 _ ZIMMER-1-3,18.34,0.00,61.440,3.34963,N/A,0.000,0.300,0.000,0.700,General,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440
+ ElectricEquipment Internal Gains Nominal, 1.3.2 _ ZIMMER-1-4 2 INTERNAL GAINS,1.3.2 _ ZIMMER-1-4 2 OCCUPANCY,1.3.2 _ ZIMMER-1-4 2,16.50,0.00,61.460,3.72378,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 1.3.2 _ ZIMMER-1-4 INTERNAL GAINS,1.3.2 _ ZIMMER-1-4 OCCUPANCY,1.3.2 _ ZIMMER-1-4,17.13,0.00,61.460,3.58781,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 1.3.3 _ BAD _ WC-1-1 2 INTERNAL GAINS,1.3.3 _ BAD _ WC-1-1 2 OCCUPANCY,1.3.3 _ BAD _ WC-1-1 2,4.69,0.00,15.940,3.39511,N/A,0.000,0.300,0.000,0.700,General,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940
+ ElectricEquipment Internal Gains Nominal, 1.3.3 _ BAD _ WC-1-1 INTERNAL GAINS,1.3.3 _ BAD _ WC-1-1 OCCUPANCY,1.3.3 _ BAD _ WC-1-1,9.39,0.00,15.940,1.69754,N/A,0.000,0.300,0.000,0.700,General,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940
+ ElectricEquipment Internal Gains Nominal, 1.3.4 _ FLUR-1-4 2 INTERNAL GAINS,1.3.4 _ FLUR-1-4 2 OCCUPANCY,1.3.4 _ FLUR-1-4 2,11.94,0.00,41.710,3.49395,N/A,0.000,0.300,0.000,0.700,General,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710
+ ElectricEquipment Internal Gains Nominal, 1.3.4 _ FLUR-1-4 INTERNAL GAINS,1.3.4 _ FLUR-1-4 OCCUPANCY,1.3.4 _ FLUR-1-4,25.04,0.00,41.710,1.66556,N/A,0.000,0.300,0.000,0.700,General,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710
+ ElectricEquipment Internal Gains Nominal, 02.0.2 _ KELLERRAUM-02-2 INTERNAL GAINS,02.0.2 _ KELLERRAUM-02-2 OCCUPANCY,02.0.2 _ KELLERRAUM-02-2,6.27,0.00,4.580,0.72996,N/A,0.000,0.300,0.000,0.700,General,0.000,4.580,0.000,4.580,0.000,0.000,0.000,0.000,0.000,0.000
+ ElectricEquipment Internal Gains Nominal, 02.0.3 _ FLUR-02-1 INTERNAL GAINS,02.0.3 _ FLUR-02-1 OCCUPANCY,02.0.3 _ FLUR-02-1,11.76,0.00,37.870,3.22022,N/A,0.000,0.300,0.000,0.700,General,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870
+ ElectricEquipment Internal Gains Nominal, 02.1.1 _ WOHNEN _ KOCHEN-02-1 INTERNAL GAINS,02.1.1 _ WOHNEN _ KOCHEN-02-1 OCCUPANCY,02.1.1 _ WOHNEN _ KOCHEN-02-1,41.23,0.00,145.040,3.51799,N/A,0.000,0.300,0.000,0.700,General,145.040,145.040,145.040,145.040,145.040,145.040,145.040,145.040,145.040,145.040
+ ElectricEquipment Internal Gains Nominal, 02.1.2 _ WC-02-1 INTERNAL GAINS,02.1.2 _ WC-02-1 OCCUPANCY,02.1.2 _ WC-02-1,2.35,0.00,7.530,3.20587,N/A,0.000,0.300,0.000,0.700,General,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530
+ ElectricEquipment Internal Gains Nominal, 02.1.3 _ FLUR-02-2 INTERNAL GAINS,02.1.3 _ FLUR-02-2 OCCUPANCY,02.1.3 _ FLUR-02-2,8.87,0.00,29.840,3.36429,N/A,0.000,0.300,0.000,0.700,General,29.840,29.840,29.840,29.840,29.840,29.840,29.840,29.840,29.840,29.840
+ ElectricEquipment Internal Gains Nominal, 2.2.1 _ ZIMMER-2-1 2 INTERNAL GAINS,2.2.1 _ ZIMMER-2-1 2 OCCUPANCY,2.2.1 _ ZIMMER-2-1 2,17.11,0.00,61.450,3.59145,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 2.2.1 _ ZIMMER-2-1 INTERNAL GAINS,2.2.1 _ ZIMMER-2-1 OCCUPANCY,2.2.1 _ ZIMMER-2-1,17.44,0.00,61.450,3.52327,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 2.2.2 _ ZIMMER-2-2 2 INTERNAL GAINS,2.2.2 _ ZIMMER-2-2 2 OCCUPANCY,2.2.2 _ ZIMMER-2-2 2,17.11,0.00,61.450,3.59120,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 2.2.2 _ ZIMMER-2-2 INTERNAL GAINS,2.2.2 _ ZIMMER-2-2 OCCUPANCY,2.2.2 _ ZIMMER-2-2,17.44,0.00,61.450,3.52404,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 2.2.3 _ BAD _ WC-2-1 2 INTERNAL GAINS,2.2.3 _ BAD _ WC-2-1 2 OCCUPANCY,2.2.3 _ BAD _ WC-2-1 2,13.88,0.00,57.660,4.15432,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 2.2.3 _ BAD _ WC-2-1 INTERNAL GAINS,2.2.3 _ BAD _ WC-2-1 OCCUPANCY,2.2.3 _ BAD _ WC-2-1,18.32,0.00,57.660,3.14684,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 2.2.4 _ FLUR-2-3 2 INTERNAL GAINS,2.2.4 _ FLUR-2-3 2 OCCUPANCY,2.2.4 _ FLUR-2-3 2,13.03,0.00,57.660,4.42565,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 2.2.4 _ FLUR-2-3 INTERNAL GAINS,2.2.4 _ FLUR-2-3 OCCUPANCY,2.2.4 _ FLUR-2-3,19.63,0.00,57.660,2.93676,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 2.3.1 _ ZIMMER-2-3 2 INTERNAL GAINS,2.3.1 _ ZIMMER-2-3 2 OCCUPANCY,2.3.1 _ ZIMMER-2-3 2,16.19,0.00,61.440,3.79470,N/A,0.000,0.300,0.000,0.700,General,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440
+ ElectricEquipment Internal Gains Nominal, 2.3.1 _ ZIMMER-2-3 INTERNAL GAINS,2.3.1 _ ZIMMER-2-3 OCCUPANCY,2.3.1 _ ZIMMER-2-3,17.13,0.00,61.440,3.58702,N/A,0.000,0.300,0.000,0.700,General,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440
+ ElectricEquipment Internal Gains Nominal, 2.3.2 _ ZIMMER-2-4 2 INTERNAL GAINS,2.3.2 _ ZIMMER-2-4 2 OCCUPANCY,2.3.2 _ ZIMMER-2-4 2,16.20,0.00,61.460,3.79468,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 2.3.2 _ ZIMMER-2-4 INTERNAL GAINS,2.3.2 _ ZIMMER-2-4 OCCUPANCY,2.3.2 _ ZIMMER-2-4,17.13,0.00,61.460,3.58776,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 2.3.3 _ BAD _ WC-2-1 2 INTERNAL GAINS,2.3.3 _ BAD _ WC-2-1 2 OCCUPANCY,2.3.3 _ BAD _ WC-2-1 2,9.21,0.00,15.940,1.72992,N/A,0.000,0.300,0.000,0.700,General,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940
+ ElectricEquipment Internal Gains Nominal, 2.3.3 _ BAD _ WC-2-1 INTERNAL GAINS,2.3.3 _ BAD _ WC-2-1 OCCUPANCY,2.3.3 _ BAD _ WC-2-1,9.39,0.00,15.940,1.69760,N/A,0.000,0.300,0.000,0.700,General,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940
+ ElectricEquipment Internal Gains Nominal, 2.3.4 _ FLUR-2-4 2 INTERNAL GAINS,2.3.4 _ FLUR-2-4 2 OCCUPANCY,2.3.4 _ FLUR-2-4 2,19.40,0.00,41.710,2.14953,N/A,0.000,0.300,0.000,0.700,General,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710
+ ElectricEquipment Internal Gains Nominal, 2.3.4 _ FLUR-2-4 INTERNAL GAINS,2.3.4 _ FLUR-2-4 OCCUPANCY,2.3.4 _ FLUR-2-4,23.87,0.00,41.710,1.74768,N/A,0.000,0.300,0.000,0.700,General,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710
+ ElectricEquipment Internal Gains Nominal, 03.0.2 _ KELLERRAUM-03-2 INTERNAL GAINS,03.0.2 _ KELLERRAUM-03-2 OCCUPANCY,03.0.2 _ KELLERRAUM-03-2,6.27,0.00,4.580,0.730005,N/A,0.000,0.300,0.000,0.700,General,0.000,4.580,0.000,4.580,0.000,0.000,0.000,0.000,0.000,0.000
+ ElectricEquipment Internal Gains Nominal, 03.0.3 _ FLUR-03-1 INTERNAL GAINS,03.0.3 _ FLUR-03-1 OCCUPANCY,03.0.3 _ FLUR-03-1,11.76,0.00,37.870,3.22019,N/A,0.000,0.300,0.000,0.700,General,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870
+ ElectricEquipment Internal Gains Nominal, 03.1.1 _ WOHNEN _ KOCHEN-03-1 INTERNAL GAINS,03.1.1 _ WOHNEN _ KOCHEN-03-1 OCCUPANCY,03.1.1 _ WOHNEN _ KOCHEN-03-1,41.23,0.00,145.160,3.52068,N/A,0.000,0.300,0.000,0.700,General,145.160,145.160,145.160,145.160,145.160,145.160,145.160,145.160,145.160,145.160
+ ElectricEquipment Internal Gains Nominal, 03.1.2 _ WC-03-1 INTERNAL GAINS,03.1.2 _ WC-03-1 OCCUPANCY,03.1.2 _ WC-03-1,2.35,0.00,7.530,3.20632,N/A,0.000,0.300,0.000,0.700,General,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530
+ ElectricEquipment Internal Gains Nominal, 03.1.3 _ FLUR-03-2 INTERNAL GAINS,03.1.3 _ FLUR-03-2 OCCUPANCY,03.1.3 _ FLUR-03-2,8.87,0.00,29.520,3.32878,N/A,0.000,0.300,0.000,0.700,General,29.520,29.520,29.520,29.520,29.520,29.520,29.520,29.520,29.520,29.520
+ ElectricEquipment Internal Gains Nominal, 3.2.1 _ ZIMMER-3-1 2 INTERNAL GAINS,3.2.1 _ ZIMMER-3-1 2 OCCUPANCY,3.2.1 _ ZIMMER-3-1 2,16.50,0.00,61.460,3.72372,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 3.2.1 _ ZIMMER-3-1 INTERNAL GAINS,3.2.1 _ ZIMMER-3-1 OCCUPANCY,3.2.1 _ ZIMMER-3-1,17.44,0.00,61.450,3.52362,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 3.2.2 _ ZIMMER-3-2 2 INTERNAL GAINS,3.2.2 _ ZIMMER-3-2 2 OCCUPANCY,3.2.2 _ ZIMMER-3-2 2,16.50,0.00,61.460,3.72408,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 3.2.2 _ ZIMMER-3-2 INTERNAL GAINS,3.2.2 _ ZIMMER-3-2 OCCUPANCY,3.2.2 _ ZIMMER-3-2,17.44,0.00,61.450,3.52375,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 3.2.3 _ BAD _ WC-3-1 2 INTERNAL GAINS,3.2.3 _ BAD _ WC-3-1 2 OCCUPANCY,3.2.3 _ BAD _ WC-3-1 2,18.33,0.00,57.660,3.14626,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 3.2.3 _ BAD _ WC-3-1 INTERNAL GAINS,3.2.3 _ BAD _ WC-3-1 OCCUPANCY,3.2.3 _ BAD _ WC-3-1,18.33,0.00,57.660,3.14624,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 3.2.4 _ FLUR-3-3 2 INTERNAL GAINS,3.2.4 _ FLUR-3-3 2 OCCUPANCY,3.2.4 _ FLUR-3-3 2,19.64,0.00,57.660,2.93655,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 3.2.4 _ FLUR-3-3 INTERNAL GAINS,3.2.4 _ FLUR-3-3 OCCUPANCY,3.2.4 _ FLUR-3-3,19.63,0.00,57.660,2.93660,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 3.3.1 _ ZIMMER-3-3 2 INTERNAL GAINS,3.3.1 _ ZIMMER-3-3 2 OCCUPANCY,3.3.1 _ ZIMMER-3-3 2,17.13,0.00,61.440,3.58696,N/A,0.000,0.300,0.000,0.700,General,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440
+ ElectricEquipment Internal Gains Nominal, 3.3.1 _ ZIMMER-3-3 INTERNAL GAINS,3.3.1 _ ZIMMER-3-3 OCCUPANCY,3.3.1 _ ZIMMER-3-3,17.13,0.00,61.440,3.58703,N/A,0.000,0.300,0.000,0.700,General,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440
+ ElectricEquipment Internal Gains Nominal, 3.3.2 _ ZIMMER-3-4 2 INTERNAL GAINS,3.3.2 _ ZIMMER-3-4 2 OCCUPANCY,3.3.2 _ ZIMMER-3-4 2,17.13,0.00,61.460,3.58755,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 3.3.2 _ ZIMMER-3-4 INTERNAL GAINS,3.3.2 _ ZIMMER-3-4 OCCUPANCY,3.3.2 _ ZIMMER-3-4,17.13,0.00,61.460,3.58782,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 3.3.3 _ BAD _ WC-3-1 2 INTERNAL GAINS,3.3.3 _ BAD _ WC-3-1 2 OCCUPANCY,3.3.3 _ BAD _ WC-3-1 2,9.39,0.00,15.940,1.69759,N/A,0.000,0.300,0.000,0.700,General,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940
+ ElectricEquipment Internal Gains Nominal, 3.3.3 _ BAD _ WC-3-1 INTERNAL GAINS,3.3.3 _ BAD _ WC-3-1 OCCUPANCY,3.3.3 _ BAD _ WC-3-1,9.39,0.00,15.940,1.69753,N/A,0.000,0.300,0.000,0.700,General,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940
+ ElectricEquipment Internal Gains Nominal, 3.3.4 _ FLUR-3-4 2 INTERNAL GAINS,3.3.4 _ FLUR-3-4 2 OCCUPANCY,3.3.4 _ FLUR-3-4 2,23.87,0.00,41.710,1.74771,N/A,0.000,0.300,0.000,0.700,General,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710
+ ElectricEquipment Internal Gains Nominal, 3.3.4 _ FLUR-3-4 INTERNAL GAINS,3.3.4 _ FLUR-3-4 OCCUPANCY,3.3.4 _ FLUR-3-4,23.87,0.00,41.710,1.74771,N/A,0.000,0.300,0.000,0.700,General,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710
+ ElectricEquipment Internal Gains Nominal, 04.0.2 _ KELLERRAUM-04-2 INTERNAL GAINS,04.0.2 _ KELLERRAUM-04-2 OCCUPANCY,04.0.2 _ KELLERRAUM-04-2,6.27,0.00,4.580,0.72998,N/A,0.000,0.300,0.000,0.700,General,0.000,4.580,0.000,4.580,0.000,0.000,0.000,0.000,0.000,0.000
+ ElectricEquipment Internal Gains Nominal, 04.0.3 _ FLUR-04-1 INTERNAL GAINS,04.0.3 _ FLUR-04-1 OCCUPANCY,04.0.3 _ FLUR-04-1,11.76,0.00,37.870,3.21986,N/A,0.000,0.300,0.000,0.700,General,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870
+ ElectricEquipment Internal Gains Nominal, 04.1.1 _ WOHNEN _ KOCHEN-04-1 INTERNAL GAINS,04.1.1 _ WOHNEN _ KOCHEN-04-1 OCCUPANCY,04.1.1 _ WOHNEN _ KOCHEN-04-1,41.61,0.00,145.050,3.48598,N/A,0.000,0.300,0.000,0.700,General,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050
+ ElectricEquipment Internal Gains Nominal, 04.1.2 _ WC-04-1 INTERNAL GAINS,04.1.2 _ WC-04-1 OCCUPANCY,04.1.2 _ WC-04-1,2.35,0.00,7.530,3.20637,N/A,0.000,0.300,0.000,0.700,General,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530
+ ElectricEquipment Internal Gains Nominal, 04.1.3 _ FLUR-04-2 INTERNAL GAINS,04.1.3 _ FLUR-04-2 OCCUPANCY,04.1.3 _ FLUR-04-2,8.87,0.00,29.830,3.36319,N/A,0.000,0.300,0.000,0.700,General,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830
+ ElectricEquipment Internal Gains Nominal, 4.2.1 _ ZIMMER-4-1 2 INTERNAL GAINS,4.2.1 _ ZIMMER-4-1 2 OCCUPANCY,4.2.1 _ ZIMMER-4-1 2,16.50,0.00,61.460,3.72374,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 4.2.1 _ ZIMMER-4-1 INTERNAL GAINS,4.2.1 _ ZIMMER-4-1 OCCUPANCY,4.2.1 _ ZIMMER-4-1,17.44,0.00,61.450,3.52338,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 4.2.2 _ ZIMMER-4-2 2 INTERNAL GAINS,4.2.2 _ ZIMMER-4-2 2 OCCUPANCY,4.2.2 _ ZIMMER-4-2 2,16.50,0.00,61.460,3.72423,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 4.2.2 _ ZIMMER-4-2 INTERNAL GAINS,4.2.2 _ ZIMMER-4-2 OCCUPANCY,4.2.2 _ ZIMMER-4-2,17.44,0.00,61.450,3.52374,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 4.2.3 _ BAD _ WC-4-1 2 INTERNAL GAINS,4.2.3 _ BAD _ WC-4-1 2 OCCUPANCY,4.2.3 _ BAD _ WC-4-1 2,18.33,0.00,57.660,3.14628,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 4.2.3 _ BAD _ WC-4-1 INTERNAL GAINS,4.2.3 _ BAD _ WC-4-1 OCCUPANCY,4.2.3 _ BAD _ WC-4-1,6.00,0.00,19.240,3.20475,N/A,0.000,0.300,0.000,0.700,General,19.240,19.240,19.240,19.240,19.240,19.240,19.240,19.240,19.240,19.240
+ ElectricEquipment Internal Gains Nominal, 4.2.4 _ FLUR-4-3 2 INTERNAL GAINS,4.2.4 _ FLUR-4-3 2 OCCUPANCY,4.2.4 _ FLUR-4-3 2,19.64,0.00,57.660,2.93641,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 4.2.4 _ FLUR-4-3 INTERNAL GAINS,4.2.4 _ FLUR-4-3 OCCUPANCY,4.2.4 _ FLUR-4-3,12.32,0.00,38.410,3.11695,N/A,0.000,0.300,0.000,0.700,General,38.410,38.410,38.410,38.410,38.410,38.410,38.410,38.410,38.410,38.410
+ ElectricEquipment Internal Gains Nominal, 4.3.1 _ ZIMMER-4-3 2 INTERNAL GAINS,4.3.1 _ ZIMMER-4-3 2 OCCUPANCY,4.3.1 _ ZIMMER-4-3 2,17.13,0.00,61.440,3.58704,N/A,0.000,0.300,0.000,0.700,General,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440
+ ElectricEquipment Internal Gains Nominal, 4.3.1 _ ZIMMER-4-3 INTERNAL GAINS,4.3.1 _ ZIMMER-4-3 OCCUPANCY,4.3.1 _ ZIMMER-4-3,16.50,0.00,61.440,3.72286,N/A,0.000,0.300,0.000,0.700,General,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440
+ ElectricEquipment Internal Gains Nominal, 4.3.2 _ ZIMMER-4-4 2 INTERNAL GAINS,4.3.2 _ ZIMMER-4-4 2 OCCUPANCY,4.3.2 _ ZIMMER-4-4 2,17.13,0.00,61.460,3.58742,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 4.3.2 _ ZIMMER-4-4 INTERNAL GAINS,4.3.2 _ ZIMMER-4-4 OCCUPANCY,4.3.2 _ ZIMMER-4-4,16.50,0.00,61.460,3.72378,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 4.3.3 _ BAD _ WC-4-1 2 INTERNAL GAINS,4.3.3 _ BAD _ WC-4-1 2 OCCUPANCY,4.3.3 _ BAD _ WC-4-1 2,9.39,0.00,15.940,1.69752,N/A,0.000,0.300,0.000,0.700,General,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940
+ ElectricEquipment Internal Gains Nominal, 4.3.3 _ BAD _ WC-4-1 INTERNAL GAINS,4.3.3 _ BAD _ WC-4-1 OCCUPANCY,4.3.3 _ BAD _ WC-4-1,4.69,0.00,15.940,3.39519,N/A,0.000,0.300,0.000,0.700,General,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940
+ ElectricEquipment Internal Gains Nominal, 4.3.4 _ FLUR-4-4 2 INTERNAL GAINS,4.3.4 _ FLUR-4-4 2 OCCUPANCY,4.3.4 _ FLUR-4-4 2,23.87,0.00,41.710,1.74770,N/A,0.000,0.300,0.000,0.700,General,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710
+ ElectricEquipment Internal Gains Nominal, 4.3.4 _ FLUR-4-4 INTERNAL GAINS,4.3.4 _ FLUR-4-4 OCCUPANCY,4.3.4 _ FLUR-4-4,11.94,0.00,41.710,3.49473,N/A,0.000,0.300,0.000,0.700,General,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710
+ ElectricEquipment Internal Gains Nominal, 05.0.2 _ KELLERRAUM-05-2 INTERNAL GAINS,05.0.2 _ KELLERRAUM-05-2 OCCUPANCY,05.0.2 _ KELLERRAUM-05-2,6.27,0.00,4.580,0.72998,N/A,0.000,0.300,0.000,0.700,General,0.000,4.580,0.000,4.580,0.000,0.000,0.000,0.000,0.000,0.000
+ ElectricEquipment Internal Gains Nominal, 05.0.3 _ FLUR-05-1 INTERNAL GAINS,05.0.3 _ FLUR-05-1 OCCUPANCY,05.0.3 _ FLUR-05-1,11.76,0.00,37.870,3.22022,N/A,0.000,0.300,0.000,0.700,General,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870
+ ElectricEquipment Internal Gains Nominal, 05.1.1 _ WOHNEN _ KOCHEN-05-1 INTERNAL GAINS,05.1.1 _ WOHNEN _ KOCHEN-05-1 OCCUPANCY,05.1.1 _ WOHNEN _ KOCHEN-05-1,41.61,0.00,145.050,3.48605,N/A,0.000,0.300,0.000,0.700,General,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050
+ ElectricEquipment Internal Gains Nominal, 05.1.2 _ WC-05-1 INTERNAL GAINS,05.1.2 _ WC-05-1 OCCUPANCY,05.1.2 _ WC-05-1,2.35,0.00,7.530,3.20646,N/A,0.000,0.300,0.000,0.700,General,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530
+ ElectricEquipment Internal Gains Nominal, 05.1.3 _ FLUR-05-2 INTERNAL GAINS,05.1.3 _ FLUR-05-2 OCCUPANCY,05.1.3 _ FLUR-05-2,8.87,0.00,29.830,3.36362,N/A,0.000,0.300,0.000,0.700,General,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830
+ ElectricEquipment Internal Gains Nominal, 5.1.1 _ WOHNEN _ KOCHEN-5-1 INTERNAL GAINS,5.1.1 _ WOHNEN _ KOCHEN-5-1 OCCUPANCY,5.1.1 _ WOHNEN _ KOCHEN-5-1,42.09,0.00,145.050,3.44634,N/A,0.000,0.300,0.000,0.700,General,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050
+ ElectricEquipment Internal Gains Nominal, 5.2.1 _ ZIMMER-5-1 2 INTERNAL GAINS,5.2.1 _ ZIMMER-5-1 2 OCCUPANCY,5.2.1 _ ZIMMER-5-1 2,17.44,0.00,61.450,3.52331,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 5.2.1 _ ZIMMER-5-1 INTERNAL GAINS,5.2.1 _ ZIMMER-5-1 OCCUPANCY,5.2.1 _ ZIMMER-5-1,17.44,0.00,61.450,3.52367,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 5.2.2 _ ZIMMER-5-2 2 INTERNAL GAINS,5.2.2 _ ZIMMER-5-2 2 OCCUPANCY,5.2.2 _ ZIMMER-5-2 2,17.67,0.00,61.450,3.47720,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 5.2.2 _ ZIMMER-5-2 INTERNAL GAINS,5.2.2 _ ZIMMER-5-2 OCCUPANCY,5.2.2 _ ZIMMER-5-2,17.44,0.00,61.450,3.52372,N/A,0.000,0.300,0.000,0.700,General,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450,61.450
+ ElectricEquipment Internal Gains Nominal, 5.2.3 _ BAD _ WC-5-1 2 INTERNAL GAINS,5.2.3 _ BAD _ WC-5-1 2 OCCUPANCY,5.2.3 _ BAD _ WC-5-1 2,18.44,0.00,57.660,3.12644,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 5.2.3 _ BAD _ WC-5-1 INTERNAL GAINS,5.2.3 _ BAD _ WC-5-1 OCCUPANCY,5.2.3 _ BAD _ WC-5-1,6.00,0.00,19.240,3.20475,N/A,0.000,0.300,0.000,0.700,General,19.240,19.240,19.240,19.240,19.240,19.240,19.240,19.240,19.240,19.240
+ ElectricEquipment Internal Gains Nominal, 5.2.4 _ FLUR-5-3 2 INTERNAL GAINS,5.2.4 _ FLUR-5-3 2 OCCUPANCY,5.2.4 _ FLUR-5-3 2,19.76,0.00,57.660,2.91780,N/A,0.000,0.300,0.000,0.700,General,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660,57.660
+ ElectricEquipment Internal Gains Nominal, 5.2.4 _ FLUR-5-3 INTERNAL GAINS,5.2.4 _ FLUR-5-3 OCCUPANCY,5.2.4 _ FLUR-5-3,12.32,0.00,38.420,3.11772,N/A,0.000,0.300,0.000,0.700,General,38.420,38.420,38.420,38.420,38.420,38.420,38.420,38.420,38.420,38.420
+ ElectricEquipment Internal Gains Nominal, 5.3.1 _ ZIMMER-5-3 2 INTERNAL GAINS,5.3.1 _ ZIMMER-5-3 2 OCCUPANCY,5.3.1 _ ZIMMER-5-3 2,17.13,0.00,61.440,3.58700,N/A,0.000,0.300,0.000,0.700,General,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440
+ ElectricEquipment Internal Gains Nominal, 5.3.1 _ ZIMMER-5-3 INTERNAL GAINS,5.3.1 _ ZIMMER-5-3 OCCUPANCY,5.3.1 _ ZIMMER-5-3,16.50,0.00,61.440,3.72299,N/A,0.000,0.300,0.000,0.700,General,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440,61.440
+ ElectricEquipment Internal Gains Nominal, 5.3.2 _ ZIMMER-5-4 2 INTERNAL GAINS,5.3.2 _ ZIMMER-5-4 2 OCCUPANCY,5.3.2 _ ZIMMER-5-4 2,17.13,0.00,61.460,3.58775,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 5.3.2 _ ZIMMER-5-4 INTERNAL GAINS,5.3.2 _ ZIMMER-5-4 OCCUPANCY,5.3.2 _ ZIMMER-5-4,16.50,0.00,61.460,3.72381,N/A,0.000,0.300,0.000,0.700,General,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460,61.460
+ ElectricEquipment Internal Gains Nominal, 5.3.3 _ BAD _ WC-5-1 2 INTERNAL GAINS,5.3.3 _ BAD _ WC-5-1 2 OCCUPANCY,5.3.3 _ BAD _ WC-5-1 2,9.39,0.00,15.940,1.69754,N/A,0.000,0.300,0.000,0.700,General,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940
+ ElectricEquipment Internal Gains Nominal, 5.3.3 _ BAD _ WC-5-1 INTERNAL GAINS,5.3.3 _ BAD _ WC-5-1 OCCUPANCY,5.3.3 _ BAD _ WC-5-1,4.69,0.00,15.940,3.39514,N/A,0.000,0.300,0.000,0.700,General,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940,15.940
+ ElectricEquipment Internal Gains Nominal, 5.3.4 _ FLUR-5-4 2 INTERNAL GAINS,5.3.4 _ FLUR-5-4 2 OCCUPANCY,5.3.4 _ FLUR-5-4 2,23.86,0.00,41.710,1.74776,N/A,0.000,0.300,0.000,0.700,General,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710
+ ElectricEquipment Internal Gains Nominal, 5.3.4 _ FLUR-5-4 INTERNAL GAINS,5.3.4 _ FLUR-5-4 OCCUPANCY,5.3.4 _ FLUR-5-4,11.94,0.00,41.710,3.49399,N/A,0.000,0.300,0.000,0.700,General,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710,41.710
+ ElectricEquipment Internal Gains Nominal, 06.0.2 _ KELLERRAUM-06-2 INTERNAL GAINS,06.0.2 _ KELLERRAUM-06-2 OCCUPANCY,06.0.2 _ KELLERRAUM-06-2,6.27,0.00,4.580,0.729985,N/A,0.000,0.300,0.000,0.700,General,0.000,4.580,0.000,4.580,0.000,0.000,0.000,0.000,0.000,0.000
+ ElectricEquipment Internal Gains Nominal, 06.0.3 _ FLUR-06-1 INTERNAL GAINS,06.0.3 _ FLUR-06-1 OCCUPANCY,06.0.3 _ FLUR-06-1,11.76,0.00,37.870,3.22018,N/A,0.000,0.300,0.000,0.700,General,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870
+ ElectricEquipment Internal Gains Nominal, 06.1.1 _ WOHNEN _ KOCHEN-06-1 INTERNAL GAINS,06.1.1 _ WOHNEN _ KOCHEN-06-1 OCCUPANCY,06.1.1 _ WOHNEN _ KOCHEN-06-1,41.61,0.00,145.050,3.48600,N/A,0.000,0.300,0.000,0.700,General,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050
+ ElectricEquipment Internal Gains Nominal, 06.1.2 _ WC-06-1 INTERNAL GAINS,06.1.2 _ WC-06-1 OCCUPANCY,06.1.2 _ WC-06-1,2.35,0.00,7.530,3.20623,N/A,0.000,0.300,0.000,0.700,General,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530
+ ElectricEquipment Internal Gains Nominal, 06.1.3 _ FLUR-06-2 INTERNAL GAINS,06.1.3 _ FLUR-06-2 OCCUPANCY,06.1.3 _ FLUR-06-2,8.87,0.00,29.830,3.36369,N/A,0.000,0.300,0.000,0.700,General,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830
+ ElectricEquipment Internal Gains Nominal, 07.0.2 _ KELLERRAUM-07-2 INTERNAL GAINS,07.0.2 _ KELLERRAUM-07-2 OCCUPANCY,07.0.2 _ KELLERRAUM-07-2,6.27,0.00,4.580,0.73000,N/A,0.000,0.300,0.000,0.700,General,0.000,4.580,0.000,4.580,0.000,0.000,0.000,0.000,0.000,0.000
+ ElectricEquipment Internal Gains Nominal, 07.0.3 _ FLUR-07-1 INTERNAL GAINS,07.0.3 _ FLUR-07-1 OCCUPANCY,07.0.3 _ FLUR-07-1,11.76,0.00,37.870,3.21980,N/A,0.000,0.300,0.000,0.700,General,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870
+ ElectricEquipment Internal Gains Nominal, 07.1.2 _ WC-07-1 INTERNAL GAINS,07.1.2 _ WC-07-1 OCCUPANCY,07.1.2 _ WC-07-1,2.35,0.00,7.530,3.20739,N/A,0.000,0.300,0.000,0.700,General,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530
+ ElectricEquipment Internal Gains Nominal, 07.1.3 _ FLUR-07-2 INTERNAL GAINS,07.1.3 _ FLUR-07-2 OCCUPANCY,07.1.3 _ FLUR-07-2,8.87,0.00,29.840,3.36416,N/A,0.000,0.300,0.000,0.700,General,29.840,29.840,29.840,29.840,29.840,29.840,29.840,29.840,29.840,29.840
+ ElectricEquipment Internal Gains Nominal, 08.0.2 _ KELLERRAUM-08-2 INTERNAL GAINS,08.0.2 _ KELLERRAUM-08-2 OCCUPANCY,08.0.2 _ KELLERRAUM-08-2,6.27,0.00,4.580,0.72996,N/A,0.000,0.300,0.000,0.700,General,0.000,4.580,0.000,4.580,0.000,0.000,0.000,0.000,0.000,0.000
+ ElectricEquipment Internal Gains Nominal, 08.0.3 _ FLUR-08-1 INTERNAL GAINS,08.0.3 _ FLUR-08-1 OCCUPANCY,08.0.3 _ FLUR-08-1,11.76,0.00,37.870,3.21998,N/A,0.000,0.300,0.000,0.700,General,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870
+ ElectricEquipment Internal Gains Nominal, 08.1.1 _ WOHNEN _ KOCHEN-08-1 INTERNAL GAINS,08.1.1 _ WOHNEN _ KOCHEN-08-1 OCCUPANCY,08.1.1 _ WOHNEN _ KOCHEN-08-1,41.61,0.00,145.160,3.48862,N/A,0.000,0.300,0.000,0.700,General,145.160,145.160,145.160,145.160,145.160,145.160,145.160,145.160,145.160,145.160
+ ElectricEquipment Internal Gains Nominal, 08.1.2 _ WC-08-1 INTERNAL GAINS,08.1.2 _ WC-08-1 OCCUPANCY,08.1.2 _ WC-08-1,2.35,0.00,7.530,3.20637,N/A,0.000,0.300,0.000,0.700,General,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530
+ ElectricEquipment Internal Gains Nominal, 08.1.3 _ FLUR-08-2 INTERNAL GAINS,08.1.3 _ FLUR-08-2 OCCUPANCY,08.1.3 _ FLUR-08-2,8.87,0.00,29.520,3.32811,N/A,0.000,0.300,0.000,0.700,General,29.520,29.520,29.520,29.520,29.520,29.520,29.520,29.520,29.520,29.520
+ ElectricEquipment Internal Gains Nominal, 09.0.2 _ KELLERRAUM-09-2 INTERNAL GAINS,09.0.2 _ KELLERRAUM-09-2 OCCUPANCY,09.0.2 _ KELLERRAUM-09-2,6.27,0.00,4.580,0.730005,N/A,0.000,0.300,0.000,0.700,General,0.000,4.580,0.000,4.580,0.000,0.000,0.000,0.000,0.000,0.000
+ ElectricEquipment Internal Gains Nominal, 09.0.3 _ FLUR-09-1 INTERNAL GAINS,09.0.3 _ FLUR-09-1 OCCUPANCY,09.0.3 _ FLUR-09-1,11.76,0.00,37.870,3.21988,N/A,0.000,0.300,0.000,0.700,General,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870
+ ElectricEquipment Internal Gains Nominal, 09.1.1 _ WOHNEN _ KOCHEN-09-1 INTERNAL GAINS,09.1.1 _ WOHNEN _ KOCHEN-09-1 OCCUPANCY,09.1.1 _ WOHNEN _ KOCHEN-09-1,41.61,0.00,145.050,3.48592,N/A,0.000,0.300,0.000,0.700,General,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050,145.050
+ ElectricEquipment Internal Gains Nominal, 09.1.2 _ WC-09-1 INTERNAL GAINS,09.1.2 _ WC-09-1 OCCUPANCY,09.1.2 _ WC-09-1,2.35,0.00,7.530,3.20632,N/A,0.000,0.300,0.000,0.700,General,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530
+ ElectricEquipment Internal Gains Nominal, 10.0.2 _ KELLERRAUM-10-2 INTERNAL GAINS,10.0.2 _ KELLERRAUM-10-2 OCCUPANCY,10.0.2 _ KELLERRAUM-10-2,6.27,0.00,4.580,0.72998,N/A,0.000,0.300,0.000,0.700,General,0.000,4.580,0.000,4.580,0.000,0.000,0.000,0.000,0.000,0.000
+ ElectricEquipment Internal Gains Nominal, 10.0.3 _ FLUR-10-1 INTERNAL GAINS,10.0.3 _ FLUR-10-1 OCCUPANCY,10.0.3 _ FLUR-10-1,11.76,0.00,37.870,3.21986,N/A,0.000,0.300,0.000,0.700,General,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870,37.870
+ ElectricEquipment Internal Gains Nominal, 10.1.2 _ WC-10-1 INTERNAL GAINS,10.1.2 _ WC-10-1 OCCUPANCY,10.1.2 _ WC-10-1,2.35,0.00,7.530,3.20792,N/A,0.000,0.300,0.000,0.700,General,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530,7.530
+ ElectricEquipment Internal Gains Nominal, 10.1.3 _ FLUR-10-2 2 INTERNAL GAINS,10.1.3 _ FLUR-10-2 2 OCCUPANCY,10.1.3 _ FLUR-10-2 2,8.87,0.00,29.830,3.36307,N/A,0.000,0.300,0.000,0.700,General,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830
+ ElectricEquipment Internal Gains Nominal, 10.1.3 _ FLUR-10-2 INTERNAL GAINS,10.1.3 _ FLUR-10-2 OCCUPANCY,10.1.3 _ FLUR-10-2,8.87,0.00,29.830,3.36307,N/A,0.000,0.300,0.000,0.700,General,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830,29.830
+ ElectricEquipment Internal Gains Nominal, 067.1.1 _ WOHNEN _ KOCHEN-07-1 INTERNAL GAINS,067.1.1 _ WOHNEN _ KOCHEN-07-1 OCCUPANCY,067.1.1 _ WOHNEN _ KOCHEN-07-1,41.23,0.00,145.040,3.51800,N/A,0.000,0.300,0.000,0.700,General,145.040,145.040,145.040,145.040,145.040,145.040,145.040,145.040,145.040,145.040
+! <ZoneInfiltration Airflow Stats Nominal>,Name,Input Object, Schedule Name,Zone Name, Zone Floor Area {m2}, # Zone Occupants,Design Volume Flow Rate {m3/s},Volume Flow Rate/Floor Area {m3/s-m2},Volume Flow Rate/Exterior Surface Area {m3/s-m2},ACH - Air Changes per Hour,Equation A - Constant Term Coefficient {},Equation B - Temperature Term Coefficient {1/C},Equation C - Velocity Term Coefficient {s/m}, Equation D - Velocity Squared Term Coefficient {s2/m2}
+ ZoneInfiltration Airflow Stats Nominal, 01.0.1 _ KELLERRAUM-01-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,01.0.1 _ KELLERRAUM-01-1,33.65,0.00,0.0111242,0.000330557,0.000625121,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 01.0.2 _ KELLERRAUM-01-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,01.0.2 _ KELLERRAUM-01-2,6.27,0.00,0.00207389,0.000330557,0.000335023,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 01.0.3 _ FLUR-01-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,01.0.3 _ FLUR-01-1,11.76,0.00,0.00388778,0.000330555,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 01.1.1 _ WOHNEN _ KOCHEN-01-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,01.1.1 _ WOHNEN _ KOCHEN-01-1,41.85,0.00,0.0151556,0.000362115,0.000390739,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 01.1.2 _ WC-01-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,01.1.2 _ WC-01-1,2.35,0.00,0.000866389,0.000368939,0.000326243,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 01.1.3 _ FLUR-01-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,01.1.3 _ FLUR-01-2,8.87,0.00,0.00186597,0.000210373,9.73207E-05,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.2.1 _ ZIMMER-1-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.2.1 _ ZIMMER-1-1 2,17.44,0.00,0.00610444,0.000350037,0.000647841,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.2.1 _ ZIMMER-1-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.2.1 _ ZIMMER-1-1,17.67,0.00,0.00618597,0.000349997,0.000290371,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.2.2 _ ZIMMER-1-2 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.2.2 _ ZIMMER-1-2 2,17.44,0.00,0.00610361,0.000349995,0.000647692,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.2.2 _ ZIMMER-1-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.2.2 _ ZIMMER-1-2,17.44,0.00,0.00610361,0.000350003,0.000647692,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.2.3 _ BAD _ WC-1-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.2.3 _ BAD _ WC-1-1 2,6.00,0.00,0.00213944,0.000356354,0.000326262,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.2.3 _ BAD _ WC-1-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.2.3 _ BAD _ WC-1-1,19.77,0.00,0.00524639,0.000265356,0.000207124,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.2.4 _ FLUR-1-3 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.2.4 _ FLUR-1-3 2,12.32,0.00,0.00260556,0.00021144,0.000212057,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.2.4 _ FLUR-1-3 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.2.4 _ FLUR-1-3,18.45,0.00,0.00511361,0.00027711,0.000205478,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.3.1 _ ZIMMER-1-3 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.3.1 _ ZIMMER-1-3 2,16.50,0.00,0.00577611,0.000349995,0.000227217,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.3.1 _ ZIMMER-1-3 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.3.1 _ ZIMMER-1-3,18.34,0.00,0.00618528,0.000337213,0.000158698,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.3.2 _ ZIMMER-1-4 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.3.2 _ ZIMMER-1-4 2,16.50,0.00,0.00577736,0.000350043,0.000227213,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.3.2 _ ZIMMER-1-4 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.3.2 _ ZIMMER-1-4,17.13,0.00,0.00577736,0.000337261,0.000227214,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.3.3 _ BAD _ WC-1-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.3.3 _ BAD _ WC-1-1 2,4.69,0.00,0.00164319,0.000349989,0.000168849,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.3.3 _ BAD _ WC-1-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.3.3 _ BAD _ WC-1-1,9.39,0.00,0.00164319,0.000174993,0.000168851,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.3.4 _ FLUR-1-4 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.3.4 _ FLUR-1-4 2,11.94,0.00,0.00417653,0.000349858,0.000168869,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 1.3.4 _ FLUR-1-4 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,1.3.4 _ FLUR-1-4,25.04,0.00,0.00438264,0.000175007,0.000137498,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 02.0.1 _ KELLERRAUM-02-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,02.0.1 _ KELLERRAUM-02-1,33.65,0.00,0.0111242,0.000330556,0.000625126,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 02.0.2 _ KELLERRAUM-02-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,02.0.2 _ KELLERRAUM-02-2,6.27,0.00,0.00207389,0.000330536,0.000335012,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 02.0.3 _ FLUR-02-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,02.0.3 _ FLUR-02-1,11.76,0.00,0.00388736,0.000330556,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 02.1.1 _ WOHNEN _ KOCHEN-02-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,02.1.1 _ WOHNEN _ KOCHEN-02-1,41.23,0.00,0.0150674,0.000365463,0.000577862,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 02.1.2 _ WC-02-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,02.1.2 _ WC-02-1,2.35,0.00,0.000866528,0.000368921,0.000326313,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 02.1.3 _ FLUR-02-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,02.1.3 _ FLUR-02-2,8.87,0.00,0.00182361,0.000205602,0.000140979,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.2.1 _ ZIMMER-2-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.2.1 _ ZIMMER-2-1 2,17.11,0.00,0.00598875,0.000350013,0.000635516,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.2.1 _ ZIMMER-2-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.2.1 _ ZIMMER-2-1,17.44,0.00,0.00610444,0.000350002,0.000647841,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.2.2 _ ZIMMER-2-2 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.2.2 _ ZIMMER-2-2 2,17.11,0.00,0.00598944,0.000350029,0.00063557,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.2.2 _ ZIMMER-2-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.2.2 _ ZIMMER-2-2,17.44,0.00,0.00610361,0.00035003,0.000647701,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.2.3 _ BAD _ WC-2-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.2.3 _ BAD _ WC-2-1 2,13.88,0.00,0.00481083,0.000346613,0.000255325,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.2.3 _ BAD _ WC-2-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.2.3 _ BAD _ WC-2-1,18.32,0.00,0.00504167,0.000275153,0.000267613,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.2.4 _ FLUR-2-3 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.2.4 _ FLUR-2-3 2,13.03,0.00,0.00451306,0.000346396,0.000239521,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.2.4 _ FLUR-2-3 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.2.4 _ FLUR-2-3,19.63,0.00,0.00520167,0.000264934,0.000276106,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.3.1 _ ZIMMER-2-3 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.3.1 _ ZIMMER-2-3 2,16.19,0.00,0.00577611,0.000356748,0.000227219,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.3.1 _ ZIMMER-2-3 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.3.1 _ ZIMMER-2-3,17.13,0.00,0.00577611,0.000337224,0.000227219,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.3.2 _ ZIMMER-2-4 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.3.2 _ ZIMMER-2-4 2,16.20,0.00,0.0057775,0.000356716,0.000227221,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.3.2 _ ZIMMER-2-4 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.3.2 _ ZIMMER-2-4,17.13,0.00,0.0057775,0.000337264,0.000227218,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.3.3 _ BAD _ WC-2-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.3.3 _ BAD _ WC-2-1 2,9.21,0.00,0.00164319,0.000178331,0.00016885,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.3.3 _ BAD _ WC-2-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.3.3 _ BAD _ WC-2-1,9.39,0.00,0.00164319,0.000174999,0.000168855,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.3.4 _ FLUR-2-4 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.3.4 _ FLUR-2-4 2,19.40,0.00,0.00417653,0.000215237,0.00016887,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 2.3.4 _ FLUR-2-4 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,2.3.4 _ FLUR-2-4,23.87,0.00,0.00417653,0.000174999,0.000168871,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 03.0.1 _ KELLERRAUM-03-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,03.0.1 _ KELLERRAUM-03-1,33.65,0.00,0.0111242,0.000330551,0.000625121,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 03.0.2 _ KELLERRAUM-03-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,03.0.2 _ KELLERRAUM-03-2,6.27,0.00,0.00207389,0.000330557,0.000335023,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 03.0.3 _ FLUR-03-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,03.0.3 _ FLUR-03-1,11.76,0.00,0.00388736,0.000330553,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 03.1.1 _ WOHNEN _ KOCHEN-03-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,03.1.1 _ WOHNEN _ KOCHEN-03-1,41.23,0.00,0.0150675,0.000365444,0.000577857,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 03.1.2 _ WC-03-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,03.1.2 _ WC-03-1,2.35,0.00,0.000866389,0.000368914,0.00032626,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 03.1.3 _ FLUR-03-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,03.1.3 _ FLUR-03-2,8.87,0.00,0.00182333,0.000205605,0.00014099,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.2.1 _ ZIMMER-3-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.2.1 _ ZIMMER-3-1 2,16.50,0.00,0.00577667,0.000349995,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.2.1 _ ZIMMER-3-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.2.1 _ ZIMMER-3-1,17.44,0.00,0.00610444,0.000350037,0.000647827,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.2.2 _ ZIMMER-3-2 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.2.2 _ ZIMMER-3-2 2,16.50,0.00,0.00577611,0.000349995,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.2.2 _ ZIMMER-3-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.2.2 _ ZIMMER-3-2,17.44,0.00,0.00610361,0.000350002,0.000647692,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.2.3 _ BAD _ WC-3-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.2.3 _ BAD _ WC-3-1 2,18.33,0.00,0.00504167,0.000275103,0.000267613,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.2.3 _ BAD _ WC-3-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.2.3 _ BAD _ WC-3-1,18.33,0.00,0.00504167,0.000275101,0.000267612,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.2.4 _ FLUR-3-3 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.2.4 _ FLUR-3-3 2,19.64,0.00,0.00520167,0.000264914,0.000276106,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.2.4 _ FLUR-3-3 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.2.4 _ FLUR-3-3,19.63,0.00,0.00520167,0.000264918,0.000276105,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.3.1 _ ZIMMER-3-3 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.3.1 _ ZIMMER-3-3 2,17.13,0.00,0.00577611,0.000337218,0.000227221,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.3.1 _ ZIMMER-3-3 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.3.1 _ ZIMMER-3-3,17.13,0.00,0.00577611,0.000337225,0.000227223,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.3.2 _ ZIMMER-3-4 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.3.2 _ ZIMMER-3-4 2,17.13,0.00,0.00577736,0.000337237,0.000227212,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.3.2 _ ZIMMER-3-4 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.3.2 _ ZIMMER-3-4,17.13,0.00,0.00577736,0.000337262,0.000227219,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.3.3 _ BAD _ WC-3-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.3.3 _ BAD _ WC-3-1 2,9.39,0.00,0.00164319,0.000174998,0.000168856,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.3.3 _ BAD _ WC-3-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.3.3 _ BAD _ WC-3-1,9.39,0.00,0.00164319,0.000174992,0.000168853,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.3.4 _ FLUR-3-4 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.3.4 _ FLUR-3-4 2,23.87,0.00,0.00417639,0.000174997,0.00016885,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 3.3.4 _ FLUR-3-4 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,3.3.4 _ FLUR-3-4,23.87,0.00,0.00417639,0.000174996,0.000168851,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 04.0.1 _ KELLERRAUM-04-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,04.0.1 _ KELLERRAUM-04-1,33.65,0.00,0.0111242,0.000330558,0.000625114,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 04.0.2 _ KELLERRAUM-04-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,04.0.2 _ KELLERRAUM-04-2,6.27,0.00,0.00207389,0.000330545,0.000335012,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 04.0.3 _ FLUR-04-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,04.0.3 _ FLUR-04-1,11.76,0.00,0.00388778,0.000330555,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 04.1.1 _ WOHNEN _ KOCHEN-04-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,04.1.1 _ WOHNEN _ KOCHEN-04-1,41.61,0.00,0.0150682,0.000362133,0.000577889,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 04.1.2 _ WC-04-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,04.1.2 _ WC-04-1,2.35,0.00,0.000866389,0.000368919,0.000326243,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 04.1.3 _ FLUR-04-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,04.1.3 _ FLUR-04-2,8.87,0.00,0.00182375,0.000205619,0.000140995,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.2.1 _ ZIMMER-4-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.2.1 _ ZIMMER-4-1 2,16.50,0.00,0.00577667,0.000349997,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.2.1 _ ZIMMER-4-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.2.1 _ ZIMMER-4-1,17.44,0.00,0.00610444,0.000350012,0.000647841,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.2.2 _ ZIMMER-4-2 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.2.2 _ ZIMMER-4-2 2,16.50,0.00,0.00577611,0.000350009,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.2.2 _ ZIMMER-4-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.2.2 _ ZIMMER-4-2,17.44,0.00,0.00610361,0.000350001,0.000647692,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.2.3 _ BAD _ WC-4-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.2.3 _ BAD _ WC-4-1 2,18.33,0.00,0.00504167,0.000275104,0.000267612,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.2.3 _ BAD _ WC-4-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.2.3 _ BAD _ WC-4-1,6.00,0.00,0.00213903,0.000356291,0.000326338,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.2.4 _ FLUR-4-3 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.2.4 _ FLUR-4-3 2,19.64,0.00,0.00520222,0.00026493,0.000276098,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.2.4 _ FLUR-4-3 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.2.4 _ FLUR-4-3,12.32,0.00,0.00260556,0.000211439,0.000212012,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.3.1 _ ZIMMER-4-3 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.3.1 _ ZIMMER-4-3 2,17.13,0.00,0.00577611,0.000337225,0.000227219,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.3.1 _ ZIMMER-4-3 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.3.1 _ ZIMMER-4-3,16.50,0.00,0.00577611,0.000349995,0.000227217,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.3.2 _ ZIMMER-4-4 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.3.2 _ ZIMMER-4-4 2,17.13,0.00,0.00577736,0.000337225,0.000227219,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.3.2 _ ZIMMER-4-4 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.3.2 _ ZIMMER-4-4,16.50,0.00,0.00577736,0.000350043,0.000227212,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.3.3 _ BAD _ WC-4-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.3.3 _ BAD _ WC-4-1 2,9.39,0.00,0.00164319,0.000174991,0.000168852,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.3.3 _ BAD _ WC-4-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.3.3 _ BAD _ WC-4-1,4.69,0.00,0.00164319,0.000349997,0.000168853,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.3.4 _ FLUR-4-4 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.3.4 _ FLUR-4-4 2,23.87,0.00,0.00417639,0.000174996,0.000168851,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 4.3.4 _ FLUR-4-4 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,4.3.4 _ FLUR-4-4,11.94,0.00,0.00417653,0.000349936,0.000168869,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 05.0.1 _ KELLERRAUM-05-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,05.0.1 _ KELLERRAUM-05-1,33.65,0.00,0.0111242,0.000330556,0.000625126,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 05.0.2 _ KELLERRAUM-05-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,05.0.2 _ KELLERRAUM-05-2,6.27,0.00,0.00207389,0.000330545,0.000335023,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 05.0.3 _ FLUR-05-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,05.0.3 _ FLUR-05-1,11.76,0.00,0.00388736,0.000330557,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 05.1.1 _ WOHNEN _ KOCHEN-05-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,05.1.1 _ WOHNEN _ KOCHEN-05-1,41.61,0.00,0.0150675,0.000362124,0.000577854,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 05.1.2 _ WC-05-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,05.1.2 _ WC-05-1,2.35,0.00,0.000866389,0.00036893,0.00032626,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 05.1.3 _ FLUR-05-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,05.1.3 _ FLUR-05-2,8.87,0.00,0.00182375,0.000205645,0.00014102,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.1.1 _ WOHNEN _ KOCHEN-5-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.1.1 _ WOHNEN _ KOCHEN-5-1,42.09,0.00,0.0151949,0.000361025,0.000340955,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.2.1 _ ZIMMER-5-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.2.1 _ ZIMMER-5-1 2,17.44,0.00,0.00610444,0.000350006,0.000647841,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.2.1 _ ZIMMER-5-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.2.1 _ ZIMMER-5-1,17.44,0.00,0.00610444,0.000350042,0.000647827,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.2.2 _ ZIMMER-5-2 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.2.2 _ ZIMMER-5-2 2,17.67,0.00,0.00618528,0.000349999,0.000290336,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.2.2 _ ZIMMER-5-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.2.2 _ ZIMMER-5-2,17.44,0.00,0.00610361,0.000349998,0.000647701,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.2.3 _ BAD _ WC-5-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.2.3 _ BAD _ WC-5-1 2,18.44,0.00,0.00508278,0.000275599,0.000204242,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.2.3 _ BAD _ WC-5-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.2.3 _ BAD _ WC-5-1,6.00,0.00,0.00213889,0.000356269,0.000326275,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.2.4 _ FLUR-5-3 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.2.4 _ FLUR-5-3 2,19.76,0.00,0.00524639,0.000265486,0.000207125,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.2.4 _ FLUR-5-3 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.2.4 _ FLUR-5-3,12.32,0.00,0.00260653,0.000211516,0.000212105,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.3.1 _ ZIMMER-5-3 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.3.1 _ ZIMMER-5-3 2,17.13,0.00,0.00577611,0.000337222,0.000227221,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.3.1 _ ZIMMER-5-3 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.3.1 _ ZIMMER-5-3,16.50,0.00,0.00577611,0.000350007,0.000227219,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.3.2 _ ZIMMER-5-4 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.3.2 _ ZIMMER-5-4 2,17.13,0.00,0.00577736,0.000337256,0.00022721,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.3.2 _ ZIMMER-5-4 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.3.2 _ ZIMMER-5-4,16.50,0.00,0.00577736,0.000350045,0.000227218,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.3.3 _ BAD _ WC-5-1 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.3.3 _ BAD _ WC-5-1 2,9.39,0.00,0.00164319,0.000174993,0.000168851,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.3.3 _ BAD _ WC-5-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.3.3 _ BAD _ WC-5-1,4.69,0.00,0.00164319,0.000349992,0.000168856,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.3.4 _ FLUR-5-4 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.3.4 _ FLUR-5-4 2,23.86,0.00,0.00417639,0.000175002,0.000168853,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 5.3.4 _ FLUR-5-4 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,5.3.4 _ FLUR-5-4,11.94,0.00,0.00417653,0.000349862,0.000168872,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 06.0.1 _ KELLERRAUM-06-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,06.0.1 _ KELLERRAUM-06-1,33.65,0.00,0.0111242,0.000330551,0.000625114,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 06.0.2 _ KELLERRAUM-06-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,06.0.2 _ KELLERRAUM-06-2,6.27,0.00,0.00207389,0.000330548,0.000335012,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 06.0.3 _ FLUR-06-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,06.0.3 _ FLUR-06-1,11.76,0.00,0.00388736,0.000330552,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 06.1.1 _ WOHNEN _ KOCHEN-06-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,06.1.1 _ WOHNEN _ KOCHEN-06-1,41.61,0.00,0.0150675,0.000362119,0.000577857,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 06.1.2 _ WC-06-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,06.1.2 _ WC-06-1,2.35,0.00,0.000866389,0.000368903,0.00032626,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 06.1.3 _ FLUR-06-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,06.1.3 _ FLUR-06-2,8.87,0.00,0.00182333,0.000205603,0.00014099,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 07.0.1 _ KELLERRAUM-07-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,07.0.1 _ KELLERRAUM-07-1,33.65,0.00,0.0111242,0.000330557,0.000625121,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 07.0.2 _ KELLERRAUM-07-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,07.0.2 _ KELLERRAUM-07-2,6.27,0.00,0.00207389,0.000330554,0.000335023,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 07.0.3 _ FLUR-07-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,07.0.3 _ FLUR-07-1,11.76,0.00,0.00388778,0.000330548,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 07.1.2 _ WC-07-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,07.1.2 _ WC-07-1,2.35,0.00,0.000866111,0.000368919,0.000326491,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 07.1.3 _ FLUR-07-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,07.1.3 _ FLUR-07-2,8.87,0.00,0.00182389,0.000205625,0.00014103,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 08.0.1 _ KELLERRAUM-08-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,08.0.1 _ KELLERRAUM-08-1,33.65,0.00,0.0111242,0.000330556,0.000625119,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 08.0.2 _ KELLERRAUM-08-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,08.0.2 _ KELLERRAUM-08-2,6.27,0.00,0.00207389,0.000330536,0.000335012,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 08.0.3 _ FLUR-08-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,08.0.3 _ FLUR-08-1,11.76,0.00,0.00388778,0.000330567,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 08.1.1 _ WOHNEN _ KOCHEN-08-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,08.1.1 _ WOHNEN _ KOCHEN-08-1,41.61,0.00,0.0150682,0.000362133,0.000577889,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 08.1.2 _ WC-08-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,08.1.2 _ WC-08-1,2.35,0.00,0.000866389,0.000368919,0.00032626,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 08.1.3 _ FLUR-08-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,08.1.3 _ FLUR-08-2,8.87,0.00,0.00182347,0.00020558,0.000140971,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 09.0.1 _ KELLERRAUM-09-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,09.0.1 _ KELLERRAUM-09-1,33.65,0.00,0.0111242,0.000330551,0.000625121,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 09.0.2 _ KELLERRAUM-09-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,09.0.2 _ KELLERRAUM-09-2,6.27,0.00,0.00207389,0.000330557,0.000335023,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 09.0.3 _ FLUR-09-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,09.0.3 _ FLUR-09-1,11.76,0.00,0.00388778,0.000330556,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 09.1.1 _ WOHNEN _ KOCHEN-09-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,09.1.1 _ WOHNEN _ KOCHEN-09-1,41.61,0.00,0.0150682,0.000362127,0.000577891,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 09.1.2 _ WC-09-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,09.1.2 _ WC-09-1,2.35,0.00,0.000866389,0.000368914,0.00032626,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 10.0.1 _ KELLERRAUM-10-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,10.0.1 _ KELLERRAUM-10-1,33.65,0.00,0.0111242,0.000330557,0.000625114,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 10.0.2 _ KELLERRAUM-10-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,10.0.2 _ KELLERRAUM-10-2,6.27,0.00,0.00207389,0.000330545,0.000335012,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 10.0.3 _ FLUR-10-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,10.0.3 _ FLUR-10-1,11.76,0.00,0.00388778,0.000330555,N/A,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 10.1.2 _ WC-10-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,10.1.2 _ WC-10-1,2.35,0.00,0.000865972,0.00036892,0.000326412,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 10.1.3 _ FLUR-10-2 2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,10.1.3 _ FLUR-10-2 2,8.87,0.00,0.00182347,0.00020558,0.00014097,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 10.1.3 _ FLUR-10-2 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,10.1.3 _ FLUR-10-2,8.87,0.00,0.00182347,0.00020558,0.000140972,0.50000,1.00000,0.00000,0.00000,0.00000
+ ZoneInfiltration Airflow Stats Nominal, 067.1.1 _ WOHNEN _ KOCHEN-07-1 BASE AIR CHANGE,ZoneInfiltration:DesignFlowRate,ALWAYS ON,067.1.1 _ WOHNEN _ KOCHEN-07-1,41.23,0.00,0.0150667,0.000365447,0.000577833,0.50000,1.00000,0.00000,0.00000,0.00000
+! <ZoneVentilation Airflow Stats Nominal>,Name,Input Object, Schedule Name,Zone Name, Zone Floor Area {m2}, # Zone Occupants,Design Volume Flow Rate {m3/s},Volume Flow Rate/Floor Area {m3/s-m2},Volume Flow Rate/person Area {m3/s-person},ACH - Air Changes per Hour,Fan Type {Exhaust;Intake;Natural},Fan Pressure Rise {Pa},Fan Efficiency {},Equation A - Constant Term Coefficient {},Equation B - Temperature Term Coefficient {1/C},Equation C - Velocity Term Coefficient {s/m}, Equation D - Velocity Squared Term Coefficient {s2/m2},Minimum Indoor Temperature{C}/Schedule,Maximum Indoor Temperature{C}/Schedule,Delta Temperature{C}/Schedule,Minimum Outdoor Temperature{C}/Schedule,Maximum Outdoor Temperature{C}/Schedule,Maximum WindSpeed{m/s}
+ ZoneVentilation Airflow Stats Nominal, 01.0.1 _ KELLERRAUM-01-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,01.0.1 _ KELLERRAUM-01-1,33.65,0.00,0.066745,0.00198334,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 01.0.2 _ KELLERRAUM-01-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,01.0.2 _ KELLERRAUM-01-2,6.27,0.00,0.0124433,0.00198334,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 01.0.3 _ FLUR-01-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,01.0.3 _ FLUR-01-1,11.76,0.00,0.0233267,0.00198333,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 01.1.1 _ WOHNEN _ KOCHEN-01-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,01.1.1 _ WOHNEN _ KOCHEN-01-1,41.85,0.00,0.0909333,0.00217269,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 01.1.2 _ WC-01-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,01.1.2 _ WC-01-1,2.35,0.00,0.00519833,0.00221363,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 01.1.3 _ FLUR-01-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,01.1.3 _ FLUR-01-2,8.87,0.00,0.0111958,0.00126224,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.2.1 _ ZIMMER-1-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.2.1 _ ZIMMER-1-1 2,17.44,0.00,0.0366267,0.00210022,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.2.1 _ ZIMMER-1-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.2.1 _ ZIMMER-1-1,17.67,0.00,0.0371158,0.00209998,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.2.2 _ ZIMMER-1-2 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.2.2 _ ZIMMER-1-2 2,17.44,0.00,0.0366217,0.00209997,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.2.2 _ ZIMMER-1-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.2.2 _ ZIMMER-1-2,17.44,0.00,0.0366217,0.00210002,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.2.3 _ BAD _ WC-1-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.2.3 _ BAD _ WC-1-1 2,6.00,0.00,0.0128367,0.00213812,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.2.3 _ BAD _ WC-1-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.2.3 _ BAD _ WC-1-1,19.77,0.00,0.0314783,0.00159214,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.2.4 _ FLUR-1-3 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.2.4 _ FLUR-1-3 2,12.32,0.00,0.0156333,0.00126864,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.2.4 _ FLUR-1-3 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.2.4 _ FLUR-1-3,18.45,0.00,0.0306817,0.00166266,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.3.1 _ ZIMMER-1-3 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.3.1 _ ZIMMER-1-3 2,16.50,0.00,0.0346567,0.00209997,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.3.1 _ ZIMMER-1-3 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.3.1 _ ZIMMER-1-3,18.34,0.00,0.0371117,0.00202328,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.3.2 _ ZIMMER-1-4 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.3.2 _ ZIMMER-1-4 2,16.50,0.00,0.0346642,0.00210026,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.3.2 _ ZIMMER-1-4 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.3.2 _ ZIMMER-1-4,17.13,0.00,0.0346642,0.00202357,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.3.3 _ BAD _ WC-1-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.3.3 _ BAD _ WC-1-1 2,4.69,0.00,0.00985917,0.00209994,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.3.3 _ BAD _ WC-1-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.3.3 _ BAD _ WC-1-1,9.39,0.00,0.00985917,0.00104996,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.3.4 _ FLUR-1-4 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.3.4 _ FLUR-1-4 2,11.94,0.00,0.0250592,0.00209915,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 1.3.4 _ FLUR-1-4 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,1.3.4 _ FLUR-1-4,25.04,0.00,0.0262958,0.00105004,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 02.0.1 _ KELLERRAUM-02-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,02.0.1 _ KELLERRAUM-02-1,33.65,0.00,0.066745,0.00198333,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 02.0.2 _ KELLERRAUM-02-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,02.0.2 _ KELLERRAUM-02-2,6.27,0.00,0.0124433,0.00198322,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 02.0.3 _ FLUR-02-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,02.0.3 _ FLUR-02-1,11.76,0.00,0.0233242,0.00198333,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 02.1.1 _ WOHNEN _ KOCHEN-02-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,02.1.1 _ WOHNEN _ KOCHEN-02-1,41.23,0.00,0.0904042,0.00219278,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 02.1.2 _ WC-02-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,02.1.2 _ WC-02-1,2.35,0.00,0.00519917,0.00221353,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 02.1.3 _ FLUR-02-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,02.1.3 _ FLUR-02-2,8.87,0.00,0.0109417,0.00123361,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.2.1 _ ZIMMER-2-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.2.1 _ ZIMMER-2-1 2,17.11,0.00,0.0359325,0.00210008,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.2.1 _ ZIMMER-2-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.2.1 _ ZIMMER-2-1,17.44,0.00,0.0366267,0.00210001,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.2.2 _ ZIMMER-2-2 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.2.2 _ ZIMMER-2-2 2,17.11,0.00,0.0359367,0.00210017,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.2.2 _ ZIMMER-2-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.2.2 _ ZIMMER-2-2,17.44,0.00,0.0366217,0.00210018,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.2.3 _ BAD _ WC-2-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.2.3 _ BAD _ WC-2-1 2,13.88,0.00,0.028865,0.00207968,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.2.3 _ BAD _ WC-2-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.2.3 _ BAD _ WC-2-1,18.32,0.00,0.03025,0.00165092,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.2.4 _ FLUR-2-3 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.2.4 _ FLUR-2-3 2,13.03,0.00,0.0270783,0.00207838,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.2.4 _ FLUR-2-3 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.2.4 _ FLUR-2-3,19.63,0.00,0.03121,0.0015896,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.3.1 _ ZIMMER-2-3 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.3.1 _ ZIMMER-2-3 2,16.19,0.00,0.0346567,0.00214049,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.3.1 _ ZIMMER-2-3 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.3.1 _ ZIMMER-2-3,17.13,0.00,0.0346567,0.00202334,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.3.2 _ ZIMMER-2-4 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.3.2 _ ZIMMER-2-4 2,16.20,0.00,0.034665,0.00214029,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.3.2 _ ZIMMER-2-4 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.3.2 _ ZIMMER-2-4,17.13,0.00,0.034665,0.00202358,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.3.3 _ BAD _ WC-2-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.3.3 _ BAD _ WC-2-1 2,9.21,0.00,0.00985917,0.00106999,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.3.3 _ BAD _ WC-2-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.3.3 _ BAD _ WC-2-1,9.39,0.00,0.00985917,0.00104999,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.3.4 _ FLUR-2-4 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.3.4 _ FLUR-2-4 2,19.40,0.00,0.0250592,0.00129142,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 2.3.4 _ FLUR-2-4 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,2.3.4 _ FLUR-2-4,23.87,0.00,0.0250592,0.00105,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 03.0.1 _ KELLERRAUM-03-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,03.0.1 _ KELLERRAUM-03-1,33.65,0.00,0.066745,0.00198331,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 03.0.2 _ KELLERRAUM-03-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,03.0.2 _ KELLERRAUM-03-2,6.27,0.00,0.0124433,0.00198334,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 03.0.3 _ FLUR-03-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,03.0.3 _ FLUR-03-1,11.76,0.00,0.0233242,0.00198332,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 03.1.1 _ WOHNEN _ KOCHEN-03-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,03.1.1 _ WOHNEN _ KOCHEN-03-1,41.23,0.00,0.090405,0.00219266,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 03.1.2 _ WC-03-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,03.1.2 _ WC-03-1,2.35,0.00,0.00519833,0.00221348,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 03.1.3 _ FLUR-03-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,03.1.3 _ FLUR-03-2,8.87,0.00,0.01094,0.00123363,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.2.1 _ ZIMMER-3-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.2.1 _ ZIMMER-3-1 2,16.50,0.00,0.03466,0.00209997,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.2.1 _ ZIMMER-3-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.2.1 _ ZIMMER-3-1,17.44,0.00,0.0366267,0.00210022,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.2.2 _ ZIMMER-3-2 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.2.2 _ ZIMMER-3-2 2,16.50,0.00,0.0346567,0.00209997,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.2.2 _ ZIMMER-3-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.2.2 _ ZIMMER-3-2,17.44,0.00,0.0366217,0.00210001,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.2.3 _ BAD _ WC-3-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.2.3 _ BAD _ WC-3-1 2,18.33,0.00,0.03025,0.00165062,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.2.3 _ BAD _ WC-3-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.2.3 _ BAD _ WC-3-1,18.33,0.00,0.03025,0.00165061,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.2.4 _ FLUR-3-3 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.2.4 _ FLUR-3-3 2,19.64,0.00,0.03121,0.00158948,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.2.4 _ FLUR-3-3 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.2.4 _ FLUR-3-3,19.63,0.00,0.03121,0.00158951,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.3.1 _ ZIMMER-3-3 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.3.1 _ ZIMMER-3-3 2,17.13,0.00,0.0346567,0.00202331,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.3.1 _ ZIMMER-3-3 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.3.1 _ ZIMMER-3-3,17.13,0.00,0.0346567,0.00202335,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.3.2 _ ZIMMER-3-4 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.3.2 _ ZIMMER-3-4 2,17.13,0.00,0.0346642,0.00202342,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.3.2 _ ZIMMER-3-4 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.3.2 _ ZIMMER-3-4,17.13,0.00,0.0346642,0.00202357,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.3.3 _ BAD _ WC-3-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.3.3 _ BAD _ WC-3-1 2,9.39,0.00,0.00985917,0.00104999,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.3.3 _ BAD _ WC-3-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.3.3 _ BAD _ WC-3-1,9.39,0.00,0.00985917,0.00104995,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.3.4 _ FLUR-3-4 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.3.4 _ FLUR-3-4 2,23.87,0.00,0.0250583,0.00104998,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 3.3.4 _ FLUR-3-4 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,3.3.4 _ FLUR-3-4,23.87,0.00,0.0250583,0.00104998,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 04.0.1 _ KELLERRAUM-04-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,04.0.1 _ KELLERRAUM-04-1,33.65,0.00,0.066745,0.00198335,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 04.0.2 _ KELLERRAUM-04-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,04.0.2 _ KELLERRAUM-04-2,6.27,0.00,0.0124433,0.00198327,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 04.0.3 _ FLUR-04-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,04.0.3 _ FLUR-04-1,11.76,0.00,0.0233267,0.00198333,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 04.1.1 _ WOHNEN _ KOCHEN-04-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,04.1.1 _ WOHNEN _ KOCHEN-04-1,41.61,0.00,0.0904092,0.0021728,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 04.1.2 _ WC-04-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,04.1.2 _ WC-04-1,2.35,0.00,0.00519833,0.00221352,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 04.1.3 _ FLUR-04-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,04.1.3 _ FLUR-04-2,8.87,0.00,0.0109425,0.00123371,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.2.1 _ ZIMMER-4-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.2.1 _ ZIMMER-4-1 2,16.50,0.00,0.03466,0.00209998,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.2.1 _ ZIMMER-4-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.2.1 _ ZIMMER-4-1,17.44,0.00,0.0366267,0.00210007,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.2.2 _ ZIMMER-4-2 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.2.2 _ ZIMMER-4-2 2,16.50,0.00,0.0346567,0.00210005,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.2.2 _ ZIMMER-4-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.2.2 _ ZIMMER-4-2,17.44,0.00,0.0366217,0.00210001,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.2.3 _ BAD _ WC-4-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.2.3 _ BAD _ WC-4-1 2,18.33,0.00,0.03025,0.00165062,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.2.3 _ BAD _ WC-4-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.2.3 _ BAD _ WC-4-1,6.00,0.00,0.0128342,0.00213775,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.2.4 _ FLUR-4-3 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.2.4 _ FLUR-4-3 2,19.64,0.00,0.0312133,0.00158958,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.2.4 _ FLUR-4-3 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.2.4 _ FLUR-4-3,12.32,0.00,0.0156333,0.00126864,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.3.1 _ ZIMMER-4-3 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.3.1 _ ZIMMER-4-3 2,17.13,0.00,0.0346567,0.00202335,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.3.1 _ ZIMMER-4-3 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.3.1 _ ZIMMER-4-3,16.50,0.00,0.0346567,0.00209997,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.3.2 _ ZIMMER-4-4 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.3.2 _ ZIMMER-4-4 2,17.13,0.00,0.0346642,0.00202335,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.3.2 _ ZIMMER-4-4 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.3.2 _ ZIMMER-4-4,16.50,0.00,0.0346642,0.00210026,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.3.3 _ BAD _ WC-4-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.3.3 _ BAD _ WC-4-1 2,9.39,0.00,0.00985917,0.00104994,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.3.3 _ BAD _ WC-4-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.3.3 _ BAD _ WC-4-1,4.69,0.00,0.00985917,0.00209998,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.3.4 _ FLUR-4-4 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.3.4 _ FLUR-4-4 2,23.87,0.00,0.0250583,0.00104997,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 4.3.4 _ FLUR-4-4 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,4.3.4 _ FLUR-4-4,11.94,0.00,0.0250592,0.00209961,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 05.0.1 _ KELLERRAUM-05-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,05.0.1 _ KELLERRAUM-05-1,33.65,0.00,0.066745,0.00198333,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 05.0.2 _ KELLERRAUM-05-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,05.0.2 _ KELLERRAUM-05-2,6.27,0.00,0.0124433,0.00198327,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 05.0.3 _ FLUR-05-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,05.0.3 _ FLUR-05-1,11.76,0.00,0.0233242,0.00198334,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 05.1.1 _ WOHNEN _ KOCHEN-05-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,05.1.1 _ WOHNEN _ KOCHEN-05-1,41.61,0.00,0.090405,0.00217274,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 05.1.2 _ WC-05-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,05.1.2 _ WC-05-1,2.35,0.00,0.00519833,0.00221358,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 05.1.3 _ FLUR-05-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,05.1.3 _ FLUR-05-2,8.87,0.00,0.0109425,0.00123387,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.1.1 _ WOHNEN _ KOCHEN-5-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.1.1 _ WOHNEN _ KOCHEN-5-1,42.09,0.00,0.0911692,0.00216615,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.2.1 _ ZIMMER-5-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.2.1 _ ZIMMER-5-1 2,17.44,0.00,0.0366267,0.00210003,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.2.1 _ ZIMMER-5-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.2.1 _ ZIMMER-5-1,17.44,0.00,0.0366267,0.00210025,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.2.2 _ ZIMMER-5-2 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.2.2 _ ZIMMER-5-2 2,17.67,0.00,0.0371117,0.00210,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.2.2 _ ZIMMER-5-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.2.2 _ ZIMMER-5-2,17.44,0.00,0.0366217,0.00209999,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.2.3 _ BAD _ WC-5-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.2.3 _ BAD _ WC-5-1 2,18.44,0.00,0.0304967,0.00165359,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.2.3 _ BAD _ WC-5-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.2.3 _ BAD _ WC-5-1,6.00,0.00,0.0128333,0.00213761,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.2.4 _ FLUR-5-3 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.2.4 _ FLUR-5-3 2,19.76,0.00,0.0314783,0.00159291,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.2.4 _ FLUR-5-3 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.2.4 _ FLUR-5-3,12.32,0.00,0.0156392,0.00126909,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.3.1 _ ZIMMER-5-3 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.3.1 _ ZIMMER-5-3 2,17.13,0.00,0.0346567,0.00202333,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.3.1 _ ZIMMER-5-3 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.3.1 _ ZIMMER-5-3,16.50,0.00,0.0346567,0.00210004,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.3.2 _ ZIMMER-5-4 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.3.2 _ ZIMMER-5-4 2,17.13,0.00,0.0346642,0.00202353,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.3.2 _ ZIMMER-5-4 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.3.2 _ ZIMMER-5-4,16.50,0.00,0.0346642,0.00210027,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.3.3 _ BAD _ WC-5-1 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.3.3 _ BAD _ WC-5-1 2,9.39,0.00,0.00985917,0.00104996,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.3.3 _ BAD _ WC-5-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.3.3 _ BAD _ WC-5-1,4.69,0.00,0.00985917,0.00209995,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.3.4 _ FLUR-5-4 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.3.4 _ FLUR-5-4 2,23.86,0.00,0.0250583,0.00105001,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 5.3.4 _ FLUR-5-4 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,5.3.4 _ FLUR-5-4,11.94,0.00,0.0250592,0.00209917,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 06.0.1 _ KELLERRAUM-06-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,06.0.1 _ KELLERRAUM-06-1,33.65,0.00,0.066745,0.00198331,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 06.0.2 _ KELLERRAUM-06-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,06.0.2 _ KELLERRAUM-06-2,6.27,0.00,0.0124433,0.00198329,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 06.0.3 _ FLUR-06-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,06.0.3 _ FLUR-06-1,11.76,0.00,0.0233242,0.00198331,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 06.1.1 _ WOHNEN _ KOCHEN-06-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,06.1.1 _ WOHNEN _ KOCHEN-06-1,41.61,0.00,0.090405,0.00217271,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 06.1.2 _ WC-06-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,06.1.2 _ WC-06-1,2.35,0.00,0.00519833,0.00221342,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 06.1.3 _ FLUR-06-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,06.1.3 _ FLUR-06-2,8.87,0.00,0.01094,0.00123362,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 07.0.1 _ KELLERRAUM-07-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,07.0.1 _ KELLERRAUM-07-1,33.65,0.00,0.066745,0.00198334,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 07.0.2 _ KELLERRAUM-07-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,07.0.2 _ KELLERRAUM-07-2,6.27,0.00,0.0124433,0.00198333,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 07.0.3 _ FLUR-07-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,07.0.3 _ FLUR-07-1,11.76,0.00,0.0233267,0.00198329,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 07.1.2 _ WC-07-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,07.1.2 _ WC-07-1,2.35,0.00,0.00519667,0.00221351,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 07.1.3 _ FLUR-07-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,07.1.3 _ FLUR-07-2,8.87,0.00,0.0109433,0.00123375,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 08.0.1 _ KELLERRAUM-08-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,08.0.1 _ KELLERRAUM-08-1,33.65,0.00,0.066745,0.00198333,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 08.0.2 _ KELLERRAUM-08-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,08.0.2 _ KELLERRAUM-08-2,6.27,0.00,0.0124433,0.00198322,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 08.0.3 _ FLUR-08-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,08.0.3 _ FLUR-08-1,11.76,0.00,0.0233267,0.0019834,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 08.1.1 _ WOHNEN _ KOCHEN-08-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,08.1.1 _ WOHNEN _ KOCHEN-08-1,41.61,0.00,0.0904092,0.0021728,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 08.1.2 _ WC-08-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,08.1.2 _ WC-08-1,2.35,0.00,0.00519833,0.00221352,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 08.1.3 _ FLUR-08-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,08.1.3 _ FLUR-08-2,8.87,0.00,0.0109408,0.00123348,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 09.0.1 _ KELLERRAUM-09-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,09.0.1 _ KELLERRAUM-09-1,33.65,0.00,0.066745,0.00198331,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 09.0.2 _ KELLERRAUM-09-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,09.0.2 _ KELLERRAUM-09-2,6.27,0.00,0.0124433,0.00198334,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 09.0.3 _ FLUR-09-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,09.0.3 _ FLUR-09-1,11.76,0.00,0.0233267,0.00198334,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 09.1.1 _ WOHNEN _ KOCHEN-09-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,09.1.1 _ WOHNEN _ KOCHEN-09-1,41.61,0.00,0.0904092,0.00217276,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 09.1.2 _ WC-09-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,09.1.2 _ WC-09-1,2.35,0.00,0.00519833,0.00221348,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 10.0.1 _ KELLERRAUM-10-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,10.0.1 _ KELLERRAUM-10-1,33.65,0.00,0.066745,0.00198334,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 10.0.2 _ KELLERRAUM-10-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,10.0.2 _ KELLERRAUM-10-2,6.27,0.00,0.0124433,0.00198327,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 10.0.3 _ FLUR-10-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,10.0.3 _ FLUR-10-1,11.76,0.00,0.0233267,0.00198333,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 10.1.2 _ WC-10-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,10.1.2 _ WC-10-1,2.35,0.00,0.00519583,0.00221352,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 10.1.3 _ FLUR-10-2 2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,10.1.3 _ FLUR-10-2 2,8.87,0.00,0.0109408,0.00123348,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 10.1.3 _ FLUR-10-2 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,10.1.3 _ FLUR-10-2,8.87,0.00,0.0109408,0.00123348,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+ ZoneVentilation Airflow Stats Nominal, 067.1.1 _ WOHNEN _ KOCHEN-07-1 DAY VENTILATION,ZoneVentilation:DesignFlowRate,DAY VENTILATION,067.1.1 _ WOHNEN _ KOCHEN-07-1,41.23,0.00,0.09040,0.00219268,N/A,3.00000,Natural,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,23.00,100.00,0.00,-100.00,100.00,40.00
+! <AirFlow Model>, Simple
+ AirFlow Model, Simple
+! <RoomAir Model>, Zone Name, Mixing/Mundt/UCSDDV/UCSDCV/UCSDUFI/UCSDUFE/User Defined
+RoomAir Model,01.0.1 _ KELLERRAUM-01-1,Mixing/Well-Stirred
+RoomAir Model,01.0.2 _ KELLERRAUM-01-2,Mixing/Well-Stirred
+RoomAir Model,01.0.3 _ FLUR-01-1,Mixing/Well-Stirred
+RoomAir Model,01.1.1 _ WOHNEN _ KOCHEN-01-1,Mixing/Well-Stirred
+RoomAir Model,01.1.2 _ WC-01-1,Mixing/Well-Stirred
+RoomAir Model,01.1.3 _ FLUR-01-2,Mixing/Well-Stirred
+RoomAir Model,1.2.1 _ ZIMMER-1-1,Mixing/Well-Stirred
+RoomAir Model,1.2.1 _ ZIMMER-1-1 2,Mixing/Well-Stirred
+RoomAir Model,1.2.2 _ ZIMMER-1-2,Mixing/Well-Stirred
+RoomAir Model,1.2.2 _ ZIMMER-1-2 2,Mixing/Well-Stirred
+RoomAir Model,1.2.3 _ BAD _ WC-1-1,Mixing/Well-Stirred
+RoomAir Model,1.2.3 _ BAD _ WC-1-1 2,Mixing/Well-Stirred
+RoomAir Model,1.2.4 _ FLUR-1-3,Mixing/Well-Stirred
+RoomAir Model,1.2.4 _ FLUR-1-3 2,Mixing/Well-Stirred
+RoomAir Model,1.3.1 _ ZIMMER-1-3,Mixing/Well-Stirred
+RoomAir Model,1.3.1 _ ZIMMER-1-3 2,Mixing/Well-Stirred
+RoomAir Model,1.3.2 _ ZIMMER-1-4,Mixing/Well-Stirred
+RoomAir Model,1.3.2 _ ZIMMER-1-4 2,Mixing/Well-Stirred
+RoomAir Model,1.3.3 _ BAD _ WC-1-1,Mixing/Well-Stirred
+RoomAir Model,1.3.3 _ BAD _ WC-1-1 2,Mixing/Well-Stirred
+RoomAir Model,1.3.4 _ FLUR-1-4,Mixing/Well-Stirred
+RoomAir Model,1.3.4 _ FLUR-1-4 2,Mixing/Well-Stirred
+RoomAir Model,02.0.1 _ KELLERRAUM-02-1,Mixing/Well-Stirred
+RoomAir Model,02.0.2 _ KELLERRAUM-02-2,Mixing/Well-Stirred
+RoomAir Model,02.0.3 _ FLUR-02-1,Mixing/Well-Stirred
+RoomAir Model,02.1.1 _ WOHNEN _ KOCHEN-02-1,Mixing/Well-Stirred
+RoomAir Model,02.1.2 _ WC-02-1,Mixing/Well-Stirred
+RoomAir Model,02.1.3 _ FLUR-02-2,Mixing/Well-Stirred
+RoomAir Model,2.2.1 _ ZIMMER-2-1,Mixing/Well-Stirred
+RoomAir Model,2.2.1 _ ZIMMER-2-1 2,Mixing/Well-Stirred
+RoomAir Model,2.2.2 _ ZIMMER-2-2,Mixing/Well-Stirred
+RoomAir Model,2.2.2 _ ZIMMER-2-2 2,Mixing/Well-Stirred
+RoomAir Model,2.2.3 _ BAD _ WC-2-1,Mixing/Well-Stirred
+RoomAir Model,2.2.3 _ BAD _ WC-2-1 2,Mixing/Well-Stirred
+RoomAir Model,2.2.4 _ FLUR-2-3,Mixing/Well-Stirred
+RoomAir Model,2.2.4 _ FLUR-2-3 2,Mixing/Well-Stirred
+RoomAir Model,2.3.1 _ ZIMMER-2-3,Mixing/Well-Stirred
+RoomAir Model,2.3.1 _ ZIMMER-2-3 2,Mixing/Well-Stirred
+RoomAir Model,2.3.2 _ ZIMMER-2-4,Mixing/Well-Stirred
+RoomAir Model,2.3.2 _ ZIMMER-2-4 2,Mixing/Well-Stirred
+RoomAir Model,2.3.3 _ BAD _ WC-2-1,Mixing/Well-Stirred
+RoomAir Model,2.3.3 _ BAD _ WC-2-1 2,Mixing/Well-Stirred
+RoomAir Model,2.3.4 _ FLUR-2-4,Mixing/Well-Stirred
+RoomAir Model,2.3.4 _ FLUR-2-4 2,Mixing/Well-Stirred
+RoomAir Model,03.0.1 _ KELLERRAUM-03-1,Mixing/Well-Stirred
+RoomAir Model,03.0.2 _ KELLERRAUM-03-2,Mixing/Well-Stirred
+RoomAir Model,03.0.3 _ FLUR-03-1,Mixing/Well-Stirred
+RoomAir Model,03.1.1 _ WOHNEN _ KOCHEN-03-1,Mixing/Well-Stirred
+RoomAir Model,03.1.2 _ WC-03-1,Mixing/Well-Stirred
+RoomAir Model,03.1.3 _ FLUR-03-2,Mixing/Well-Stirred
+RoomAir Model,3.2.1 _ ZIMMER-3-1,Mixing/Well-Stirred
+RoomAir Model,3.2.1 _ ZIMMER-3-1 2,Mixing/Well-Stirred
+RoomAir Model,3.2.2 _ ZIMMER-3-2,Mixing/Well-Stirred
+RoomAir Model,3.2.2 _ ZIMMER-3-2 2,Mixing/Well-Stirred
+RoomAir Model,3.2.3 _ BAD _ WC-3-1,Mixing/Well-Stirred
+RoomAir Model,3.2.3 _ BAD _ WC-3-1 2,Mixing/Well-Stirred
+RoomAir Model,3.2.4 _ FLUR-3-3,Mixing/Well-Stirred
+RoomAir Model,3.2.4 _ FLUR-3-3 2,Mixing/Well-Stirred
+RoomAir Model,3.3.1 _ ZIMMER-3-3,Mixing/Well-Stirred
+RoomAir Model,3.3.1 _ ZIMMER-3-3 2,Mixing/Well-Stirred
+RoomAir Model,3.3.2 _ ZIMMER-3-4,Mixing/Well-Stirred
+RoomAir Model,3.3.2 _ ZIMMER-3-4 2,Mixing/Well-Stirred
+RoomAir Model,3.3.3 _ BAD _ WC-3-1,Mixing/Well-Stirred
+RoomAir Model,3.3.3 _ BAD _ WC-3-1 2,Mixing/Well-Stirred
+RoomAir Model,3.3.4 _ FLUR-3-4,Mixing/Well-Stirred
+RoomAir Model,3.3.4 _ FLUR-3-4 2,Mixing/Well-Stirred
+RoomAir Model,04.0.1 _ KELLERRAUM-04-1,Mixing/Well-Stirred
+RoomAir Model,04.0.2 _ KELLERRAUM-04-2,Mixing/Well-Stirred
+RoomAir Model,04.0.3 _ FLUR-04-1,Mixing/Well-Stirred
+RoomAir Model,04.1.1 _ WOHNEN _ KOCHEN-04-1,Mixing/Well-Stirred
+RoomAir Model,04.1.2 _ WC-04-1,Mixing/Well-Stirred
+RoomAir Model,04.1.3 _ FLUR-04-2,Mixing/Well-Stirred
+RoomAir Model,4.2.1 _ ZIMMER-4-1,Mixing/Well-Stirred
+RoomAir Model,4.2.1 _ ZIMMER-4-1 2,Mixing/Well-Stirred
+RoomAir Model,4.2.2 _ ZIMMER-4-2,Mixing/Well-Stirred
+RoomAir Model,4.2.2 _ ZIMMER-4-2 2,Mixing/Well-Stirred
+RoomAir Model,4.2.3 _ BAD _ WC-4-1,Mixing/Well-Stirred
+RoomAir Model,4.2.3 _ BAD _ WC-4-1 2,Mixing/Well-Stirred
+RoomAir Model,4.2.4 _ FLUR-4-3,Mixing/Well-Stirred
+RoomAir Model,4.2.4 _ FLUR-4-3 2,Mixing/Well-Stirred
+RoomAir Model,4.3.1 _ ZIMMER-4-3,Mixing/Well-Stirred
+RoomAir Model,4.3.1 _ ZIMMER-4-3 2,Mixing/Well-Stirred
+RoomAir Model,4.3.2 _ ZIMMER-4-4,Mixing/Well-Stirred
+RoomAir Model,4.3.2 _ ZIMMER-4-4 2,Mixing/Well-Stirred
+RoomAir Model,4.3.3 _ BAD _ WC-4-1,Mixing/Well-Stirred
+RoomAir Model,4.3.3 _ BAD _ WC-4-1 2,Mixing/Well-Stirred
+RoomAir Model,4.3.4 _ FLUR-4-4,Mixing/Well-Stirred
+RoomAir Model,4.3.4 _ FLUR-4-4 2,Mixing/Well-Stirred
+RoomAir Model,05.0.1 _ KELLERRAUM-05-1,Mixing/Well-Stirred
+RoomAir Model,05.0.2 _ KELLERRAUM-05-2,Mixing/Well-Stirred
+RoomAir Model,05.0.3 _ FLUR-05-1,Mixing/Well-Stirred
+RoomAir Model,05.1.1 _ WOHNEN _ KOCHEN-05-1,Mixing/Well-Stirred
+RoomAir Model,05.1.2 _ WC-05-1,Mixing/Well-Stirred
+RoomAir Model,05.1.3 _ FLUR-05-2,Mixing/Well-Stirred
+RoomAir Model,5.1.1 _ WOHNEN _ KOCHEN-5-1,Mixing/Well-Stirred
+RoomAir Model,5.2.1 _ ZIMMER-5-1,Mixing/Well-Stirred
+RoomAir Model,5.2.1 _ ZIMMER-5-1 2,Mixing/Well-Stirred
+RoomAir Model,5.2.2 _ ZIMMER-5-2,Mixing/Well-Stirred
+RoomAir Model,5.2.2 _ ZIMMER-5-2 2,Mixing/Well-Stirred
+RoomAir Model,5.2.3 _ BAD _ WC-5-1,Mixing/Well-Stirred
+RoomAir Model,5.2.3 _ BAD _ WC-5-1 2,Mixing/Well-Stirred
+RoomAir Model,5.2.4 _ FLUR-5-3,Mixing/Well-Stirred
+RoomAir Model,5.2.4 _ FLUR-5-3 2,Mixing/Well-Stirred
+RoomAir Model,5.3.1 _ ZIMMER-5-3,Mixing/Well-Stirred
+RoomAir Model,5.3.1 _ ZIMMER-5-3 2,Mixing/Well-Stirred
+RoomAir Model,5.3.2 _ ZIMMER-5-4,Mixing/Well-Stirred
+RoomAir Model,5.3.2 _ ZIMMER-5-4 2,Mixing/Well-Stirred
+RoomAir Model,5.3.3 _ BAD _ WC-5-1,Mixing/Well-Stirred
+RoomAir Model,5.3.3 _ BAD _ WC-5-1 2,Mixing/Well-Stirred
+RoomAir Model,5.3.4 _ FLUR-5-4,Mixing/Well-Stirred
+RoomAir Model,5.3.4 _ FLUR-5-4 2,Mixing/Well-Stirred
+RoomAir Model,06.0.1 _ KELLERRAUM-06-1,Mixing/Well-Stirred
+RoomAir Model,06.0.2 _ KELLERRAUM-06-2,Mixing/Well-Stirred
+RoomAir Model,06.0.3 _ FLUR-06-1,Mixing/Well-Stirred
+RoomAir Model,06.1.1 _ WOHNEN _ KOCHEN-06-1,Mixing/Well-Stirred
+RoomAir Model,06.1.2 _ WC-06-1,Mixing/Well-Stirred
+RoomAir Model,06.1.3 _ FLUR-06-2,Mixing/Well-Stirred
+RoomAir Model,07.0.1 _ KELLERRAUM-07-1,Mixing/Well-Stirred
+RoomAir Model,07.0.2 _ KELLERRAUM-07-2,Mixing/Well-Stirred
+RoomAir Model,07.0.3 _ FLUR-07-1,Mixing/Well-Stirred
+RoomAir Model,07.1.2 _ WC-07-1,Mixing/Well-Stirred
+RoomAir Model,07.1.3 _ FLUR-07-2,Mixing/Well-Stirred
+RoomAir Model,08.0.1 _ KELLERRAUM-08-1,Mixing/Well-Stirred
+RoomAir Model,08.0.2 _ KELLERRAUM-08-2,Mixing/Well-Stirred
+RoomAir Model,08.0.3 _ FLUR-08-1,Mixing/Well-Stirred
+RoomAir Model,08.1.1 _ WOHNEN _ KOCHEN-08-1,Mixing/Well-Stirred
+RoomAir Model,08.1.2 _ WC-08-1,Mixing/Well-Stirred
+RoomAir Model,08.1.3 _ FLUR-08-2,Mixing/Well-Stirred
+RoomAir Model,09.0.1 _ KELLERRAUM-09-1,Mixing/Well-Stirred
+RoomAir Model,09.0.2 _ KELLERRAUM-09-2,Mixing/Well-Stirred
+RoomAir Model,09.0.3 _ FLUR-09-1,Mixing/Well-Stirred
+RoomAir Model,09.1.1 _ WOHNEN _ KOCHEN-09-1,Mixing/Well-Stirred
+RoomAir Model,09.1.2 _ WC-09-1,Mixing/Well-Stirred
+RoomAir Model,10.0.1 _ KELLERRAUM-10-1,Mixing/Well-Stirred
+RoomAir Model,10.0.2 _ KELLERRAUM-10-2,Mixing/Well-Stirred
+RoomAir Model,10.0.3 _ FLUR-10-1,Mixing/Well-Stirred
+RoomAir Model,10.1.2 _ WC-10-1,Mixing/Well-Stirred
+RoomAir Model,10.1.3 _ FLUR-10-2,Mixing/Well-Stirred
+RoomAir Model,10.1.3 _ FLUR-10-2 2,Mixing/Well-Stirred
+RoomAir Model,067.1.1 _ WOHNEN _ KOCHEN-07-1,Mixing/Well-Stirred
+! <AirflowNetwork Model:Control>, No Multizone or Distribution/Multizone with Distribution/Multizone without Distribution/Multizone with Distribution only during Fan Operation
+AirflowNetwork Model:Control,NoMultizoneOrDistribution
+! <Zone Volume Capacitance Multiplier>, Sensible Heat Capacity Multiplier, Moisture Capacity Multiplier, Carbon Dioxide Capacity Multiplier, Generic Contaminant Capacity Multiplier
+Zone Volume Capacitance Multiplier,   1.000 ,   1.000,   1.000,   1.000
+! <Environment>,Environment Name,Environment Type, Start Date, End Date, Start DayOfWeek, Duration {#days}, Source:Start DayOfWeek,  Use Daylight Saving, Use Holidays, Apply Weekend Holiday Rule,  Use Rain Values, Use Snow Values, Sky Temperature Model
+! <Environment:Special Days>, Special Day Name, Special Day Type, Source, Start Date, Duration {#days}
+! <Environment:Daylight Saving>, Daylight Saving Indicator, Source, Start Date, End Date
+! <Environment:WarmupDays>, NumberofWarmupDays
+Environment,YEAR,WeatherFileRunPeriod,01/01/2017,12/31/2017,Sunday,365,Use RunPeriod Specified Day,No,Yes,No,Yes,Yes,Clark and Allen
+Environment:Daylight Saving,No,RunPeriod Object
+Environment:WarmupDays, 10
+! <Tabular Report>,Style,Unit Conversion, Format Reals
+Tabular Report,COMMA,None,Yes
+! <Warmup Convergence Information>,Zone Name,Environment Type/Name,Average Warmup Temperature Difference {deltaC},Std Dev Warmup Temperature Difference {deltaC},Max Temperature Pass/Fail Convergence,Min Temperature Pass/Fail Convergence,Average Warmup Load Difference {W},Std Dev Warmup Load Difference {W},Heating Load Pass/Fail Convergence,Cooling Load Pass/Fail Convergence
+ Warmup Convergence Information,01.0.1 _ KELLERRAUM-01-1,RunPeriod: YEAR,0.01406601492,0.01175998963,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,01.0.2 _ KELLERRAUM-01-2,RunPeriod: YEAR,0.01022578264,0.008906549244,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,01.0.3 _ FLUR-01-1,RunPeriod: YEAR,2.245117672E-15,2.432251652E-15,Pass,Pass,0.003679646708,0.003604302088,Pass,Pass
+ Warmup Convergence Information,01.1.1 _ WOHNEN _ KOCHEN-01-1,RunPeriod: YEAR,2.121759558E-15,2.305444011E-15,Pass,Pass,0.01672236514,0.0160685652,Pass,Pass
+ Warmup Convergence Information,01.1.2 _ WC-01-1,RunPeriod: YEAR,2.960594732E-15,2.64803643E-15,Pass,Pass,0.005745162315,0.005408327986,Pass,Pass
+ Warmup Convergence Information,01.1.3 _ FLUR-01-2,RunPeriod: YEAR,2.171102804E-15,2.335348619E-15,Pass,Pass,0.004499282661,0.005279046949,Pass,Pass
+ Warmup Convergence Information,1.2.1 _ ZIMMER-1-1,RunPeriod: YEAR,2.738550127E-15,2.467038916E-15,Pass,Pass,0.03497372919,0.04089750039,Pass,Pass
+ Warmup Convergence Information,1.2.1 _ ZIMMER-1-1 2,RunPeriod: YEAR,0.004826701277,0.01216896391,Pass,Pass,0.05173870582,0.1313213674,Pass,Pass
+ Warmup Convergence Information,1.2.2 _ ZIMMER-1-2,RunPeriod: YEAR,0.002659897022,0.007715525328,Pass,Pass,0.107753012,0.6359862177,Pass,Pass
+ Warmup Convergence Information,1.2.2 _ ZIMMER-1-2 2,RunPeriod: YEAR,0.005046497134,0.01253693272,Pass,Pass,0.05500031531,0.1558018449,Pass,Pass
+ Warmup Convergence Information,1.2.3 _ BAD _ WC-1-1,RunPeriod: YEAR,2.195774426E-15,2.215368855E-15,Pass,Pass,0.005724838191,0.005571755802,Pass,Pass
+ Warmup Convergence Information,1.2.3 _ BAD _ WC-1-1 2,RunPeriod: YEAR,2.072416313E-15,2.195635817E-15,Pass,Pass,0.007789579846,0.0075815535,Pass,Pass
+ Warmup Convergence Information,1.2.4 _ FLUR-1-3,RunPeriod: YEAR,2.93592311E-15,2.488656318E-15,Pass,Pass,0.005757806705,0.0053029155,Pass,Pass
+ Warmup Convergence Information,1.2.4 _ FLUR-1-3 2,RunPeriod: YEAR,2.960594732E-15,2.58098665E-15,Pass,Pass,0.006943593778,0.006712065225,Pass,Pass
+ Warmup Convergence Information,1.3.1 _ ZIMMER-1-3,RunPeriod: YEAR,2.171102804E-15,2.37258416E-15,Pass,Pass,0.02110739662,0.02250350341,Pass,Pass
+ Warmup Convergence Information,1.3.1 _ ZIMMER-1-3 2,RunPeriod: YEAR,0.0005616784014,0.002441355925,Pass,Pass,0.372531135,3.546536981,Pass,Pass
+ Warmup Convergence Information,1.3.2 _ ZIMMER-1-4,RunPeriod: YEAR,2.812564996E-15,2.676842647E-15,Pass,Pass,0.05137517423,0.06955817277,Pass,Pass
+ Warmup Convergence Information,1.3.2 _ ZIMMER-1-4 2,RunPeriod: YEAR,0.0006789776823,0.002789123428,Pass,Pass,0.09123698303,0.3468765841,Pass,Pass
+ Warmup Convergence Information,1.3.3 _ BAD _ WC-1-1,RunPeriod: YEAR,2.467162277E-15,2.415300207E-15,Pass,Pass,0.005783093127,0.005625470491,Pass,Pass
+ Warmup Convergence Information,1.3.3 _ BAD _ WC-1-1 2,RunPeriod: YEAR,2.195774426E-15,2.134772662E-15,Pass,Pass,0.006153155984,0.005965462201,Pass,Pass
+ Warmup Convergence Information,1.3.4 _ FLUR-1-4,RunPeriod: YEAR,2.713878505E-15,2.712981206E-15,Pass,Pass,0.005018632612,0.004847492791,Pass,Pass
+ Warmup Convergence Information,1.3.4 _ FLUR-1-4 2,RunPeriod: YEAR,2.220446049E-15,2.00250916E-15,Pass,Pass,0.006029575651,0.005809974057,Pass,Pass
+ Warmup Convergence Information,02.0.1 _ KELLERRAUM-02-1,RunPeriod: YEAR,0.01400409221,0.01170459802,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,02.0.2 _ KELLERRAUM-02-2,RunPeriod: YEAR,0.01022801992,0.008896536551,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,02.0.3 _ FLUR-02-1,RunPeriod: YEAR,2.269789295E-15,2.200066974E-15,Pass,Pass,0.003834818181,0.003756599579,Pass,Pass
+ Warmup Convergence Information,02.1.1 _ WOHNEN _ KOCHEN-02-1,RunPeriod: YEAR,2.837236618E-15,2.315323684E-15,Pass,Pass,0.01899823897,0.01804789293,Pass,Pass
+ Warmup Convergence Information,02.1.2 _ WC-02-1,RunPeriod: YEAR,2.960594732E-15,2.777284038E-15,Pass,Pass,0.006287185334,0.005945619538,Pass,Pass
+ Warmup Convergence Information,02.1.3 _ FLUR-02-2,RunPeriod: YEAR,2.861908241E-15,2.817322163E-15,Pass,Pass,0.00548178034,0.006379327499,Pass,Pass
+ Warmup Convergence Information,2.2.1 _ ZIMMER-2-1,RunPeriod: YEAR,0.00433220155,0.01108009575,Pass,Pass,0.07026159031,0.292085215,Pass,Pass
+ Warmup Convergence Information,2.2.1 _ ZIMMER-2-1 2,RunPeriod: YEAR,0.006161208919,0.01458182248,Pass,Pass,0.1255632136,0.9059561512,Pass,Pass
+ Warmup Convergence Information,2.2.2 _ ZIMMER-2-2,RunPeriod: YEAR,0.004577632185,0.01165011511,Pass,Pass,0.1225189445,0.8771807397,Pass,Pass
+ Warmup Convergence Information,2.2.2 _ ZIMMER-2-2 2,RunPeriod: YEAR,0.004818546984,0.01231421946,Pass,Pass,0.05318845678,0.14997865,Pass,Pass
+ Warmup Convergence Information,2.2.3 _ BAD _ WC-2-1,RunPeriod: YEAR,2.787893373E-15,2.261056978E-15,Pass,Pass,0.007654006371,0.007381213477,Pass,Pass
+ Warmup Convergence Information,2.2.3 _ BAD _ WC-2-1 2,RunPeriod: YEAR,3.108624469E-15,2.57673811E-15,Pass,Pass,0.006667140921,0.006261816203,Pass,Pass
+ Warmup Convergence Information,2.2.4 _ FLUR-2-3,RunPeriod: YEAR,2.985266355E-15,2.603411547E-15,Pass,Pass,0.005789131585,0.00558082343,Pass,Pass
+ Warmup Convergence Information,2.2.4 _ FLUR-2-3 2,RunPeriod: YEAR,3.404683942E-15,2.804763136E-15,Pass,Pass,0.006557486419,0.006259955719,Pass,Pass
+ Warmup Convergence Information,2.3.1 _ ZIMMER-2-3,RunPeriod: YEAR,0.0003317258844,0.001599387004,Pass,Pass,0.113938104,0.4974242351,Pass,Pass
+ Warmup Convergence Information,2.3.1 _ ZIMMER-2-3 2,RunPeriod: YEAR,0.000819383858,0.003293355041,Pass,Pass,0.07067740262,0.1960255999,Pass,Pass
+ Warmup Convergence Information,2.3.2 _ ZIMMER-2-4,RunPeriod: YEAR,0.0005327930648,0.002346849204,Pass,Pass,0.1404457683,0.8108394331,Pass,Pass
+ Warmup Convergence Information,2.3.2 _ ZIMMER-2-4 2,RunPeriod: YEAR,0.0005178804235,0.002327011611,Pass,Pass,0.109202033,0.4708816801,Pass,Pass
+ Warmup Convergence Information,2.3.3 _ BAD _ WC-2-1,RunPeriod: YEAR,2.590520391E-15,2.413157139E-15,Pass,Pass,0.006059384951,0.005904025042,Pass,Pass
+ Warmup Convergence Information,2.3.3 _ BAD _ WC-2-1 2,RunPeriod: YEAR,2.541177145E-15,2.535181815E-15,Pass,Pass,0.00597692805,0.005815364723,Pass,Pass
+ Warmup Convergence Information,2.3.4 _ FLUR-2-4,RunPeriod: YEAR,2.023073067E-15,1.992758601E-15,Pass,Pass,0.005969769522,0.00577864268,Pass,Pass
+ Warmup Convergence Information,2.3.4 _ FLUR-2-4 2,RunPeriod: YEAR,2.294460918E-15,1.984647658E-15,Pass,Pass,0.005954129684,0.005743278785,Pass,Pass
+ Warmup Convergence Information,03.0.1 _ KELLERRAUM-03-1,RunPeriod: YEAR,0.01398951142,0.01169740938,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,03.0.2 _ KELLERRAUM-03-2,RunPeriod: YEAR,0.01022540537,0.008897111103,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,03.0.3 _ FLUR-03-1,RunPeriod: YEAR,1.973729822E-15,2.041642003E-15,Pass,Pass,0.003876577998,0.003802318282,Pass,Pass
+ Warmup Convergence Information,03.1.1 _ WOHNEN _ KOCHEN-03-1,RunPeriod: YEAR,2.467162277E-15,2.341595662E-15,Pass,Pass,0.01931821564,0.01832947444,Pass,Pass
+ Warmup Convergence Information,03.1.2 _ WC-03-1,RunPeriod: YEAR,2.787893373E-15,2.620191385E-15,Pass,Pass,0.0063515819,0.006011231951,Pass,Pass
+ Warmup Convergence Information,03.1.3 _ FLUR-03-2,RunPeriod: YEAR,2.31913254E-15,2.305444011E-15,Pass,Pass,0.005506909548,0.006419586528,Pass,Pass
+ Warmup Convergence Information,3.2.1 _ ZIMMER-3-1,RunPeriod: YEAR,0.004685742996,0.01190098112,Pass,Pass,0.6679466327,7.380463845,Pass,Pass
+ Warmup Convergence Information,3.2.1 _ ZIMMER-3-1 2,RunPeriod: YEAR,1.949058199E-15,2.470983419E-15,Pass,Pass,0.0156925871,0.01331927202,Pass,Pass
+ Warmup Convergence Information,3.2.2 _ ZIMMER-3-2,RunPeriod: YEAR,0.004667722924,0.01182401924,Pass,Pass,0.2059024825,1.862709203,Pass,Pass
+ Warmup Convergence Information,3.2.2 _ ZIMMER-3-2 2,RunPeriod: YEAR,1.455625743E-15,1.891687727E-15,Pass,Pass,0.01445441284,0.01281223998,Pass,Pass
+ Warmup Convergence Information,3.2.3 _ BAD _ WC-3-1,RunPeriod: YEAR,2.886579864E-15,2.613678693E-15,Pass,Pass,0.00764474838,0.007372336436,Pass,Pass
+ Warmup Convergence Information,3.2.3 _ BAD _ WC-3-1 2,RunPeriod: YEAR,3.034609601E-15,2.440246749E-15,Pass,Pass,0.006247158296,0.006106529957,Pass,Pass
+ Warmup Convergence Information,3.2.4 _ FLUR-3-3,RunPeriod: YEAR,2.911251487E-15,2.636518166E-15,Pass,Pass,0.005845129708,0.00563739056,Pass,Pass
+ Warmup Convergence Information,3.2.4 _ FLUR-3-3 2,RunPeriod: YEAR,3.157967714E-15,2.584757268E-15,Pass,Pass,0.006612724716,0.0064099304,Pass,Pass
+ Warmup Convergence Information,3.3.1 _ ZIMMER-3-3,RunPeriod: YEAR,0.0005696408044,0.002450494951,Pass,Pass,0.07715473233,0.2202486307,Pass,Pass
+ Warmup Convergence Information,3.3.1 _ ZIMMER-3-3 2,RunPeriod: YEAR,3.083952846E-15,2.450203933E-15,Pass,Pass,0.06893929245,0.1085603498,Pass,Pass
+ Warmup Convergence Information,3.3.2 _ ZIMMER-3-4,RunPeriod: YEAR,0.0005592341107,0.002423061405,Pass,Pass,0.492669615,4.980349281,Pass,Pass
+ Warmup Convergence Information,3.3.2 _ ZIMMER-3-4 2,RunPeriod: YEAR,3.083952846E-15,2.753401736E-15,Pass,Pass,0.05404331379,0.07611925232,Pass,Pass
+ Warmup Convergence Information,3.3.3 _ BAD _ WC-3-1,RunPeriod: YEAR,2.516505522E-15,2.36384533E-15,Pass,Pass,0.006022838086,0.005864588518,Pass,Pass
+ Warmup Convergence Information,3.3.3 _ BAD _ WC-3-1 2,RunPeriod: YEAR,2.516505522E-15,2.210555372E-15,Pass,Pass,0.005993252472,0.005828931189,Pass,Pass
+ Warmup Convergence Information,3.3.4 _ FLUR-3-4,RunPeriod: YEAR,2.097087935E-15,2.192167744E-15,Pass,Pass,0.005992275533,0.005801358873,Pass,Pass
+ Warmup Convergence Information,3.3.4 _ FLUR-3-4 2,RunPeriod: YEAR,1.628327103E-15,2.045811662E-15,Pass,Pass,0.005922031146,0.00572187236,Pass,Pass
+ Warmup Convergence Information,04.0.1 _ KELLERRAUM-04-1,RunPeriod: YEAR,0.01401355036,0.01169887579,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,04.0.2 _ KELLERRAUM-04-2,RunPeriod: YEAR,0.01023972748,0.008901172281,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,04.0.3 _ FLUR-04-1,RunPeriod: YEAR,2.097087935E-15,2.309005563E-15,Pass,Pass,0.003827749691,0.003750715115,Pass,Pass
+ Warmup Convergence Information,04.1.1 _ WOHNEN _ KOCHEN-04-1,RunPeriod: YEAR,2.368475786E-15,2.477011267E-15,Pass,Pass,0.02005227758,0.01907023674,Pass,Pass
+ Warmup Convergence Information,04.1.2 _ WC-04-1,RunPeriod: YEAR,2.269789295E-15,2.278354568E-15,Pass,Pass,0.006472144188,0.006083085834,Pass,Pass
+ Warmup Convergence Information,04.1.3 _ FLUR-04-2,RunPeriod: YEAR,2.467162277E-15,2.265494515E-15,Pass,Pass,0.005628867467,0.006508825417,Pass,Pass
+ Warmup Convergence Information,4.2.1 _ ZIMMER-4-1,RunPeriod: YEAR,0.004796413107,0.01210875761,Pass,Pass,0.05130519051,0.1277797316,Pass,Pass
+ Warmup Convergence Information,4.2.1 _ ZIMMER-4-1 2,RunPeriod: YEAR,1.850371708E-15,2.049824373E-15,Pass,Pass,0.01437659545,0.01278025779,Pass,Pass
+ Warmup Convergence Information,4.2.2 _ ZIMMER-4-2,RunPeriod: YEAR,0.004949079358,0.01243984736,Pass,Pass,0.05428873893,0.1537129067,Pass,Pass
+ Warmup Convergence Information,4.2.2 _ ZIMMER-4-2 2,RunPeriod: YEAR,2.269789295E-15,2.49854239E-15,Pass,Pass,0.01524603863,0.01304358955,Pass,Pass
+ Warmup Convergence Information,4.2.3 _ BAD _ WC-4-1,RunPeriod: YEAR,2.220446049E-15,2.249857212E-15,Pass,Pass,0.007751287782,0.007517334726,Pass,Pass
+ Warmup Convergence Information,4.2.3 _ BAD _ WC-4-1 2,RunPeriod: YEAR,2.911251487E-15,2.890267708E-15,Pass,Pass,0.006202278429,0.006044108174,Pass,Pass
+ Warmup Convergence Information,4.2.4 _ FLUR-4-3,RunPeriod: YEAR,3.009937978E-15,2.880141192E-15,Pass,Pass,0.00686164431,0.006644761276,Pass,Pass
+ Warmup Convergence Information,4.2.4 _ FLUR-4-3 2,RunPeriod: YEAR,3.231982583E-15,2.438250432E-15,Pass,Pass,0.006556514653,0.006380257952,Pass,Pass
+ Warmup Convergence Information,4.3.1 _ ZIMMER-4-3,RunPeriod: YEAR,0.0005547454485,0.002420276334,Pass,Pass,0.2189646415,1.723157565,Pass,Pass
+ Warmup Convergence Information,4.3.1 _ ZIMMER-4-3 2,RunPeriod: YEAR,2.615192014E-15,2.440870263E-15,Pass,Pass,0.05829569731,0.08465247863,Pass,Pass
+ Warmup Convergence Information,4.3.2 _ ZIMMER-4-4,RunPeriod: YEAR,0.0006282056211,0.002612351701,Pass,Pass,0.08228118669,0.2630488464,Pass,Pass
+ Warmup Convergence Information,4.3.2 _ ZIMMER-4-4 2,RunPeriod: YEAR,2.861908241E-15,2.590402904E-15,Pass,Pass,0.05547279564,0.07893703995,Pass,Pass
+ Warmup Convergence Information,4.3.3 _ BAD _ WC-4-1,RunPeriod: YEAR,2.516505522E-15,2.472584077E-15,Pass,Pass,0.006122181842,0.005932518951,Pass,Pass
+ Warmup Convergence Information,4.3.3 _ BAD _ WC-4-1 2,RunPeriod: YEAR,2.442490654E-15,2.422220672E-15,Pass,Pass,0.005977712249,0.005813383041,Pass,Pass
+ Warmup Convergence Information,4.3.4 _ FLUR-4-4,RunPeriod: YEAR,2.639863636E-15,2.32162461E-15,Pass,Pass,0.006035761249,0.00581833148,Pass,Pass
+ Warmup Convergence Information,4.3.4 _ FLUR-4-4 2,RunPeriod: YEAR,1.776356839E-15,1.963836377E-15,Pass,Pass,0.005912149991,0.005711455676,Pass,Pass
+ Warmup Convergence Information,05.0.1 _ KELLERRAUM-05-1,RunPeriod: YEAR,0.01401120311,0.01169831126,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,05.0.2 _ KELLERRAUM-05-2,RunPeriod: YEAR,0.01023886853,0.008900828441,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,05.0.3 _ FLUR-05-1,RunPeriod: YEAR,2.31913254E-15,2.34315482E-15,Pass,Pass,0.003827296836,0.003750320161,Pass,Pass
+ Warmup Convergence Information,05.1.1 _ WOHNEN _ KOCHEN-05-1,RunPeriod: YEAR,2.615192014E-15,2.214956681E-15,Pass,Pass,0.02007793865,0.01909429133,Pass,Pass
+ Warmup Convergence Information,05.1.2 _ WC-05-1,RunPeriod: YEAR,2.04774469E-15,2.277152023E-15,Pass,Pass,0.006499927927,0.006111805928,Pass,Pass
+ Warmup Convergence Information,05.1.3 _ FLUR-05-2,RunPeriod: YEAR,3.305997451E-15,2.534821644E-15,Pass,Pass,0.005644847216,0.006528102104,Pass,Pass
+ Warmup Convergence Information,5.1.1 _ WOHNEN _ KOCHEN-5-1,RunPeriod: YEAR,2.565848768E-15,2.562050322E-15,Pass,Pass,0.01633794282,0.01567554676,Pass,Pass
+ Warmup Convergence Information,5.2.1 _ ZIMMER-5-1,RunPeriod: YEAR,0.004840310627,0.0121964053,Pass,Pass,0.05195427549,0.1336547022,Pass,Pass
+ Warmup Convergence Information,5.2.1 _ ZIMMER-5-1 2,RunPeriod: YEAR,0.002191944741,0.006668886861,Pass,Pass,0.06703777851,0.2207190631,Pass,Pass
+ Warmup Convergence Information,5.2.2 _ ZIMMER-5-2,RunPeriod: YEAR,0.004963788523,0.01247289296,Pass,Pass,0.05464266491,0.1564928058,Pass,Pass
+ Warmup Convergence Information,5.2.2 _ ZIMMER-5-2 2,RunPeriod: YEAR,2.4918339E-15,2.408107103E-15,Pass,Pass,0.0460257668,0.05857817543,Pass,Pass
+ Warmup Convergence Information,5.2.3 _ BAD _ WC-5-1,RunPeriod: YEAR,2.294460918E-15,2.233974231E-15,Pass,Pass,0.007756879942,0.00752351028,Pass,Pass
+ Warmup Convergence Information,5.2.3 _ BAD _ WC-5-1 2,RunPeriod: YEAR,2.787893373E-15,2.686262783E-15,Pass,Pass,0.006732632684,0.006454073183,Pass,Pass
+ Warmup Convergence Information,5.2.4 _ FLUR-5-3,RunPeriod: YEAR,3.083952846E-15,3.026374553E-15,Pass,Pass,0.006937714021,0.006707172739,Pass,Pass
+ Warmup Convergence Information,5.2.4 _ FLUR-5-3 2,RunPeriod: YEAR,2.467162277E-15,2.303859331E-15,Pass,Pass,0.005197518918,0.004927080811,Pass,Pass
+ Warmup Convergence Information,5.3.1 _ ZIMMER-5-3,RunPeriod: YEAR,0.0005565695763,0.002424627423,Pass,Pass,0.2275121426,1.824241449,Pass,Pass
+ Warmup Convergence Information,5.3.1 _ ZIMMER-5-3 2,RunPeriod: YEAR,3.380012319E-15,2.691695527E-15,Pass,Pass,0.06524383826,0.09832682727,Pass,Pass
+ Warmup Convergence Information,5.3.2 _ ZIMMER-5-4,RunPeriod: YEAR,0.0006287260713,0.002613793346,Pass,Pass,0.08239065916,0.2639914857,Pass,Pass
+ Warmup Convergence Information,5.3.2 _ ZIMMER-5-4 2,RunPeriod: YEAR,2.615192014E-15,2.440870263E-15,Pass,Pass,0.05623737165,0.07858871327,Pass,Pass
+ Warmup Convergence Information,5.3.3 _ BAD _ WC-5-1,RunPeriod: YEAR,2.467162277E-15,2.657215093E-15,Pass,Pass,0.006121762477,0.005932186925,Pass,Pass
+ Warmup Convergence Information,5.3.3 _ BAD _ WC-5-1 2,RunPeriod: YEAR,2.713878505E-15,2.092875015E-15,Pass,Pass,0.005966521663,0.005760361193,Pass,Pass
+ Warmup Convergence Information,5.3.4 _ FLUR-5-4,RunPeriod: YEAR,2.639863636E-15,2.32162461E-15,Pass,Pass,0.006026474756,0.005806937733,Pass,Pass
+ Warmup Convergence Information,5.3.4 _ FLUR-5-4 2,RunPeriod: YEAR,2.269789295E-15,2.316506413E-15,Pass,Pass,0.005813048673,0.005622320685,Pass,Pass
+ Warmup Convergence Information,06.0.1 _ KELLERRAUM-06-1,RunPeriod: YEAR,0.01401278203,0.01169871492,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,06.0.2 _ KELLERRAUM-06-2,RunPeriod: YEAR,0.010239398,0.008900858157,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,06.0.3 _ FLUR-06-1,RunPeriod: YEAR,2.097087935E-15,2.420209487E-15,Pass,Pass,0.003826304421,0.003749245784,Pass,Pass
+ Warmup Convergence Information,06.1.1 _ WOHNEN _ KOCHEN-06-1,RunPeriod: YEAR,2.343804163E-15,2.261056978E-15,Pass,Pass,0.02004564869,0.0190570542,Pass,Pass
+ Warmup Convergence Information,06.1.2 _ WC-06-1,RunPeriod: YEAR,2.097087935E-15,2.346659138E-15,Pass,Pass,0.006498656607,0.006110242789,Pass,Pass
+ Warmup Convergence Information,06.1.3 _ FLUR-06-2,RunPeriod: YEAR,2.985266355E-15,2.73476898E-15,Pass,Pass,0.005644943616,0.006528412419,Pass,Pass
+ Warmup Convergence Information,07.0.1 _ KELLERRAUM-07-1,RunPeriod: YEAR,0.0140141077,0.01170356606,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,07.0.2 _ KELLERRAUM-07-2,RunPeriod: YEAR,0.01023844735,0.008900394296,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,07.0.3 _ FLUR-07-1,RunPeriod: YEAR,2.343804163E-15,2.141604863E-15,Pass,Pass,0.003835213333,0.0037589857,Pass,Pass
+ Warmup Convergence Information,07.1.2 _ WC-07-1,RunPeriod: YEAR,3.059281223E-15,2.764983447E-15,Pass,Pass,0.006188090084,0.005839287632,Pass,Pass
+ Warmup Convergence Information,07.1.3 _ FLUR-07-2,RunPeriod: YEAR,2.368475786E-15,2.331174623E-15,Pass,Pass,0.00546120382,0.006336340436,Pass,Pass
+ Warmup Convergence Information,08.0.1 _ KELLERRAUM-08-1,RunPeriod: YEAR,0.01403694633,0.01171608096,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,08.0.2 _ KELLERRAUM-08-2,RunPeriod: YEAR,0.0102590012,0.008903069975,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,08.0.3 _ FLUR-08-1,RunPeriod: YEAR,1.998401444E-15,2.204351163E-15,Pass,Pass,0.003798169797,0.003715839864,Pass,Pass
+ Warmup Convergence Information,08.1.1 _ WOHNEN _ KOCHEN-08-1,RunPeriod: YEAR,2.713878505E-15,2.476519748E-15,Pass,Pass,0.01672275051,0.01670733962,Pass,Pass
+ Warmup Convergence Information,08.1.2 _ WC-08-1,RunPeriod: YEAR,3.20731096E-15,2.723729276E-15,Pass,Pass,0.006091582453,0.00569917044,Pass,Pass
+ Warmup Convergence Information,08.1.3 _ FLUR-08-2,RunPeriod: YEAR,2.343804163E-15,2.87538211E-15,Pass,Pass,0.005416571437,0.006295201154,Pass,Pass
+ Warmup Convergence Information,09.0.1 _ KELLERRAUM-09-1,RunPeriod: YEAR,0.01405275252,0.01172343635,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,09.0.2 _ KELLERRAUM-09-2,RunPeriod: YEAR,0.01026313594,0.008901642935,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,09.0.3 _ FLUR-09-1,RunPeriod: YEAR,2.615192014E-15,2.214956681E-15,Pass,Pass,0.003766793146,0.003683579669,Pass,Pass
+ Warmup Convergence Information,09.1.1 _ WOHNEN _ KOCHEN-09-1,RunPeriod: YEAR,2.417819031E-15,2.46469388E-15,Pass,Pass,0.01661461752,0.01663185628,Pass,Pass
+ Warmup Convergence Information,09.1.2 _ WC-09-1,RunPeriod: YEAR,3.108624469E-15,2.542494221E-15,Pass,Pass,0.006066174244,0.005672167208,Pass,Pass
+ Warmup Convergence Information,10.0.1 _ KELLERRAUM-10-1,RunPeriod: YEAR,0.01407547169,0.01176377074,Pass,Pass,0,0,Pass,Pass
+ Warmup Convergence Information,10.0.2 _ KELLERRAUM-10-2,RunPeriod: YEAR,0.009730007265,0.009484685376,Pass,Pass,0.04341692771,0.2260721032,Pass,Pass
+ Warmup Convergence Information,10.0.3 _ FLUR-10-1,RunPeriod: YEAR,2.541177145E-15,2.535181815E-15,Pass,Pass,0.003609557051,0.003526983345,Pass,Pass
+ Warmup Convergence Information,10.1.2 _ WC-10-1,RunPeriod: YEAR,2.713878505E-15,2.254181786E-15,Pass,Pass,0.005858938143,0.005516444899,Pass,Pass
+ Warmup Convergence Information,10.1.3 _ FLUR-10-2,RunPeriod: YEAR,2.812564996E-15,2.472584077E-15,Pass,Pass,0.005266635055,0.006133085179,Pass,Pass
+ Warmup Convergence Information,10.1.3 _ FLUR-10-2 2,RunPeriod: YEAR,2.171102804E-15,2.480939916E-15,Pass,Pass,0.005411976101,0.006288950378,Pass,Pass
+ Warmup Convergence Information,067.1.1 _ WOHNEN _ KOCHEN-07-1,RunPeriod: YEAR,2.590520391E-15,2.339385075E-15,Pass,Pass,0.01929481128,0.01827059147,Pass,Pass
+! <Program Control Information:Threads/Parallel Sims>, Threading Supported,Maximum Number of Threads, Env Set Threads (OMP_NUM_THREADS), EP Env Set Threads (EP_OMP_NUM_THREADS), IDF Set Threads, Number of Threads Used (Interior Radiant Exchange), Number Nominal Surfaces, Number Parallel Sims
+Program Control Information:Threads/Parallel Sims, No,1, N/A, N/A, N/A, N/A, N/A, N/A
+End of Data

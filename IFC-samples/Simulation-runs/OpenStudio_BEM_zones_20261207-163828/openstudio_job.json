@@ -1,0 +1,478 @@
+{
+ "idf": "/Users/db/Developer/BIM to BEM/IFC-samples/Simulation-runs/OpenStudio_BEM_zones_20261207-163828/model.idf",
+ "idf_os": "/Users/db/Developer/BIM to BEM/IFC-samples/Simulation-runs/OpenStudio_BEM_zones_20261207-163828/model_openstudio.idf",
+ "osm": "/Users/db/Developer/BIM to BEM/IFC-samples/Simulation-runs/OpenStudio_BEM_zones_20261207-163828/model.osm",
+ "epw": "/Users/db/Developer/BIM to BEM/IFC-samples/Simulation-runs/OpenStudio_BEM_zones_20261207-163828/DEU_BW_Penzing.AB.108570_TMYx.epw",
+ "ddy": "",
+ "outputs": [
+  "Zone Operative Temperature",
+  "Zone Mean Air Temperature",
+  "Site Outdoor Air Drybulb Temperature",
+  "Zone Air System Sensible Heating Energy",
+  "Zone Air System Sensible Cooling Energy"
+ ],
+ "design_days": [
+  {
+   "name": "Heating 99.6% (EPW)",
+   "month": 1,
+   "day_type": "WinterDesignDay",
+   "max_db": -13.0,
+   "range": 0.0,
+   "wetbulb": -13.0,
+   "pressure": 94008,
+   "wind_speed": 2.0,
+   "wind_dir": 160.0,
+   "sky_clearness": 0.0
+  },
+  {
+   "name": "Cooling 0.4% (EPW)",
+   "month": 7,
+   "day_type": "SummerDesignDay",
+   "max_db": 29.7,
+   "range": 10.7,
+   "wetbulb": 18.7,
+   "pressure": 94008,
+   "wind_speed": 2.8,
+   "wind_dir": 50.0,
+   "sky_clearness": 1.0
+  }
+ ],
+ "ground_temperatures": [
+  5.74,
+  4.38,
+  4.08,
+  4.49,
+  6.54,
+  8.74,
+  10.75,
+  12.16,
+  12.49,
+  11.69,
+  9.94,
+  7.81
+ ],
+ "ventilation": [
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen Day Ventilation",
+   "zone": "niedrig beheizt Lagern_ Verteilen und Verkaufen",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (2) Day Ventilation",
+   "zone": "niedrig beheizt Lagern_ Verteilen und Verkaufen (2)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (3) Day Ventilation",
+   "zone": "niedrig beheizt Lagern_ Verteilen und Verkaufen (3)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (4) Day Ventilation",
+   "zone": "niedrig beheizt Lagern_ Verteilen und Verkaufen (4)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (5) Day Ventilation",
+   "zone": "niedrig beheizt Lagern_ Verteilen und Verkaufen (5)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (6) Day Ventilation",
+   "zone": "niedrig beheizt Lagern_ Verteilen und Verkaufen (6)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (7) Day Ventilation",
+   "zone": "niedrig beheizt Lagern_ Verteilen und Verkaufen (7)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (8) Day Ventilation",
+   "zone": "niedrig beheizt Lagern_ Verteilen und Verkaufen (8)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (9) Day Ventilation",
+   "zone": "niedrig beheizt Lagern_ Verteilen und Verkaufen (9)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (10) Day Ventilation",
+   "zone": "niedrig beheizt Lagern_ Verteilen und Verkaufen (10)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt Day Ventilation",
+   "zone": "beheizt Wohnen und Aufenthalt",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (2) Day Ventilation",
+   "zone": "beheizt Wohnen und Aufenthalt (2)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (3) Day Ventilation",
+   "zone": "beheizt Wohnen und Aufenthalt (3)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (4) Day Ventilation",
+   "zone": "beheizt Wohnen und Aufenthalt (4)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (5) Day Ventilation",
+   "zone": "beheizt Wohnen und Aufenthalt (5)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (6) Day Ventilation",
+   "zone": "beheizt Wohnen und Aufenthalt (6)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (7) Day Ventilation",
+   "zone": "beheizt Wohnen und Aufenthalt (7)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (8) Day Ventilation",
+   "zone": "beheizt Wohnen und Aufenthalt (8)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (9) Day Ventilation",
+   "zone": "beheizt Wohnen und Aufenthalt (9)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (10) Day Ventilation",
+   "zone": "beheizt Wohnen und Aufenthalt (10)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen Day Ventilation",
+   "zone": "unbeheizt Sonstige Nutzungen",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (2) Day Ventilation",
+   "zone": "unbeheizt Sonstige Nutzungen (2)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (3) Day Ventilation",
+   "zone": "unbeheizt Sonstige Nutzungen (3)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (4) Day Ventilation",
+   "zone": "unbeheizt Sonstige Nutzungen (4)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (5) Day Ventilation",
+   "zone": "unbeheizt Sonstige Nutzungen (5)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (6) Day Ventilation",
+   "zone": "unbeheizt Sonstige Nutzungen (6)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (7) Day Ventilation",
+   "zone": "unbeheizt Sonstige Nutzungen (7)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (8) Day Ventilation",
+   "zone": "unbeheizt Sonstige Nutzungen (8)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (9) Day Ventilation",
+   "zone": "unbeheizt Sonstige Nutzungen (9)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (10) Day Ventilation",
+   "zone": "unbeheizt Sonstige Nutzungen (10)",
+   "schedule": "Day Ventilation",
+   "ach": 3.0,
+   "type": "Natural",
+   "min_indoor": 23.0,
+   "delta": 0
+  }
+ ],
+ "zones": [
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (2)",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (3)",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (4)",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (5)",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (6)",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (7)",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (8)",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (9)",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "niedrig beheizt Lagern_ Verteilen und Verkaufen (10)",
+   "heating": 15.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (2)",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (3)",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (4)",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (5)",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (6)",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (7)",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (8)",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (9)",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "beheizt Wohnen und Aufenthalt (10)",
+   "heating": 20.0,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (2)",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (3)",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (4)",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (5)",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (6)",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (7)",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (8)",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (9)",
+   "heating": null,
+   "cooling": null
+  },
+  {
+   "name": "unbeheizt Sonstige Nutzungen (10)",
+   "heating": null,
+   "cooling": null
+  }
+ ]
+}

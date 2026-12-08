@@ -1,0 +1,78 @@
+[16:38:53.663442 DEBUG] [openstudio.workflow.OSWorkflow] Removing existing run directory: /private/var/folders/v9/w06qqlc96dsg2gy_xyzxq8qh0000gn/T/osmodel-f2dd-dc6b-8594-9c59-1796657927-0/resources/run
+[16:38:53.663590 DEBUG] [openstudio.workflow.OSWorkflow] Registering that the workflow has started with the adapter
+[16:38:53.663874 DEBUG] [openstudio.workflow.OSWorkflow] Initialization - selected = true
+[16:38:53.663921 DEBUG] [openstudio.workflow.OSWorkflow] The root_dir for the datapoint is /private/var/folders/v9/w06qqlc96dsg2gy_xyzxq8qh0000gn/T/osmodel-f2dd-dc6b-8594-9c59-1796657927-0/resources
+[16:38:53.663934 DEBUG] [openstudio.workflow.OSWorkflow] Creating generated files directory: /private/var/folders/v9/w06qqlc96dsg2gy_xyzxq8qh0000gn/T/osmodel-f2dd-dc6b-8594-9c59-1796657927-0/resources/generated_files
+[16:38:53.664003 INFO] [openstudio.workflow.OSWorkflow] Attempting to validate the measure workflow
+[16:38:53.664009 INFO] [openstudio.workflow.OSWorkflow] Validated the measure workflow
+[16:38:53.664014 DEBUG] [openstudio.workflow.OSWorkflow] Finding and loading the seed file
+[16:38:53.664338 INFO] [openstudio.worklow.Util] Loading OSM model
+[16:38:53.664347 INFO] [openstudio.worklow.Util] Reading in OSM model /private/var/folders/v9/w06qqlc96dsg2gy_xyzxq8qh0000gn/T/osmodel-f2dd-dc6b-8594-9c59-1796657927-0/model.osm
+[16:38:53.668780 DEBUG] [openstudio.osversion.VersionTranslator] Starting translation from Version 3.11.0.
+[16:38:53.688803 DEBUG] [openstudio.osversion.VersionTranslator] Initial model has 1660 objects.
+[16:38:53.688876 DEBUG] [openstudio.osversion.VersionTranslator] Final model has 1660 objects in IDF form.
+[16:38:53.696440 DEBUG] [utilities.idf.Workspace] Workspace::isValid called.
+[16:38:53.735075 DEBUG] [openstudio.osversion.VersionTranslator] Final model has 1660 objects in Model form.
+[16:38:53.736049 DEBUG] [openstudio.workflow.OSWorkflow] Initialize the weather file from osw
+[16:38:53.736060 DEBUG] [openstudio.workflow.OSWorkflow] No weather file specified in OSW, looking in model
+[16:38:53.736070 DEBUG] [openstudio.workflow.OSWorkflow] Find model's weather file and update LastEpwFilePath
+[16:38:53.736084 DEBUG] [openstudio.workflow.OSWorkflow] Search for weather file files/DEU_BW_Penzing.AB.108570_TMYx.epw
+[16:38:53.736456 DEBUG] [openstudio.workflow.OSWorkflow] OpenStudioMeasures - selected = true
+[16:38:53.736468 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute OpenStudio Measures
+[16:38:53.736478 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ModelMeasure
+[16:38:53.736487 INFO] [openstudio.workflow.OSWorkflow] Finished applying OpenStudio Measures.
+[16:38:53.736494 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute Reporting Measures's Model Output Requests
+[16:38:53.736500 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ReportingMeasure
+[16:38:53.736505 INFO] [openstudio.workflow.OSWorkflow] Finished applying Reporting Measures's Model Output Requests.
+[16:38:53.774058 DEBUG] [openstudio.workflow.OSWorkflow] Translator - selected = true
+[16:38:53.774577 INFO] [openstudio.workflow.OSWorkflow] Beginning the translation to IDF
+[16:38:53.803693 INFO] [openstudio.model.YearDescription] assumedYear: using the WeatherFile startDayOfWeek = Sunday(0)
+[16:38:53.803716 INFO] [openstudio.model.YearDescription] assumedYear: using the WeatherFile startDayOfWeek = Sunday(0)
+[16:38:53.852807 INFO] [openstudio.workflow.OSWorkflow] Successfully translated to IDF
+[16:38:53.852836 DEBUG] [openstudio.workflow.OSWorkflow] EnergyPlusMeasures - selected = true
+[16:38:53.852846 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute EnergyPlus Measures.
+[16:38:53.852854 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type EnergyPlusMeasure
+[16:38:53.852860 INFO] [openstudio.workflow.OSWorkflow] Finished applying EnergyPlus Measures.
+[16:38:53.852995 DEBUG] [openstudio.workflow.OSWorkflow] ModelicaMeasures - selected = false
+[16:38:53.853003 INFO] [openstudio.workflow.OSWorkflow] Skipping job ModelicaMeasures
+[16:38:53.853009 DEBUG] [openstudio.workflow.OSWorkflow] PreProcess - selected = true
+[16:38:53.877680 INFO] [openstudio.workflow.OSWorkflow] Beginning to collect EnergyPlus output requests from Reporting measures.
+[16:38:53.877697 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ReportingMeasure
+[16:38:53.877705 INFO] [openstudio.workflow.OSWorkflow] Finished collecting EnergyPlus output requests from Reporting measures.
+[16:38:53.877715 INFO] [openstudio.workflow.OSWorkflow] Running EnergyPlus Preprocess
+[16:38:53.879471 INFO] [openstudio.workflow.OSWorkflow] Finished preprocess job for EnergyPlus simulation
+[16:38:53.904190 DEBUG] [openstudio.workflow.OSWorkflow] Saved final IDF as /private/var/folders/v9/w06qqlc96dsg2gy_xyzxq8qh0000gn/T/osmodel-f2dd-dc6b-8594-9c59-1796657927-0/resources/run/in.idf
+[16:38:53.904208 DEBUG] [openstudio.workflow.OSWorkflow] EnergyPlus - selected = true
+[16:38:53.904280 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Original Directory: /
+[16:38:53.904288 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Changing To run directory: /private/var/folders/v9/w06qqlc96dsg2gy_xyzxq8qh0000gn/T/osmodel-f2dd-dc6b-8594-9c59-1796657927-0/resources/run
+[16:38:53.904621 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, info.dli_fname = '/Applications/OpenStudioApplication-1.12.0-rc2/lib/libopenstudiolib.dylib'
+[16:38:53.904635 DEBUG] [PathHelpers] completeAndNormalize: result = /Applications/OpenStudioApplication-1.12.0-rc2/lib/libopenstudiolib.dylib
+[16:38:53.904642 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, found '/Applications/OpenStudioApplication-1.12.0-rc2/lib/libopenstudiolib.dylib'
+[16:38:53.904648 DEBUG] [ApplicationPathHelpers] Searching for EnergyPlus in '/Applications/OpenStudioApplication-1.12.0-rc2/EnergyPlus/energyplus-25.2.0'
+[16:38:53.904659 DEBUG] [PathHelpers] completeAndNormalize: result = /Applications/OpenStudioApplication-1.12.0-rc2/EnergyPlus/energyplus-25.2.0
+[16:38:53.904663 DEBUG] [ApplicationPathHelpers] Found EnergyPlus at '/Applications/OpenStudioApplication-1.12.0-rc2/EnergyPlus/energyplus-25.2.0'
+[16:38:53.904670 DEBUG] [PathHelpers] completeAndNormalize: result = /Applications/OpenStudioApplication-1.12.0-rc2/EnergyPlus/energyplus-25.2.0
+[16:38:53.915493 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] EnergyPlus executable path is /Applications/OpenStudioApplication-1.12.0-rc2/EnergyPlus/energyplus
+[16:38:53.915512 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] ExpandObjects executable path is /Applications/OpenStudioApplication-1.12.0-rc2/EnergyPlus/ExpandObjects
+[16:38:53.915520 INFO] [openstudio.workflow.OSWorkflow] Starting simulation in run directory: /private/var/folders/v9/w06qqlc96dsg2gy_xyzxq8qh0000gn/T/osmodel-f2dd-dc6b-8594-9c59-1796657927-0/resources/run
+[16:38:53.940731 INFO] [openstudio.workflow.OSWorkflow] Running command '"/Applications/OpenStudioApplication-1.12.0-rc2/EnergyPlus/ExpandObjects"'
+[16:38:54.014370 INFO] [openstudio.workflow.OSWorkflow] Running command '"/Applications/OpenStudioApplication-1.12.0-rc2/EnergyPlus/energyplus" in.idf'
+[16:39:06.595823 INFO] [openstudio.workflow.OSWorkflow] EnergyPlus returned '0'
+[16:39:06.596106 INFO] [openstudio.workflow.OSWorkflow] EnergyPlus finished with 64 warnings and 0 severe errors
+[16:39:06.596150 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] Removing any copied EnergyPlus files
+[16:39:06.596401 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Changing Current Directory back to: /
+[16:39:06.596459 DEBUG] [openstudio.workflow.OSWorkflow] Modelica - selected = false
+[16:39:06.596464 INFO] [openstudio.workflow.OSWorkflow] Skipping job Modelica
+[16:39:06.596469 DEBUG] [openstudio.workflow.OSWorkflow] ReportingMeasures - selected = true
+[16:39:06.596632 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute Reporting Measures.
+[16:39:06.596638 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ReportingMeasure
+[16:39:06.596643 INFO] [openstudio.workflow.OSWorkflow] Finished applying Reporting Measures.
+[16:39:06.596828 DEBUG] [openstudio.workflow.OSWorkflow] PostProcess - selected = true
+[16:39:06.596837 INFO] [openstudio.workflow.OSWorkflow] Gathering reports
+[16:39:06.596881 INFO] [openstudio.workflow.Util] Run directory: /private/var/folders/v9/w06qqlc96dsg2gy_xyzxq8qh0000gn/T/osmodel-f2dd-dc6b-8594-9c59-1796657927-0/resources/run
+[16:39:06.596930 INFO] [openstudio.workflow.Util] Reports directory/private/var/folders/v9/w06qqlc96dsg2gy_xyzxq8qh0000gn/T/osmodel-f2dd-dc6b-8594-9c59-1796657927-0/resources
+[16:39:06.596937 INFO] [openstudio.workflow.Util] Saving EnergyPlus HTML report to /private/var/folders/v9/w06qqlc96dsg2gy_xyzxq8qh0000gn/T/osmodel-f2dd-dc6b-8594-9c59-1796657927-0/resources/reports/eplustbl.html
+[16:39:06.597390 INFO] [openstudio.workflow.OSWorkflow] Finished gathering reports
+[16:39:06.597398 DEBUG] [openstudio.workflow.OSWorkflow] Cleanup - selected = true
+[16:39:06.597404 INFO] [openstudio.workflow.OSWorkflow] Beginning cleanup of the run directory
+[16:39:06.597582 INFO] [openstudio.workflow.OSWorkflow] Finished cleanup of the run directory

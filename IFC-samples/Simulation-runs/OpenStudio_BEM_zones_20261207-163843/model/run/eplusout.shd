@@ -1,0 +1,3126 @@
+Shadowing Combinations
+..Solar Distribution=FullExterior
+..In the following, only the first 10 reference surfaces will be shown.
+..But all surfaces are used in the calculations.
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 13 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=12
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 24
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 6
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 9
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 9 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 14 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 15 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=8
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 7
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 8
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 18 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=2
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 10
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 11
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 19 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 20 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 12
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 13
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 21 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 24
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 13
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 3
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT GLASSDOOR 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=5
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 9
+Number of back surfaces=0
+Number of receiving sub surfaces=3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT DOOR 5
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 1
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 4
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT DOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT WINDOW 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT FLOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT FLOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT CEILING 16 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT CEILING 17 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT ROOF 22 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT INTERNAL MASS 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT INTERNAL MASS 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT INTERNAL MASS 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 12 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=5
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 6
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 7
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 14 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=6
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 24
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 21
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 8
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 9
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 9 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 15 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 16 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 17 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 18 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 19 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=4
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 10
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 12
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 23 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 24 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 11
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 13
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 25 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=8
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 24
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 21
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 4
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) GLASSDOOR 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 9
+Number of back surfaces=0
+Number of receiving sub surfaces=3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) DOOR 5
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 1
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 2
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) DOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WINDOW 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) FLOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) FLOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) CEILING 20 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) CEILING 21 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) ROOF 26 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) INTERNAL MASS 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) INTERNAL MASS 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) INTERNAL MASS 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 13 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=3
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 8
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 9
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 9 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 14 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 15 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 6
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 7
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 18 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=2
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 11
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 12
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 19 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 20 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 10
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 13
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 21 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=5
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 7
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 3
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) GLASSDOOR 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 9
+Number of back surfaces=0
+Number of receiving sub surfaces=3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) DOOR 1
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 4
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 5
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) DOOR 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WINDOW 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) FLOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) FLOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) CEILING 16 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) CEILING 17 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) ROOF 22 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) INTERNAL MASS 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) INTERNAL MASS 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) INTERNAL MASS 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 14 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 15 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=4
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 6
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 9
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 9 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 16 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 17 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=5
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 7
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 8
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 20 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 11
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 12
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 21 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 22 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 10
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 13
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 23 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 7
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 3
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) GLASSDOOR 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 9
+Number of back surfaces=0
+Number of receiving sub surfaces=3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) DOOR 4
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 1
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 5
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) DOOR 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WINDOW 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) FLOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) FLOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) CEILING 18 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) CEILING 19 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) ROOF 24 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) INTERNAL MASS 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) INTERNAL MASS 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) INTERNAL MASS 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 13 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 24
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 21
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 7
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 9
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 9 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 14 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 15 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=6
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 6
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 8
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 18 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 11
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 12
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 19 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 20 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 10
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 13
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 21 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=12
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 24
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 7
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 4
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) GLASSDOOR 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=8
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 9
+Number of back surfaces=0
+Number of receiving sub surfaces=3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) DOOR 2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 1
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 5
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) DOOR 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WINDOW 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) FLOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) FLOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) CEILING 16 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) CEILING 17 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) ROOF 22 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) INTERNAL MASS 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) INTERNAL MASS 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) INTERNAL MASS 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 14 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 15 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=4
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 8
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 9
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 9 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 16 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 17 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=3
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 6
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 7
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 11
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 13
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 21 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 22 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 10
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 12
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 23 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=3
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 21
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 4
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) GLASSDOOR 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=5
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 9
+Number of back surfaces=0
+Number of receiving sub surfaces=3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) DOOR 5
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 1
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 2
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) DOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WINDOW 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) FLOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) FLOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) CEILING 18 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) CEILING 19 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) ROOF 24 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) INTERNAL MASS 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) INTERNAL MASS 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) INTERNAL MASS 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 12
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 6
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 7
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 15 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 16 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 17 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 20 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 21 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) GLASSDOOR 11
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) GLASSDOOR 8
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) GLASSDOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) GLASSDOOR 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 22 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 23 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 10
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 9
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 9 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 22
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) GLASSDOOR 3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) GLASSDOOR 4
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) GLASSDOOR 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) GLASSDOOR 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 12
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 15
+Number of back surfaces=0
+Number of receiving sub surfaces=3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) DOOR 2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 1
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 5
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) DOOR 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WINDOW 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) FLOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) FLOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) FLOOR 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) FLOOR 24 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) CEILING 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) CEILING 18 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) CEILING 19 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) ROOF 25 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) INTERNAL MASS 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) INTERNAL MASS 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) INTERNAL MASS 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 24
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 8
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 9
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 9 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 14 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 15 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=4
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 6
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 7
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 17 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=8
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 24
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 21
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 10
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 13
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 19 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 20 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=2
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 11
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 12
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=19
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 24
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 22
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 3
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) GLASSDOOR 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 8 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 22
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 9
+Number of back surfaces=0
+Number of receiving sub surfaces=3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) DOOR 5
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 1
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 4
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) DOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WINDOW 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) FLOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) FLOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) CEILING 16 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) ROOF 21 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) INTERNAL MASS 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) INTERNAL MASS 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) INTERNAL MASS 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 13 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 14 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 6
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 9
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 9 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 15 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 16 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=16
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 12
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (4) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (5) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 7
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 8
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=2
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 23
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 23
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 10
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 11
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 21 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 22 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 12
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 13
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 23 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 6 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 4
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) GLASSDOOR 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=25
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 12
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (10) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 15
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (2) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (3) WALL 9
+Number of back surfaces=0
+Number of receiving sub surfaces=3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) DOOR 5
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 1
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 2
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) DOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WINDOW 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) FLOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) FLOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) FLOOR 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) CEILING 18 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) CEILING 19 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) ROOF 24 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) INTERNAL MASS 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) INTERNAL MASS 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) INTERNAL MASS 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 13 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 14 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=3
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 23
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 6
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 7
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 15 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 16 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 17 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 20 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 21 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) GLASSDOOR 11
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) GLASSDOOR 9
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) GLASSDOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) GLASSDOOR 9 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 22 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 23 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 10
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 8
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=4
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT WALL 7
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 13
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 18
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (7) WALL 7
+Number of back surfaces=0
+Number of receiving sub surfaces=2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) GLASSDOOR 3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) GLASSDOOR 4
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) GLASSDOOR 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) GLASSDOOR 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 8 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=6
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 14
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (6) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 17
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 20
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (8) WALL 9
+..Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WALL 14
+Number of back surfaces=0
+Number of receiving sub surfaces=3
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) DOOR 1
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 2
+....Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 5
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) DOOR 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) WINDOW 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) FLOOR 10 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) FLOOR 11 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) FLOOR 24 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) CEILING 12 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) CEILING 18 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) CEILING 19 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) ROOF 25 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) INTERNAL MASS 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) INTERNAL MASS 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=BEHEIZT WOHNEN UND AUFENTHALT (9) INTERNAL MASS 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN WALL 4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN WINDOW 1
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN CEILING 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (10) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (10) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (10) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (10) WALL 4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (10) WINDOW 1
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (10) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (10) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (10) CEILING 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (2) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (2) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (2) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (2) WALL 4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (2) WINDOW 1
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (2) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (2) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (2) CEILING 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (3) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (3) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (3) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (3) WALL 4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (3) WINDOW 1
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (3) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (3) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (3) CEILING 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (4) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (4) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (4) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (4) WALL 4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (4) WINDOW 1
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (4) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (4) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (4) CEILING 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (5) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (5) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (5) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (5) WALL 4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (5) WINDOW 1
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (5) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (5) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (5) CEILING 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (6) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (6) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (6) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (6) WALL 4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (6) WINDOW 1
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (6) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (6) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (6) CEILING 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (7) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (7) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (7) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (7) WALL 4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (7) WINDOW 1
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (7) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (7) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (7) CEILING 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (8) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (8) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (8) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (8) WALL 4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (8) WINDOW 1
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (8) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (8) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (8) CEILING 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (9) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (9) WALL 2 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (9) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (9) WALL 4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (9) WINDOW 1
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (9) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (9) FLOOR 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NIEDRIG BEHEIZT LAGERN_ VERTEILEN UND VERKAUFEN (9) CEILING 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN WALL 2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=UNBEHEIZT SONSTIGE NUTZUNGEN WINDOW 1
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN WALL 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN FLOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN CEILING 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (10) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (10) WALL 2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (10) WINDOW 1
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (10) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (10) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (10) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (10) WALL 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (10) FLOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (10) CEILING 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (2) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (2) WALL 2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (2) WINDOW 1
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (2) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (2) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (2) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (2) WALL 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (2) FLOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (2) CEILING 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (3) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (3) WALL 2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (3) WINDOW 1
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (3) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (3) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (3) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (3) WALL 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (3) FLOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (3) CEILING 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (4) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (4) WALL 2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (4) WINDOW 1
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (4) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (4) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (4) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (4) WALL 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (4) FLOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (4) CEILING 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (5) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (5) WALL 2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (5) WINDOW 1
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (5) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (5) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (5) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (5) WALL 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (5) FLOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (5) CEILING 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (6) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (6) WALL 2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (6) WINDOW 1
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (6) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (6) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (6) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (6) WALL 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (6) FLOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (6) CEILING 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (7) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (7) WALL 2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (7) WINDOW 1
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (7) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (7) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (7) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (7) WALL 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (7) FLOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (7) CEILING 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (8) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (8) WALL 2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (8) WINDOW 1
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (8) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (8) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (8) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (8) WALL 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (8) FLOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (8) CEILING 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (9) WALL 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (9) WALL 2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (9) WINDOW 1
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (9) WINDOW 1 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (9) WALL 3 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (9) WALL 4 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (9) WALL 5 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (9) FLOOR 6 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=UNBEHEIZT SONSTIGE NUTZUNGEN (9) CEILING 7 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0

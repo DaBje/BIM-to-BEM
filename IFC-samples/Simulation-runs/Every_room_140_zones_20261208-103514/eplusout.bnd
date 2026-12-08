@@ -1,0 +1,1913 @@
+Program Version,EnergyPlus, Version 26.2.0-4bd7a1f26f, YMD=2026.12.08 10:35
+! This file shows details about the branches, nodes, and other
+! elements of the flow connections.
+! This file is intended for use in "debugging" potential problems
+! that may also be detected by the program, but may be more easily
+! identified by "eye".
+! This file is also intended to support software which draws a
+! schematic diagram of the HVAC system.
+! ===============================================================
+! #Nodes,<Number of Unique Nodes>
+ #Nodes,390
+! <Node>,<NodeNumber>,<Node Name>,<Node Fluid Type>,<# Times Node Referenced After Definition>
+ Node,1,01.0.2 _ KELLERRAUM-01-2 AIR NODE,Air,0
+ Node,2,01.0.2 _ KELLERRAUM-01-2 SUPPLY NODE,Air,1
+ Node,3,01.0.2 _ KELLERRAUM-01-2 RETURN NODE,Air,0
+ Node,4,01.0.3 _ FLUR-01-1 AIR NODE,Air,0
+ Node,5,01.0.3 _ FLUR-01-1 SUPPLY NODE,Air,1
+ Node,6,01.0.3 _ FLUR-01-1 RETURN NODE,Air,0
+ Node,7,01.1.1 _ WOHNEN _ KOCHEN-01-1 AIR NODE,Air,0
+ Node,8,01.1.1 _ WOHNEN _ KOCHEN-01-1 SUPPLY NODE,Air,1
+ Node,9,01.1.1 _ WOHNEN _ KOCHEN-01-1 RETURN NODE,Air,0
+ Node,10,01.1.2 _ WC-01-1 AIR NODE,Air,0
+ Node,11,01.1.2 _ WC-01-1 SUPPLY NODE,Air,1
+ Node,12,01.1.2 _ WC-01-1 RETURN NODE,Air,0
+ Node,13,01.1.3 _ FLUR-01-2 AIR NODE,Air,0
+ Node,14,01.1.3 _ FLUR-01-2 SUPPLY NODE,Air,1
+ Node,15,01.1.3 _ FLUR-01-2 RETURN NODE,Air,0
+ Node,16,1.2.1 _ ZIMMER-1-1 2 AIR NODE,Air,0
+ Node,17,1.2.1 _ ZIMMER-1-1 2 SUPPLY NODE,Air,1
+ Node,18,1.2.1 _ ZIMMER-1-1 2 RETURN NODE,Air,0
+ Node,19,1.2.1 _ ZIMMER-1-1 AIR NODE,Air,0
+ Node,20,1.2.1 _ ZIMMER-1-1 SUPPLY NODE,Air,1
+ Node,21,1.2.1 _ ZIMMER-1-1 RETURN NODE,Air,0
+ Node,22,1.2.2 _ ZIMMER-1-2 2 AIR NODE,Air,0
+ Node,23,1.2.2 _ ZIMMER-1-2 2 SUPPLY NODE,Air,1
+ Node,24,1.2.2 _ ZIMMER-1-2 2 RETURN NODE,Air,0
+ Node,25,1.2.2 _ ZIMMER-1-2 AIR NODE,Air,0
+ Node,26,1.2.2 _ ZIMMER-1-2 SUPPLY NODE,Air,1
+ Node,27,1.2.2 _ ZIMMER-1-2 RETURN NODE,Air,0
+ Node,28,1.2.3 _ BAD _ WC-1-1 2 AIR NODE,Air,0
+ Node,29,1.2.3 _ BAD _ WC-1-1 2 SUPPLY NODE,Air,1
+ Node,30,1.2.3 _ BAD _ WC-1-1 2 RETURN NODE,Air,0
+ Node,31,1.2.3 _ BAD _ WC-1-1 AIR NODE,Air,0
+ Node,32,1.2.3 _ BAD _ WC-1-1 SUPPLY NODE,Air,1
+ Node,33,1.2.3 _ BAD _ WC-1-1 RETURN NODE,Air,0
+ Node,34,1.2.4 _ FLUR-1-3 2 AIR NODE,Air,0
+ Node,35,1.2.4 _ FLUR-1-3 2 SUPPLY NODE,Air,1
+ Node,36,1.2.4 _ FLUR-1-3 2 RETURN NODE,Air,0
+ Node,37,1.2.4 _ FLUR-1-3 AIR NODE,Air,0
+ Node,38,1.2.4 _ FLUR-1-3 SUPPLY NODE,Air,1
+ Node,39,1.2.4 _ FLUR-1-3 RETURN NODE,Air,0
+ Node,40,1.3.1 _ ZIMMER-1-3 2 AIR NODE,Air,0
+ Node,41,1.3.1 _ ZIMMER-1-3 2 SUPPLY NODE,Air,1
+ Node,42,1.3.1 _ ZIMMER-1-3 2 RETURN NODE,Air,0
+ Node,43,1.3.1 _ ZIMMER-1-3 AIR NODE,Air,0
+ Node,44,1.3.1 _ ZIMMER-1-3 SUPPLY NODE,Air,1
+ Node,45,1.3.1 _ ZIMMER-1-3 RETURN NODE,Air,0
+ Node,46,1.3.2 _ ZIMMER-1-4 2 AIR NODE,Air,0
+ Node,47,1.3.2 _ ZIMMER-1-4 2 SUPPLY NODE,Air,1
+ Node,48,1.3.2 _ ZIMMER-1-4 2 RETURN NODE,Air,0
+ Node,49,1.3.2 _ ZIMMER-1-4 AIR NODE,Air,0
+ Node,50,1.3.2 _ ZIMMER-1-4 SUPPLY NODE,Air,1
+ Node,51,1.3.2 _ ZIMMER-1-4 RETURN NODE,Air,0
+ Node,52,1.3.3 _ BAD _ WC-1-1 2 AIR NODE,Air,0
+ Node,53,1.3.3 _ BAD _ WC-1-1 2 SUPPLY NODE,Air,1
+ Node,54,1.3.3 _ BAD _ WC-1-1 2 RETURN NODE,Air,0
+ Node,55,1.3.3 _ BAD _ WC-1-1 AIR NODE,Air,0
+ Node,56,1.3.3 _ BAD _ WC-1-1 SUPPLY NODE,Air,1
+ Node,57,1.3.3 _ BAD _ WC-1-1 RETURN NODE,Air,0
+ Node,58,1.3.4 _ FLUR-1-4 2 AIR NODE,Air,0
+ Node,59,1.3.4 _ FLUR-1-4 2 SUPPLY NODE,Air,1
+ Node,60,1.3.4 _ FLUR-1-4 2 RETURN NODE,Air,0
+ Node,61,1.3.4 _ FLUR-1-4 AIR NODE,Air,0
+ Node,62,1.3.4 _ FLUR-1-4 SUPPLY NODE,Air,1
+ Node,63,1.3.4 _ FLUR-1-4 RETURN NODE,Air,0
+ Node,64,02.0.2 _ KELLERRAUM-02-2 AIR NODE,Air,0
+ Node,65,02.0.2 _ KELLERRAUM-02-2 SUPPLY NODE,Air,1
+ Node,66,02.0.2 _ KELLERRAUM-02-2 RETURN NODE,Air,0
+ Node,67,02.0.3 _ FLUR-02-1 AIR NODE,Air,0
+ Node,68,02.0.3 _ FLUR-02-1 SUPPLY NODE,Air,1
+ Node,69,02.0.3 _ FLUR-02-1 RETURN NODE,Air,0
+ Node,70,02.1.1 _ WOHNEN _ KOCHEN-02-1 AIR NODE,Air,0
+ Node,71,02.1.1 _ WOHNEN _ KOCHEN-02-1 SUPPLY NODE,Air,1
+ Node,72,02.1.1 _ WOHNEN _ KOCHEN-02-1 RETURN NODE,Air,0
+ Node,73,02.1.2 _ WC-02-1 AIR NODE,Air,0
+ Node,74,02.1.2 _ WC-02-1 SUPPLY NODE,Air,1
+ Node,75,02.1.2 _ WC-02-1 RETURN NODE,Air,0
+ Node,76,02.1.3 _ FLUR-02-2 AIR NODE,Air,0
+ Node,77,02.1.3 _ FLUR-02-2 SUPPLY NODE,Air,1
+ Node,78,02.1.3 _ FLUR-02-2 RETURN NODE,Air,0
+ Node,79,2.2.1 _ ZIMMER-2-1 2 AIR NODE,Air,0
+ Node,80,2.2.1 _ ZIMMER-2-1 2 SUPPLY NODE,Air,1
+ Node,81,2.2.1 _ ZIMMER-2-1 2 RETURN NODE,Air,0
+ Node,82,2.2.1 _ ZIMMER-2-1 AIR NODE,Air,0
+ Node,83,2.2.1 _ ZIMMER-2-1 SUPPLY NODE,Air,1
+ Node,84,2.2.1 _ ZIMMER-2-1 RETURN NODE,Air,0
+ Node,85,2.2.2 _ ZIMMER-2-2 2 AIR NODE,Air,0
+ Node,86,2.2.2 _ ZIMMER-2-2 2 SUPPLY NODE,Air,1
+ Node,87,2.2.2 _ ZIMMER-2-2 2 RETURN NODE,Air,0
+ Node,88,2.2.2 _ ZIMMER-2-2 AIR NODE,Air,0
+ Node,89,2.2.2 _ ZIMMER-2-2 SUPPLY NODE,Air,1
+ Node,90,2.2.2 _ ZIMMER-2-2 RETURN NODE,Air,0
+ Node,91,2.2.3 _ BAD _ WC-2-1 2 AIR NODE,Air,0
+ Node,92,2.2.3 _ BAD _ WC-2-1 2 SUPPLY NODE,Air,1
+ Node,93,2.2.3 _ BAD _ WC-2-1 2 RETURN NODE,Air,0
+ Node,94,2.2.3 _ BAD _ WC-2-1 AIR NODE,Air,0
+ Node,95,2.2.3 _ BAD _ WC-2-1 SUPPLY NODE,Air,1
+ Node,96,2.2.3 _ BAD _ WC-2-1 RETURN NODE,Air,0
+ Node,97,2.2.4 _ FLUR-2-3 2 AIR NODE,Air,0
+ Node,98,2.2.4 _ FLUR-2-3 2 SUPPLY NODE,Air,1
+ Node,99,2.2.4 _ FLUR-2-3 2 RETURN NODE,Air,0
+ Node,100,2.2.4 _ FLUR-2-3 AIR NODE,Air,0
+ Node,101,2.2.4 _ FLUR-2-3 SUPPLY NODE,Air,1
+ Node,102,2.2.4 _ FLUR-2-3 RETURN NODE,Air,0
+ Node,103,2.3.1 _ ZIMMER-2-3 2 AIR NODE,Air,0
+ Node,104,2.3.1 _ ZIMMER-2-3 2 SUPPLY NODE,Air,1
+ Node,105,2.3.1 _ ZIMMER-2-3 2 RETURN NODE,Air,0
+ Node,106,2.3.1 _ ZIMMER-2-3 AIR NODE,Air,0
+ Node,107,2.3.1 _ ZIMMER-2-3 SUPPLY NODE,Air,1
+ Node,108,2.3.1 _ ZIMMER-2-3 RETURN NODE,Air,0
+ Node,109,2.3.2 _ ZIMMER-2-4 2 AIR NODE,Air,0
+ Node,110,2.3.2 _ ZIMMER-2-4 2 SUPPLY NODE,Air,1
+ Node,111,2.3.2 _ ZIMMER-2-4 2 RETURN NODE,Air,0
+ Node,112,2.3.2 _ ZIMMER-2-4 AIR NODE,Air,0
+ Node,113,2.3.2 _ ZIMMER-2-4 SUPPLY NODE,Air,1
+ Node,114,2.3.2 _ ZIMMER-2-4 RETURN NODE,Air,0
+ Node,115,2.3.3 _ BAD _ WC-2-1 2 AIR NODE,Air,0
+ Node,116,2.3.3 _ BAD _ WC-2-1 2 SUPPLY NODE,Air,1
+ Node,117,2.3.3 _ BAD _ WC-2-1 2 RETURN NODE,Air,0
+ Node,118,2.3.3 _ BAD _ WC-2-1 AIR NODE,Air,0
+ Node,119,2.3.3 _ BAD _ WC-2-1 SUPPLY NODE,Air,1
+ Node,120,2.3.3 _ BAD _ WC-2-1 RETURN NODE,Air,0
+ Node,121,2.3.4 _ FLUR-2-4 2 AIR NODE,Air,0
+ Node,122,2.3.4 _ FLUR-2-4 2 SUPPLY NODE,Air,1
+ Node,123,2.3.4 _ FLUR-2-4 2 RETURN NODE,Air,0
+ Node,124,2.3.4 _ FLUR-2-4 AIR NODE,Air,0
+ Node,125,2.3.4 _ FLUR-2-4 SUPPLY NODE,Air,1
+ Node,126,2.3.4 _ FLUR-2-4 RETURN NODE,Air,0
+ Node,127,03.0.2 _ KELLERRAUM-03-2 AIR NODE,Air,0
+ Node,128,03.0.2 _ KELLERRAUM-03-2 SUPPLY NODE,Air,1
+ Node,129,03.0.2 _ KELLERRAUM-03-2 RETURN NODE,Air,0
+ Node,130,03.0.3 _ FLUR-03-1 AIR NODE,Air,0
+ Node,131,03.0.3 _ FLUR-03-1 SUPPLY NODE,Air,1
+ Node,132,03.0.3 _ FLUR-03-1 RETURN NODE,Air,0
+ Node,133,03.1.1 _ WOHNEN _ KOCHEN-03-1 AIR NODE,Air,0
+ Node,134,03.1.1 _ WOHNEN _ KOCHEN-03-1 SUPPLY NODE,Air,1
+ Node,135,03.1.1 _ WOHNEN _ KOCHEN-03-1 RETURN NODE,Air,0
+ Node,136,03.1.2 _ WC-03-1 AIR NODE,Air,0
+ Node,137,03.1.2 _ WC-03-1 SUPPLY NODE,Air,1
+ Node,138,03.1.2 _ WC-03-1 RETURN NODE,Air,0
+ Node,139,03.1.3 _ FLUR-03-2 AIR NODE,Air,0
+ Node,140,03.1.3 _ FLUR-03-2 SUPPLY NODE,Air,1
+ Node,141,03.1.3 _ FLUR-03-2 RETURN NODE,Air,0
+ Node,142,3.2.1 _ ZIMMER-3-1 2 AIR NODE,Air,0
+ Node,143,3.2.1 _ ZIMMER-3-1 2 SUPPLY NODE,Air,1
+ Node,144,3.2.1 _ ZIMMER-3-1 2 RETURN NODE,Air,0
+ Node,145,3.2.1 _ ZIMMER-3-1 AIR NODE,Air,0
+ Node,146,3.2.1 _ ZIMMER-3-1 SUPPLY NODE,Air,1
+ Node,147,3.2.1 _ ZIMMER-3-1 RETURN NODE,Air,0
+ Node,148,3.2.2 _ ZIMMER-3-2 2 AIR NODE,Air,0
+ Node,149,3.2.2 _ ZIMMER-3-2 2 SUPPLY NODE,Air,1
+ Node,150,3.2.2 _ ZIMMER-3-2 2 RETURN NODE,Air,0
+ Node,151,3.2.2 _ ZIMMER-3-2 AIR NODE,Air,0
+ Node,152,3.2.2 _ ZIMMER-3-2 SUPPLY NODE,Air,1
+ Node,153,3.2.2 _ ZIMMER-3-2 RETURN NODE,Air,0
+ Node,154,3.2.3 _ BAD _ WC-3-1 2 AIR NODE,Air,0
+ Node,155,3.2.3 _ BAD _ WC-3-1 2 SUPPLY NODE,Air,1
+ Node,156,3.2.3 _ BAD _ WC-3-1 2 RETURN NODE,Air,0
+ Node,157,3.2.3 _ BAD _ WC-3-1 AIR NODE,Air,0
+ Node,158,3.2.3 _ BAD _ WC-3-1 SUPPLY NODE,Air,1
+ Node,159,3.2.3 _ BAD _ WC-3-1 RETURN NODE,Air,0
+ Node,160,3.2.4 _ FLUR-3-3 2 AIR NODE,Air,0
+ Node,161,3.2.4 _ FLUR-3-3 2 SUPPLY NODE,Air,1
+ Node,162,3.2.4 _ FLUR-3-3 2 RETURN NODE,Air,0
+ Node,163,3.2.4 _ FLUR-3-3 AIR NODE,Air,0
+ Node,164,3.2.4 _ FLUR-3-3 SUPPLY NODE,Air,1
+ Node,165,3.2.4 _ FLUR-3-3 RETURN NODE,Air,0
+ Node,166,3.3.1 _ ZIMMER-3-3 2 AIR NODE,Air,0
+ Node,167,3.3.1 _ ZIMMER-3-3 2 SUPPLY NODE,Air,1
+ Node,168,3.3.1 _ ZIMMER-3-3 2 RETURN NODE,Air,0
+ Node,169,3.3.1 _ ZIMMER-3-3 AIR NODE,Air,0
+ Node,170,3.3.1 _ ZIMMER-3-3 SUPPLY NODE,Air,1
+ Node,171,3.3.1 _ ZIMMER-3-3 RETURN NODE,Air,0
+ Node,172,3.3.2 _ ZIMMER-3-4 2 AIR NODE,Air,0
+ Node,173,3.3.2 _ ZIMMER-3-4 2 SUPPLY NODE,Air,1
+ Node,174,3.3.2 _ ZIMMER-3-4 2 RETURN NODE,Air,0
+ Node,175,3.3.2 _ ZIMMER-3-4 AIR NODE,Air,0
+ Node,176,3.3.2 _ ZIMMER-3-4 SUPPLY NODE,Air,1
+ Node,177,3.3.2 _ ZIMMER-3-4 RETURN NODE,Air,0
+ Node,178,3.3.3 _ BAD _ WC-3-1 2 AIR NODE,Air,0
+ Node,179,3.3.3 _ BAD _ WC-3-1 2 SUPPLY NODE,Air,1
+ Node,180,3.3.3 _ BAD _ WC-3-1 2 RETURN NODE,Air,0
+ Node,181,3.3.3 _ BAD _ WC-3-1 AIR NODE,Air,0
+ Node,182,3.3.3 _ BAD _ WC-3-1 SUPPLY NODE,Air,1
+ Node,183,3.3.3 _ BAD _ WC-3-1 RETURN NODE,Air,0
+ Node,184,3.3.4 _ FLUR-3-4 2 AIR NODE,Air,0
+ Node,185,3.3.4 _ FLUR-3-4 2 SUPPLY NODE,Air,1
+ Node,186,3.3.4 _ FLUR-3-4 2 RETURN NODE,Air,0
+ Node,187,3.3.4 _ FLUR-3-4 AIR NODE,Air,0
+ Node,188,3.3.4 _ FLUR-3-4 SUPPLY NODE,Air,1
+ Node,189,3.3.4 _ FLUR-3-4 RETURN NODE,Air,0
+ Node,190,04.0.2 _ KELLERRAUM-04-2 AIR NODE,Air,0
+ Node,191,04.0.2 _ KELLERRAUM-04-2 SUPPLY NODE,Air,1
+ Node,192,04.0.2 _ KELLERRAUM-04-2 RETURN NODE,Air,0
+ Node,193,04.0.3 _ FLUR-04-1 AIR NODE,Air,0
+ Node,194,04.0.3 _ FLUR-04-1 SUPPLY NODE,Air,1
+ Node,195,04.0.3 _ FLUR-04-1 RETURN NODE,Air,0
+ Node,196,04.1.1 _ WOHNEN _ KOCHEN-04-1 AIR NODE,Air,0
+ Node,197,04.1.1 _ WOHNEN _ KOCHEN-04-1 SUPPLY NODE,Air,1
+ Node,198,04.1.1 _ WOHNEN _ KOCHEN-04-1 RETURN NODE,Air,0
+ Node,199,04.1.2 _ WC-04-1 AIR NODE,Air,0
+ Node,200,04.1.2 _ WC-04-1 SUPPLY NODE,Air,1
+ Node,201,04.1.2 _ WC-04-1 RETURN NODE,Air,0
+ Node,202,04.1.3 _ FLUR-04-2 AIR NODE,Air,0
+ Node,203,04.1.3 _ FLUR-04-2 SUPPLY NODE,Air,1
+ Node,204,04.1.3 _ FLUR-04-2 RETURN NODE,Air,0
+ Node,205,4.2.1 _ ZIMMER-4-1 2 AIR NODE,Air,0
+ Node,206,4.2.1 _ ZIMMER-4-1 2 SUPPLY NODE,Air,1
+ Node,207,4.2.1 _ ZIMMER-4-1 2 RETURN NODE,Air,0
+ Node,208,4.2.1 _ ZIMMER-4-1 AIR NODE,Air,0
+ Node,209,4.2.1 _ ZIMMER-4-1 SUPPLY NODE,Air,1
+ Node,210,4.2.1 _ ZIMMER-4-1 RETURN NODE,Air,0
+ Node,211,4.2.2 _ ZIMMER-4-2 2 AIR NODE,Air,0
+ Node,212,4.2.2 _ ZIMMER-4-2 2 SUPPLY NODE,Air,1
+ Node,213,4.2.2 _ ZIMMER-4-2 2 RETURN NODE,Air,0
+ Node,214,4.2.2 _ ZIMMER-4-2 AIR NODE,Air,0
+ Node,215,4.2.2 _ ZIMMER-4-2 SUPPLY NODE,Air,1
+ Node,216,4.2.2 _ ZIMMER-4-2 RETURN NODE,Air,0
+ Node,217,4.2.3 _ BAD _ WC-4-1 2 AIR NODE,Air,0
+ Node,218,4.2.3 _ BAD _ WC-4-1 2 SUPPLY NODE,Air,1
+ Node,219,4.2.3 _ BAD _ WC-4-1 2 RETURN NODE,Air,0
+ Node,220,4.2.3 _ BAD _ WC-4-1 AIR NODE,Air,0
+ Node,221,4.2.3 _ BAD _ WC-4-1 SUPPLY NODE,Air,1
+ Node,222,4.2.3 _ BAD _ WC-4-1 RETURN NODE,Air,0
+ Node,223,4.2.4 _ FLUR-4-3 2 AIR NODE,Air,0
+ Node,224,4.2.4 _ FLUR-4-3 2 SUPPLY NODE,Air,1
+ Node,225,4.2.4 _ FLUR-4-3 2 RETURN NODE,Air,0
+ Node,226,4.2.4 _ FLUR-4-3 AIR NODE,Air,0
+ Node,227,4.2.4 _ FLUR-4-3 SUPPLY NODE,Air,1
+ Node,228,4.2.4 _ FLUR-4-3 RETURN NODE,Air,0
+ Node,229,4.3.1 _ ZIMMER-4-3 2 AIR NODE,Air,0
+ Node,230,4.3.1 _ ZIMMER-4-3 2 SUPPLY NODE,Air,1
+ Node,231,4.3.1 _ ZIMMER-4-3 2 RETURN NODE,Air,0
+ Node,232,4.3.1 _ ZIMMER-4-3 AIR NODE,Air,0
+ Node,233,4.3.1 _ ZIMMER-4-3 SUPPLY NODE,Air,1
+ Node,234,4.3.1 _ ZIMMER-4-3 RETURN NODE,Air,0
+ Node,235,4.3.2 _ ZIMMER-4-4 2 AIR NODE,Air,0
+ Node,236,4.3.2 _ ZIMMER-4-4 2 SUPPLY NODE,Air,1
+ Node,237,4.3.2 _ ZIMMER-4-4 2 RETURN NODE,Air,0
+ Node,238,4.3.2 _ ZIMMER-4-4 AIR NODE,Air,0
+ Node,239,4.3.2 _ ZIMMER-4-4 SUPPLY NODE,Air,1
+ Node,240,4.3.2 _ ZIMMER-4-4 RETURN NODE,Air,0
+ Node,241,4.3.3 _ BAD _ WC-4-1 2 AIR NODE,Air,0
+ Node,242,4.3.3 _ BAD _ WC-4-1 2 SUPPLY NODE,Air,1
+ Node,243,4.3.3 _ BAD _ WC-4-1 2 RETURN NODE,Air,0
+ Node,244,4.3.3 _ BAD _ WC-4-1 AIR NODE,Air,0
+ Node,245,4.3.3 _ BAD _ WC-4-1 SUPPLY NODE,Air,1
+ Node,246,4.3.3 _ BAD _ WC-4-1 RETURN NODE,Air,0
+ Node,247,4.3.4 _ FLUR-4-4 2 AIR NODE,Air,0
+ Node,248,4.3.4 _ FLUR-4-4 2 SUPPLY NODE,Air,1
+ Node,249,4.3.4 _ FLUR-4-4 2 RETURN NODE,Air,0
+ Node,250,4.3.4 _ FLUR-4-4 AIR NODE,Air,0
+ Node,251,4.3.4 _ FLUR-4-4 SUPPLY NODE,Air,1
+ Node,252,4.3.4 _ FLUR-4-4 RETURN NODE,Air,0
+ Node,253,05.0.2 _ KELLERRAUM-05-2 AIR NODE,Air,0
+ Node,254,05.0.2 _ KELLERRAUM-05-2 SUPPLY NODE,Air,1
+ Node,255,05.0.2 _ KELLERRAUM-05-2 RETURN NODE,Air,0
+ Node,256,05.0.3 _ FLUR-05-1 AIR NODE,Air,0
+ Node,257,05.0.3 _ FLUR-05-1 SUPPLY NODE,Air,1
+ Node,258,05.0.3 _ FLUR-05-1 RETURN NODE,Air,0
+ Node,259,05.1.1 _ WOHNEN _ KOCHEN-05-1 AIR NODE,Air,0
+ Node,260,05.1.1 _ WOHNEN _ KOCHEN-05-1 SUPPLY NODE,Air,1
+ Node,261,05.1.1 _ WOHNEN _ KOCHEN-05-1 RETURN NODE,Air,0
+ Node,262,05.1.2 _ WC-05-1 AIR NODE,Air,0
+ Node,263,05.1.2 _ WC-05-1 SUPPLY NODE,Air,1
+ Node,264,05.1.2 _ WC-05-1 RETURN NODE,Air,0
+ Node,265,05.1.3 _ FLUR-05-2 AIR NODE,Air,0
+ Node,266,05.1.3 _ FLUR-05-2 SUPPLY NODE,Air,1
+ Node,267,05.1.3 _ FLUR-05-2 RETURN NODE,Air,0
+ Node,268,5.1.1 _ WOHNEN _ KOCHEN-5-1 AIR NODE,Air,0
+ Node,269,5.1.1 _ WOHNEN _ KOCHEN-5-1 SUPPLY NODE,Air,1
+ Node,270,5.1.1 _ WOHNEN _ KOCHEN-5-1 RETURN NODE,Air,0
+ Node,271,5.2.1 _ ZIMMER-5-1 2 AIR NODE,Air,0
+ Node,272,5.2.1 _ ZIMMER-5-1 2 SUPPLY NODE,Air,1
+ Node,273,5.2.1 _ ZIMMER-5-1 2 RETURN NODE,Air,0
+ Node,274,5.2.1 _ ZIMMER-5-1 AIR NODE,Air,0
+ Node,275,5.2.1 _ ZIMMER-5-1 SUPPLY NODE,Air,1
+ Node,276,5.2.1 _ ZIMMER-5-1 RETURN NODE,Air,0
+ Node,277,5.2.2 _ ZIMMER-5-2 2 AIR NODE,Air,0
+ Node,278,5.2.2 _ ZIMMER-5-2 2 SUPPLY NODE,Air,1
+ Node,279,5.2.2 _ ZIMMER-5-2 2 RETURN NODE,Air,0
+ Node,280,5.2.2 _ ZIMMER-5-2 AIR NODE,Air,0
+ Node,281,5.2.2 _ ZIMMER-5-2 SUPPLY NODE,Air,1
+ Node,282,5.2.2 _ ZIMMER-5-2 RETURN NODE,Air,0
+ Node,283,5.2.3 _ BAD _ WC-5-1 2 AIR NODE,Air,0
+ Node,284,5.2.3 _ BAD _ WC-5-1 2 SUPPLY NODE,Air,1
+ Node,285,5.2.3 _ BAD _ WC-5-1 2 RETURN NODE,Air,0
+ Node,286,5.2.3 _ BAD _ WC-5-1 AIR NODE,Air,0
+ Node,287,5.2.3 _ BAD _ WC-5-1 SUPPLY NODE,Air,1
+ Node,288,5.2.3 _ BAD _ WC-5-1 RETURN NODE,Air,0
+ Node,289,5.2.4 _ FLUR-5-3 2 AIR NODE,Air,0
+ Node,290,5.2.4 _ FLUR-5-3 2 SUPPLY NODE,Air,1
+ Node,291,5.2.4 _ FLUR-5-3 2 RETURN NODE,Air,0
+ Node,292,5.2.4 _ FLUR-5-3 AIR NODE,Air,0
+ Node,293,5.2.4 _ FLUR-5-3 SUPPLY NODE,Air,1
+ Node,294,5.2.4 _ FLUR-5-3 RETURN NODE,Air,0
+ Node,295,5.3.1 _ ZIMMER-5-3 2 AIR NODE,Air,0
+ Node,296,5.3.1 _ ZIMMER-5-3 2 SUPPLY NODE,Air,1
+ Node,297,5.3.1 _ ZIMMER-5-3 2 RETURN NODE,Air,0
+ Node,298,5.3.1 _ ZIMMER-5-3 AIR NODE,Air,0
+ Node,299,5.3.1 _ ZIMMER-5-3 SUPPLY NODE,Air,1
+ Node,300,5.3.1 _ ZIMMER-5-3 RETURN NODE,Air,0
+ Node,301,5.3.2 _ ZIMMER-5-4 2 AIR NODE,Air,0
+ Node,302,5.3.2 _ ZIMMER-5-4 2 SUPPLY NODE,Air,1
+ Node,303,5.3.2 _ ZIMMER-5-4 2 RETURN NODE,Air,0
+ Node,304,5.3.2 _ ZIMMER-5-4 AIR NODE,Air,0
+ Node,305,5.3.2 _ ZIMMER-5-4 SUPPLY NODE,Air,1
+ Node,306,5.3.2 _ ZIMMER-5-4 RETURN NODE,Air,0
+ Node,307,5.3.3 _ BAD _ WC-5-1 2 AIR NODE,Air,0
+ Node,308,5.3.3 _ BAD _ WC-5-1 2 SUPPLY NODE,Air,1
+ Node,309,5.3.3 _ BAD _ WC-5-1 2 RETURN NODE,Air,0
+ Node,310,5.3.3 _ BAD _ WC-5-1 AIR NODE,Air,0
+ Node,311,5.3.3 _ BAD _ WC-5-1 SUPPLY NODE,Air,1
+ Node,312,5.3.3 _ BAD _ WC-5-1 RETURN NODE,Air,0
+ Node,313,5.3.4 _ FLUR-5-4 2 AIR NODE,Air,0
+ Node,314,5.3.4 _ FLUR-5-4 2 SUPPLY NODE,Air,1
+ Node,315,5.3.4 _ FLUR-5-4 2 RETURN NODE,Air,0
+ Node,316,5.3.4 _ FLUR-5-4 AIR NODE,Air,0
+ Node,317,5.3.4 _ FLUR-5-4 SUPPLY NODE,Air,1
+ Node,318,5.3.4 _ FLUR-5-4 RETURN NODE,Air,0
+ Node,319,06.0.2 _ KELLERRAUM-06-2 AIR NODE,Air,0
+ Node,320,06.0.2 _ KELLERRAUM-06-2 SUPPLY NODE,Air,1
+ Node,321,06.0.2 _ KELLERRAUM-06-2 RETURN NODE,Air,0
+ Node,322,06.0.3 _ FLUR-06-1 AIR NODE,Air,0
+ Node,323,06.0.3 _ FLUR-06-1 SUPPLY NODE,Air,1
+ Node,324,06.0.3 _ FLUR-06-1 RETURN NODE,Air,0
+ Node,325,06.1.1 _ WOHNEN _ KOCHEN-06-1 AIR NODE,Air,0
+ Node,326,06.1.1 _ WOHNEN _ KOCHEN-06-1 SUPPLY NODE,Air,1
+ Node,327,06.1.1 _ WOHNEN _ KOCHEN-06-1 RETURN NODE,Air,0
+ Node,328,06.1.2 _ WC-06-1 AIR NODE,Air,0
+ Node,329,06.1.2 _ WC-06-1 SUPPLY NODE,Air,1
+ Node,330,06.1.2 _ WC-06-1 RETURN NODE,Air,0
+ Node,331,06.1.3 _ FLUR-06-2 AIR NODE,Air,0
+ Node,332,06.1.3 _ FLUR-06-2 SUPPLY NODE,Air,1
+ Node,333,06.1.3 _ FLUR-06-2 RETURN NODE,Air,0
+ Node,334,07.0.2 _ KELLERRAUM-07-2 AIR NODE,Air,0
+ Node,335,07.0.2 _ KELLERRAUM-07-2 SUPPLY NODE,Air,1
+ Node,336,07.0.2 _ KELLERRAUM-07-2 RETURN NODE,Air,0
+ Node,337,07.0.3 _ FLUR-07-1 AIR NODE,Air,0
+ Node,338,07.0.3 _ FLUR-07-1 SUPPLY NODE,Air,1
+ Node,339,07.0.3 _ FLUR-07-1 RETURN NODE,Air,0
+ Node,340,07.1.2 _ WC-07-1 AIR NODE,Air,0
+ Node,341,07.1.2 _ WC-07-1 SUPPLY NODE,Air,1
+ Node,342,07.1.2 _ WC-07-1 RETURN NODE,Air,0
+ Node,343,07.1.3 _ FLUR-07-2 AIR NODE,Air,0
+ Node,344,07.1.3 _ FLUR-07-2 SUPPLY NODE,Air,1
+ Node,345,07.1.3 _ FLUR-07-2 RETURN NODE,Air,0
+ Node,346,08.0.2 _ KELLERRAUM-08-2 AIR NODE,Air,0
+ Node,347,08.0.2 _ KELLERRAUM-08-2 SUPPLY NODE,Air,1
+ Node,348,08.0.2 _ KELLERRAUM-08-2 RETURN NODE,Air,0
+ Node,349,08.0.3 _ FLUR-08-1 AIR NODE,Air,0
+ Node,350,08.0.3 _ FLUR-08-1 SUPPLY NODE,Air,1
+ Node,351,08.0.3 _ FLUR-08-1 RETURN NODE,Air,0
+ Node,352,08.1.1 _ WOHNEN _ KOCHEN-08-1 AIR NODE,Air,0
+ Node,353,08.1.1 _ WOHNEN _ KOCHEN-08-1 SUPPLY NODE,Air,1
+ Node,354,08.1.1 _ WOHNEN _ KOCHEN-08-1 RETURN NODE,Air,0
+ Node,355,08.1.2 _ WC-08-1 AIR NODE,Air,0
+ Node,356,08.1.2 _ WC-08-1 SUPPLY NODE,Air,1
+ Node,357,08.1.2 _ WC-08-1 RETURN NODE,Air,0
+ Node,358,08.1.3 _ FLUR-08-2 AIR NODE,Air,0
+ Node,359,08.1.3 _ FLUR-08-2 SUPPLY NODE,Air,1
+ Node,360,08.1.3 _ FLUR-08-2 RETURN NODE,Air,0
+ Node,361,09.0.2 _ KELLERRAUM-09-2 AIR NODE,Air,0
+ Node,362,09.0.2 _ KELLERRAUM-09-2 SUPPLY NODE,Air,1
+ Node,363,09.0.2 _ KELLERRAUM-09-2 RETURN NODE,Air,0
+ Node,364,09.0.3 _ FLUR-09-1 AIR NODE,Air,0
+ Node,365,09.0.3 _ FLUR-09-1 SUPPLY NODE,Air,1
+ Node,366,09.0.3 _ FLUR-09-1 RETURN NODE,Air,0
+ Node,367,09.1.1 _ WOHNEN _ KOCHEN-09-1 AIR NODE,Air,0
+ Node,368,09.1.1 _ WOHNEN _ KOCHEN-09-1 SUPPLY NODE,Air,1
+ Node,369,09.1.1 _ WOHNEN _ KOCHEN-09-1 RETURN NODE,Air,0
+ Node,370,09.1.2 _ WC-09-1 AIR NODE,Air,0
+ Node,371,09.1.2 _ WC-09-1 SUPPLY NODE,Air,1
+ Node,372,09.1.2 _ WC-09-1 RETURN NODE,Air,0
+ Node,373,10.0.2 _ KELLERRAUM-10-2 AIR NODE,Air,0
+ Node,374,10.0.2 _ KELLERRAUM-10-2 SUPPLY NODE,Air,1
+ Node,375,10.0.2 _ KELLERRAUM-10-2 RETURN NODE,Air,0
+ Node,376,10.0.3 _ FLUR-10-1 AIR NODE,Air,0
+ Node,377,10.0.3 _ FLUR-10-1 SUPPLY NODE,Air,1
+ Node,378,10.0.3 _ FLUR-10-1 RETURN NODE,Air,0
+ Node,379,10.1.2 _ WC-10-1 AIR NODE,Air,0
+ Node,380,10.1.2 _ WC-10-1 SUPPLY NODE,Air,1
+ Node,381,10.1.2 _ WC-10-1 RETURN NODE,Air,0
+ Node,382,10.1.3 _ FLUR-10-2 2 AIR NODE,Air,0
+ Node,383,10.1.3 _ FLUR-10-2 2 SUPPLY NODE,Air,1
+ Node,384,10.1.3 _ FLUR-10-2 2 RETURN NODE,Air,0
+ Node,385,10.1.3 _ FLUR-10-2 AIR NODE,Air,0
+ Node,386,10.1.3 _ FLUR-10-2 SUPPLY NODE,Air,1
+ Node,387,10.1.3 _ FLUR-10-2 RETURN NODE,Air,0
+ Node,388,067.1.1 _ WOHNEN _ KOCHEN-07-1 AIR NODE,Air,0
+ Node,389,067.1.1 _ WOHNEN _ KOCHEN-07-1 SUPPLY NODE,Air,1
+ Node,390,067.1.1 _ WOHNEN _ KOCHEN-07-1 RETURN NODE,Air,0
+! ===============================================================
+! Suspicious nodes have 0 references.  It is normal for some nodes, however.
+! Listing nodes with 0 references (culled from previous list):
+! <Suspicious Node>,<NodeNumber>,<Node Name>,<Node Fluid Type>,<# Times Node Referenced After Definition>
+ Suspicious Node,1,01.0.2 _ KELLERRAUM-01-2 AIR NODE,Air,0
+ Suspicious Node,3,01.0.2 _ KELLERRAUM-01-2 RETURN NODE,Air,0
+ Suspicious Node,4,01.0.3 _ FLUR-01-1 AIR NODE,Air,0
+ Suspicious Node,6,01.0.3 _ FLUR-01-1 RETURN NODE,Air,0
+ Suspicious Node,7,01.1.1 _ WOHNEN _ KOCHEN-01-1 AIR NODE,Air,0
+ Suspicious Node,9,01.1.1 _ WOHNEN _ KOCHEN-01-1 RETURN NODE,Air,0
+ Suspicious Node,10,01.1.2 _ WC-01-1 AIR NODE,Air,0
+ Suspicious Node,12,01.1.2 _ WC-01-1 RETURN NODE,Air,0
+ Suspicious Node,13,01.1.3 _ FLUR-01-2 AIR NODE,Air,0
+ Suspicious Node,15,01.1.3 _ FLUR-01-2 RETURN NODE,Air,0
+ Suspicious Node,16,1.2.1 _ ZIMMER-1-1 2 AIR NODE,Air,0
+ Suspicious Node,18,1.2.1 _ ZIMMER-1-1 2 RETURN NODE,Air,0
+ Suspicious Node,19,1.2.1 _ ZIMMER-1-1 AIR NODE,Air,0
+ Suspicious Node,21,1.2.1 _ ZIMMER-1-1 RETURN NODE,Air,0
+ Suspicious Node,22,1.2.2 _ ZIMMER-1-2 2 AIR NODE,Air,0
+ Suspicious Node,24,1.2.2 _ ZIMMER-1-2 2 RETURN NODE,Air,0
+ Suspicious Node,25,1.2.2 _ ZIMMER-1-2 AIR NODE,Air,0
+ Suspicious Node,27,1.2.2 _ ZIMMER-1-2 RETURN NODE,Air,0
+ Suspicious Node,28,1.2.3 _ BAD _ WC-1-1 2 AIR NODE,Air,0
+ Suspicious Node,30,1.2.3 _ BAD _ WC-1-1 2 RETURN NODE,Air,0
+ Suspicious Node,31,1.2.3 _ BAD _ WC-1-1 AIR NODE,Air,0
+ Suspicious Node,33,1.2.3 _ BAD _ WC-1-1 RETURN NODE,Air,0
+ Suspicious Node,34,1.2.4 _ FLUR-1-3 2 AIR NODE,Air,0
+ Suspicious Node,36,1.2.4 _ FLUR-1-3 2 RETURN NODE,Air,0
+ Suspicious Node,37,1.2.4 _ FLUR-1-3 AIR NODE,Air,0
+ Suspicious Node,39,1.2.4 _ FLUR-1-3 RETURN NODE,Air,0
+ Suspicious Node,40,1.3.1 _ ZIMMER-1-3 2 AIR NODE,Air,0
+ Suspicious Node,42,1.3.1 _ ZIMMER-1-3 2 RETURN NODE,Air,0
+ Suspicious Node,43,1.3.1 _ ZIMMER-1-3 AIR NODE,Air,0
+ Suspicious Node,45,1.3.1 _ ZIMMER-1-3 RETURN NODE,Air,0
+ Suspicious Node,46,1.3.2 _ ZIMMER-1-4 2 AIR NODE,Air,0
+ Suspicious Node,48,1.3.2 _ ZIMMER-1-4 2 RETURN NODE,Air,0
+ Suspicious Node,49,1.3.2 _ ZIMMER-1-4 AIR NODE,Air,0
+ Suspicious Node,51,1.3.2 _ ZIMMER-1-4 RETURN NODE,Air,0
+ Suspicious Node,52,1.3.3 _ BAD _ WC-1-1 2 AIR NODE,Air,0
+ Suspicious Node,54,1.3.3 _ BAD _ WC-1-1 2 RETURN NODE,Air,0
+ Suspicious Node,55,1.3.3 _ BAD _ WC-1-1 AIR NODE,Air,0
+ Suspicious Node,57,1.3.3 _ BAD _ WC-1-1 RETURN NODE,Air,0
+ Suspicious Node,58,1.3.4 _ FLUR-1-4 2 AIR NODE,Air,0
+ Suspicious Node,60,1.3.4 _ FLUR-1-4 2 RETURN NODE,Air,0
+ Suspicious Node,61,1.3.4 _ FLUR-1-4 AIR NODE,Air,0
+ Suspicious Node,63,1.3.4 _ FLUR-1-4 RETURN NODE,Air,0
+ Suspicious Node,64,02.0.2 _ KELLERRAUM-02-2 AIR NODE,Air,0
+ Suspicious Node,66,02.0.2 _ KELLERRAUM-02-2 RETURN NODE,Air,0
+ Suspicious Node,67,02.0.3 _ FLUR-02-1 AIR NODE,Air,0
+ Suspicious Node,69,02.0.3 _ FLUR-02-1 RETURN NODE,Air,0
+ Suspicious Node,70,02.1.1 _ WOHNEN _ KOCHEN-02-1 AIR NODE,Air,0
+ Suspicious Node,72,02.1.1 _ WOHNEN _ KOCHEN-02-1 RETURN NODE,Air,0
+ Suspicious Node,73,02.1.2 _ WC-02-1 AIR NODE,Air,0
+ Suspicious Node,75,02.1.2 _ WC-02-1 RETURN NODE,Air,0
+ Suspicious Node,76,02.1.3 _ FLUR-02-2 AIR NODE,Air,0
+ Suspicious Node,78,02.1.3 _ FLUR-02-2 RETURN NODE,Air,0
+ Suspicious Node,79,2.2.1 _ ZIMMER-2-1 2 AIR NODE,Air,0
+ Suspicious Node,81,2.2.1 _ ZIMMER-2-1 2 RETURN NODE,Air,0
+ Suspicious Node,82,2.2.1 _ ZIMMER-2-1 AIR NODE,Air,0
+ Suspicious Node,84,2.2.1 _ ZIMMER-2-1 RETURN NODE,Air,0
+ Suspicious Node,85,2.2.2 _ ZIMMER-2-2 2 AIR NODE,Air,0
+ Suspicious Node,87,2.2.2 _ ZIMMER-2-2 2 RETURN NODE,Air,0
+ Suspicious Node,88,2.2.2 _ ZIMMER-2-2 AIR NODE,Air,0
+ Suspicious Node,90,2.2.2 _ ZIMMER-2-2 RETURN NODE,Air,0
+ Suspicious Node,91,2.2.3 _ BAD _ WC-2-1 2 AIR NODE,Air,0
+ Suspicious Node,93,2.2.3 _ BAD _ WC-2-1 2 RETURN NODE,Air,0
+ Suspicious Node,94,2.2.3 _ BAD _ WC-2-1 AIR NODE,Air,0
+ Suspicious Node,96,2.2.3 _ BAD _ WC-2-1 RETURN NODE,Air,0
+ Suspicious Node,97,2.2.4 _ FLUR-2-3 2 AIR NODE,Air,0
+ Suspicious Node,99,2.2.4 _ FLUR-2-3 2 RETURN NODE,Air,0
+ Suspicious Node,100,2.2.4 _ FLUR-2-3 AIR NODE,Air,0
+ Suspicious Node,102,2.2.4 _ FLUR-2-3 RETURN NODE,Air,0
+ Suspicious Node,103,2.3.1 _ ZIMMER-2-3 2 AIR NODE,Air,0
+ Suspicious Node,105,2.3.1 _ ZIMMER-2-3 2 RETURN NODE,Air,0
+ Suspicious Node,106,2.3.1 _ ZIMMER-2-3 AIR NODE,Air,0
+ Suspicious Node,108,2.3.1 _ ZIMMER-2-3 RETURN NODE,Air,0
+ Suspicious Node,109,2.3.2 _ ZIMMER-2-4 2 AIR NODE,Air,0
+ Suspicious Node,111,2.3.2 _ ZIMMER-2-4 2 RETURN NODE,Air,0
+ Suspicious Node,112,2.3.2 _ ZIMMER-2-4 AIR NODE,Air,0
+ Suspicious Node,114,2.3.2 _ ZIMMER-2-4 RETURN NODE,Air,0
+ Suspicious Node,115,2.3.3 _ BAD _ WC-2-1 2 AIR NODE,Air,0
+ Suspicious Node,117,2.3.3 _ BAD _ WC-2-1 2 RETURN NODE,Air,0
+ Suspicious Node,118,2.3.3 _ BAD _ WC-2-1 AIR NODE,Air,0
+ Suspicious Node,120,2.3.3 _ BAD _ WC-2-1 RETURN NODE,Air,0
+ Suspicious Node,121,2.3.4 _ FLUR-2-4 2 AIR NODE,Air,0
+ Suspicious Node,123,2.3.4 _ FLUR-2-4 2 RETURN NODE,Air,0
+ Suspicious Node,124,2.3.4 _ FLUR-2-4 AIR NODE,Air,0
+ Suspicious Node,126,2.3.4 _ FLUR-2-4 RETURN NODE,Air,0
+ Suspicious Node,127,03.0.2 _ KELLERRAUM-03-2 AIR NODE,Air,0
+ Suspicious Node,129,03.0.2 _ KELLERRAUM-03-2 RETURN NODE,Air,0
+ Suspicious Node,130,03.0.3 _ FLUR-03-1 AIR NODE,Air,0
+ Suspicious Node,132,03.0.3 _ FLUR-03-1 RETURN NODE,Air,0
+ Suspicious Node,133,03.1.1 _ WOHNEN _ KOCHEN-03-1 AIR NODE,Air,0
+ Suspicious Node,135,03.1.1 _ WOHNEN _ KOCHEN-03-1 RETURN NODE,Air,0
+ Suspicious Node,136,03.1.2 _ WC-03-1 AIR NODE,Air,0
+ Suspicious Node,138,03.1.2 _ WC-03-1 RETURN NODE,Air,0
+ Suspicious Node,139,03.1.3 _ FLUR-03-2 AIR NODE,Air,0
+ Suspicious Node,141,03.1.3 _ FLUR-03-2 RETURN NODE,Air,0
+ Suspicious Node,142,3.2.1 _ ZIMMER-3-1 2 AIR NODE,Air,0
+ Suspicious Node,144,3.2.1 _ ZIMMER-3-1 2 RETURN NODE,Air,0
+ Suspicious Node,145,3.2.1 _ ZIMMER-3-1 AIR NODE,Air,0
+ Suspicious Node,147,3.2.1 _ ZIMMER-3-1 RETURN NODE,Air,0
+ Suspicious Node,148,3.2.2 _ ZIMMER-3-2 2 AIR NODE,Air,0
+ Suspicious Node,150,3.2.2 _ ZIMMER-3-2 2 RETURN NODE,Air,0
+ Suspicious Node,151,3.2.2 _ ZIMMER-3-2 AIR NODE,Air,0
+ Suspicious Node,153,3.2.2 _ ZIMMER-3-2 RETURN NODE,Air,0
+ Suspicious Node,154,3.2.3 _ BAD _ WC-3-1 2 AIR NODE,Air,0
+ Suspicious Node,156,3.2.3 _ BAD _ WC-3-1 2 RETURN NODE,Air,0
+ Suspicious Node,157,3.2.3 _ BAD _ WC-3-1 AIR NODE,Air,0
+ Suspicious Node,159,3.2.3 _ BAD _ WC-3-1 RETURN NODE,Air,0
+ Suspicious Node,160,3.2.4 _ FLUR-3-3 2 AIR NODE,Air,0
+ Suspicious Node,162,3.2.4 _ FLUR-3-3 2 RETURN NODE,Air,0
+ Suspicious Node,163,3.2.4 _ FLUR-3-3 AIR NODE,Air,0
+ Suspicious Node,165,3.2.4 _ FLUR-3-3 RETURN NODE,Air,0
+ Suspicious Node,166,3.3.1 _ ZIMMER-3-3 2 AIR NODE,Air,0
+ Suspicious Node,168,3.3.1 _ ZIMMER-3-3 2 RETURN NODE,Air,0
+ Suspicious Node,169,3.3.1 _ ZIMMER-3-3 AIR NODE,Air,0
+ Suspicious Node,171,3.3.1 _ ZIMMER-3-3 RETURN NODE,Air,0
+ Suspicious Node,172,3.3.2 _ ZIMMER-3-4 2 AIR NODE,Air,0
+ Suspicious Node,174,3.3.2 _ ZIMMER-3-4 2 RETURN NODE,Air,0
+ Suspicious Node,175,3.3.2 _ ZIMMER-3-4 AIR NODE,Air,0
+ Suspicious Node,177,3.3.2 _ ZIMMER-3-4 RETURN NODE,Air,0
+ Suspicious Node,178,3.3.3 _ BAD _ WC-3-1 2 AIR NODE,Air,0
+ Suspicious Node,180,3.3.3 _ BAD _ WC-3-1 2 RETURN NODE,Air,0
+ Suspicious Node,181,3.3.3 _ BAD _ WC-3-1 AIR NODE,Air,0
+ Suspicious Node,183,3.3.3 _ BAD _ WC-3-1 RETURN NODE,Air,0
+ Suspicious Node,184,3.3.4 _ FLUR-3-4 2 AIR NODE,Air,0
+ Suspicious Node,186,3.3.4 _ FLUR-3-4 2 RETURN NODE,Air,0
+ Suspicious Node,187,3.3.4 _ FLUR-3-4 AIR NODE,Air,0
+ Suspicious Node,189,3.3.4 _ FLUR-3-4 RETURN NODE,Air,0
+ Suspicious Node,190,04.0.2 _ KELLERRAUM-04-2 AIR NODE,Air,0
+ Suspicious Node,192,04.0.2 _ KELLERRAUM-04-2 RETURN NODE,Air,0
+ Suspicious Node,193,04.0.3 _ FLUR-04-1 AIR NODE,Air,0
+ Suspicious Node,195,04.0.3 _ FLUR-04-1 RETURN NODE,Air,0
+ Suspicious Node,196,04.1.1 _ WOHNEN _ KOCHEN-04-1 AIR NODE,Air,0
+ Suspicious Node,198,04.1.1 _ WOHNEN _ KOCHEN-04-1 RETURN NODE,Air,0
+ Suspicious Node,199,04.1.2 _ WC-04-1 AIR NODE,Air,0
+ Suspicious Node,201,04.1.2 _ WC-04-1 RETURN NODE,Air,0
+ Suspicious Node,202,04.1.3 _ FLUR-04-2 AIR NODE,Air,0
+ Suspicious Node,204,04.1.3 _ FLUR-04-2 RETURN NODE,Air,0
+ Suspicious Node,205,4.2.1 _ ZIMMER-4-1 2 AIR NODE,Air,0
+ Suspicious Node,207,4.2.1 _ ZIMMER-4-1 2 RETURN NODE,Air,0
+ Suspicious Node,208,4.2.1 _ ZIMMER-4-1 AIR NODE,Air,0
+ Suspicious Node,210,4.2.1 _ ZIMMER-4-1 RETURN NODE,Air,0
+ Suspicious Node,211,4.2.2 _ ZIMMER-4-2 2 AIR NODE,Air,0
+ Suspicious Node,213,4.2.2 _ ZIMMER-4-2 2 RETURN NODE,Air,0
+ Suspicious Node,214,4.2.2 _ ZIMMER-4-2 AIR NODE,Air,0
+ Suspicious Node,216,4.2.2 _ ZIMMER-4-2 RETURN NODE,Air,0
+ Suspicious Node,217,4.2.3 _ BAD _ WC-4-1 2 AIR NODE,Air,0
+ Suspicious Node,219,4.2.3 _ BAD _ WC-4-1 2 RETURN NODE,Air,0
+ Suspicious Node,220,4.2.3 _ BAD _ WC-4-1 AIR NODE,Air,0
+ Suspicious Node,222,4.2.3 _ BAD _ WC-4-1 RETURN NODE,Air,0
+ Suspicious Node,223,4.2.4 _ FLUR-4-3 2 AIR NODE,Air,0
+ Suspicious Node,225,4.2.4 _ FLUR-4-3 2 RETURN NODE,Air,0
+ Suspicious Node,226,4.2.4 _ FLUR-4-3 AIR NODE,Air,0
+ Suspicious Node,228,4.2.4 _ FLUR-4-3 RETURN NODE,Air,0
+ Suspicious Node,229,4.3.1 _ ZIMMER-4-3 2 AIR NODE,Air,0
+ Suspicious Node,231,4.3.1 _ ZIMMER-4-3 2 RETURN NODE,Air,0
+ Suspicious Node,232,4.3.1 _ ZIMMER-4-3 AIR NODE,Air,0
+ Suspicious Node,234,4.3.1 _ ZIMMER-4-3 RETURN NODE,Air,0
+ Suspicious Node,235,4.3.2 _ ZIMMER-4-4 2 AIR NODE,Air,0
+ Suspicious Node,237,4.3.2 _ ZIMMER-4-4 2 RETURN NODE,Air,0
+ Suspicious Node,238,4.3.2 _ ZIMMER-4-4 AIR NODE,Air,0
+ Suspicious Node,240,4.3.2 _ ZIMMER-4-4 RETURN NODE,Air,0
+ Suspicious Node,241,4.3.3 _ BAD _ WC-4-1 2 AIR NODE,Air,0
+ Suspicious Node,243,4.3.3 _ BAD _ WC-4-1 2 RETURN NODE,Air,0
+ Suspicious Node,244,4.3.3 _ BAD _ WC-4-1 AIR NODE,Air,0
+ Suspicious Node,246,4.3.3 _ BAD _ WC-4-1 RETURN NODE,Air,0
+ Suspicious Node,247,4.3.4 _ FLUR-4-4 2 AIR NODE,Air,0
+ Suspicious Node,249,4.3.4 _ FLUR-4-4 2 RETURN NODE,Air,0
+ Suspicious Node,250,4.3.4 _ FLUR-4-4 AIR NODE,Air,0
+ Suspicious Node,252,4.3.4 _ FLUR-4-4 RETURN NODE,Air,0
+ Suspicious Node,253,05.0.2 _ KELLERRAUM-05-2 AIR NODE,Air,0
+ Suspicious Node,255,05.0.2 _ KELLERRAUM-05-2 RETURN NODE,Air,0
+ Suspicious Node,256,05.0.3 _ FLUR-05-1 AIR NODE,Air,0
+ Suspicious Node,258,05.0.3 _ FLUR-05-1 RETURN NODE,Air,0
+ Suspicious Node,259,05.1.1 _ WOHNEN _ KOCHEN-05-1 AIR NODE,Air,0
+ Suspicious Node,261,05.1.1 _ WOHNEN _ KOCHEN-05-1 RETURN NODE,Air,0
+ Suspicious Node,262,05.1.2 _ WC-05-1 AIR NODE,Air,0
+ Suspicious Node,264,05.1.2 _ WC-05-1 RETURN NODE,Air,0
+ Suspicious Node,265,05.1.3 _ FLUR-05-2 AIR NODE,Air,0
+ Suspicious Node,267,05.1.3 _ FLUR-05-2 RETURN NODE,Air,0
+ Suspicious Node,268,5.1.1 _ WOHNEN _ KOCHEN-5-1 AIR NODE,Air,0
+ Suspicious Node,270,5.1.1 _ WOHNEN _ KOCHEN-5-1 RETURN NODE,Air,0
+ Suspicious Node,271,5.2.1 _ ZIMMER-5-1 2 AIR NODE,Air,0
+ Suspicious Node,273,5.2.1 _ ZIMMER-5-1 2 RETURN NODE,Air,0
+ Suspicious Node,274,5.2.1 _ ZIMMER-5-1 AIR NODE,Air,0
+ Suspicious Node,276,5.2.1 _ ZIMMER-5-1 RETURN NODE,Air,0
+ Suspicious Node,277,5.2.2 _ ZIMMER-5-2 2 AIR NODE,Air,0
+ Suspicious Node,279,5.2.2 _ ZIMMER-5-2 2 RETURN NODE,Air,0
+ Suspicious Node,280,5.2.2 _ ZIMMER-5-2 AIR NODE,Air,0
+ Suspicious Node,282,5.2.2 _ ZIMMER-5-2 RETURN NODE,Air,0
+ Suspicious Node,283,5.2.3 _ BAD _ WC-5-1 2 AIR NODE,Air,0
+ Suspicious Node,285,5.2.3 _ BAD _ WC-5-1 2 RETURN NODE,Air,0
+ Suspicious Node,286,5.2.3 _ BAD _ WC-5-1 AIR NODE,Air,0
+ Suspicious Node,288,5.2.3 _ BAD _ WC-5-1 RETURN NODE,Air,0
+ Suspicious Node,289,5.2.4 _ FLUR-5-3 2 AIR NODE,Air,0
+ Suspicious Node,291,5.2.4 _ FLUR-5-3 2 RETURN NODE,Air,0
+ Suspicious Node,292,5.2.4 _ FLUR-5-3 AIR NODE,Air,0
+ Suspicious Node,294,5.2.4 _ FLUR-5-3 RETURN NODE,Air,0
+ Suspicious Node,295,5.3.1 _ ZIMMER-5-3 2 AIR NODE,Air,0
+ Suspicious Node,297,5.3.1 _ ZIMMER-5-3 2 RETURN NODE,Air,0
+ Suspicious Node,298,5.3.1 _ ZIMMER-5-3 AIR NODE,Air,0
+ Suspicious Node,300,5.3.1 _ ZIMMER-5-3 RETURN NODE,Air,0
+ Suspicious Node,301,5.3.2 _ ZIMMER-5-4 2 AIR NODE,Air,0
+ Suspicious Node,303,5.3.2 _ ZIMMER-5-4 2 RETURN NODE,Air,0
+ Suspicious Node,304,5.3.2 _ ZIMMER-5-4 AIR NODE,Air,0
+ Suspicious Node,306,5.3.2 _ ZIMMER-5-4 RETURN NODE,Air,0
+ Suspicious Node,307,5.3.3 _ BAD _ WC-5-1 2 AIR NODE,Air,0
+ Suspicious Node,309,5.3.3 _ BAD _ WC-5-1 2 RETURN NODE,Air,0
+ Suspicious Node,310,5.3.3 _ BAD _ WC-5-1 AIR NODE,Air,0
+ Suspicious Node,312,5.3.3 _ BAD _ WC-5-1 RETURN NODE,Air,0
+ Suspicious Node,313,5.3.4 _ FLUR-5-4 2 AIR NODE,Air,0
+ Suspicious Node,315,5.3.4 _ FLUR-5-4 2 RETURN NODE,Air,0
+ Suspicious Node,316,5.3.4 _ FLUR-5-4 AIR NODE,Air,0
+ Suspicious Node,318,5.3.4 _ FLUR-5-4 RETURN NODE,Air,0
+ Suspicious Node,319,06.0.2 _ KELLERRAUM-06-2 AIR NODE,Air,0
+ Suspicious Node,321,06.0.2 _ KELLERRAUM-06-2 RETURN NODE,Air,0
+ Suspicious Node,322,06.0.3 _ FLUR-06-1 AIR NODE,Air,0
+ Suspicious Node,324,06.0.3 _ FLUR-06-1 RETURN NODE,Air,0
+ Suspicious Node,325,06.1.1 _ WOHNEN _ KOCHEN-06-1 AIR NODE,Air,0
+ Suspicious Node,327,06.1.1 _ WOHNEN _ KOCHEN-06-1 RETURN NODE,Air,0
+ Suspicious Node,328,06.1.2 _ WC-06-1 AIR NODE,Air,0
+ Suspicious Node,330,06.1.2 _ WC-06-1 RETURN NODE,Air,0
+ Suspicious Node,331,06.1.3 _ FLUR-06-2 AIR NODE,Air,0
+ Suspicious Node,333,06.1.3 _ FLUR-06-2 RETURN NODE,Air,0
+ Suspicious Node,334,07.0.2 _ KELLERRAUM-07-2 AIR NODE,Air,0
+ Suspicious Node,336,07.0.2 _ KELLERRAUM-07-2 RETURN NODE,Air,0
+ Suspicious Node,337,07.0.3 _ FLUR-07-1 AIR NODE,Air,0
+ Suspicious Node,339,07.0.3 _ FLUR-07-1 RETURN NODE,Air,0
+ Suspicious Node,340,07.1.2 _ WC-07-1 AIR NODE,Air,0
+ Suspicious Node,342,07.1.2 _ WC-07-1 RETURN NODE,Air,0
+ Suspicious Node,343,07.1.3 _ FLUR-07-2 AIR NODE,Air,0
+ Suspicious Node,345,07.1.3 _ FLUR-07-2 RETURN NODE,Air,0
+ Suspicious Node,346,08.0.2 _ KELLERRAUM-08-2 AIR NODE,Air,0
+ Suspicious Node,348,08.0.2 _ KELLERRAUM-08-2 RETURN NODE,Air,0
+ Suspicious Node,349,08.0.3 _ FLUR-08-1 AIR NODE,Air,0
+ Suspicious Node,351,08.0.3 _ FLUR-08-1 RETURN NODE,Air,0
+ Suspicious Node,352,08.1.1 _ WOHNEN _ KOCHEN-08-1 AIR NODE,Air,0
+ Suspicious Node,354,08.1.1 _ WOHNEN _ KOCHEN-08-1 RETURN NODE,Air,0
+ Suspicious Node,355,08.1.2 _ WC-08-1 AIR NODE,Air,0
+ Suspicious Node,357,08.1.2 _ WC-08-1 RETURN NODE,Air,0
+ Suspicious Node,358,08.1.3 _ FLUR-08-2 AIR NODE,Air,0
+ Suspicious Node,360,08.1.3 _ FLUR-08-2 RETURN NODE,Air,0
+ Suspicious Node,361,09.0.2 _ KELLERRAUM-09-2 AIR NODE,Air,0
+ Suspicious Node,363,09.0.2 _ KELLERRAUM-09-2 RETURN NODE,Air,0
+ Suspicious Node,364,09.0.3 _ FLUR-09-1 AIR NODE,Air,0
+ Suspicious Node,366,09.0.3 _ FLUR-09-1 RETURN NODE,Air,0
+ Suspicious Node,367,09.1.1 _ WOHNEN _ KOCHEN-09-1 AIR NODE,Air,0
+ Suspicious Node,369,09.1.1 _ WOHNEN _ KOCHEN-09-1 RETURN NODE,Air,0
+ Suspicious Node,370,09.1.2 _ WC-09-1 AIR NODE,Air,0
+ Suspicious Node,372,09.1.2 _ WC-09-1 RETURN NODE,Air,0
+ Suspicious Node,373,10.0.2 _ KELLERRAUM-10-2 AIR NODE,Air,0
+ Suspicious Node,375,10.0.2 _ KELLERRAUM-10-2 RETURN NODE,Air,0
+ Suspicious Node,376,10.0.3 _ FLUR-10-1 AIR NODE,Air,0
+ Suspicious Node,378,10.0.3 _ FLUR-10-1 RETURN NODE,Air,0
+ Suspicious Node,379,10.1.2 _ WC-10-1 AIR NODE,Air,0
+ Suspicious Node,381,10.1.2 _ WC-10-1 RETURN NODE,Air,0
+ Suspicious Node,382,10.1.3 _ FLUR-10-2 2 AIR NODE,Air,0
+ Suspicious Node,384,10.1.3 _ FLUR-10-2 2 RETURN NODE,Air,0
+ Suspicious Node,385,10.1.3 _ FLUR-10-2 AIR NODE,Air,0
+ Suspicious Node,387,10.1.3 _ FLUR-10-2 RETURN NODE,Air,0
+ Suspicious Node,388,067.1.1 _ WOHNEN _ KOCHEN-07-1 AIR NODE,Air,0
+ Suspicious Node,390,067.1.1 _ WOHNEN _ KOCHEN-07-1 RETURN NODE,Air,0
+! ===============================================================
+! <#Branch Lists>,<Number of Branch Lists>
+ #Branch Lists,0
+! <Branch List>,<Branch List Count>,<Branch List Name>,<Loop Name>,<Loop Type>,<Number of Branches>
+! <Branch>,<Branch Count>,<Branch Name>,<Loop Name>,<Loop Type>,<Branch Inlet Node Name>,<Branch Outlet Node Name>
+! ===============================================================
+! <#Supply Air Paths>,<Number of Supply Air Paths>
+ #Supply Air Paths,0
+! <Supply Air Path>,<Supply Air Path Count>,<Supply Air Path Name>,<AirLoopHVAC Name>
+! <#Components on Supply Air Path>,<Number of Components>
+! <Supply Air Path Component>,<Component Count>,<Component Type>,<Component Name>,<AirLoopHVAC Name>
+! <#Outlet Nodes on Supply Air Path Component>,<Number of Nodes>
+! <Supply Air Path Component Nodes>,<Node Count>,<Component Type>,<Component Name>,<Inlet Node Name>,<Outlet Node Name>,<AirLoopHVAC Name>
+! ===============================================================
+! <#Return Air Paths>,<Number of Return Air Paths>
+ #Return Air Paths,0
+! <Return Air Path>,<Return Air Path Count>,<Return Air Path Name>,<AirLoopHVAC Name>
+! <#Components on Return Air Path>,<Number of Components>
+! <Return Air Path Component>,<Component Count>,<Component Type>,<Component Name>,<AirLoopHVAC Name>
+! <#Inlet Nodes on Return Air Path Component>,<Number of Nodes>
+! <Return Air Path Component Nodes>,<Node Count>,<Component Type>,<Component Name>,<Inlet Node Name>,<Outlet Node Name>,<AirLoopHVAC Name>
+! ===============================================================
+! #Outdoor Air Nodes,<Number of Outdoor Air Nodes>
+ #Outdoor Air Nodes,0
+! ===============================================================
+! <#Component Sets>,<Number of Component Sets>
+ #Component Sets,0
+! <Component Set>,<Component Set Count>,<Parent Object Type>,<Parent Object Name>,<Component Type>,<Component Name>,<Inlet Node ID>,<Outlet Node ID>,<Description>
+! ===============================================================
+! <# Plant Loops>,<Number of Plant Loops>
+ #Plant Loops,0
+! <Plant Loop>,<Plant Loop Name>,<Loop Type>,<Inlet Node Name>,<Outlet Node Name>,<Branch List>,<Connector List>
+! <Plant Loop Connector>,<Connector Type>,<Connector Name>,<Loop Name>,<Loop Type>,<Number of Inlets/Outlets>
+! <Plant Loop Connector Branches>,<Connector Node Count>,<Connector Type>,<Connector Name>,<Inlet Branch>,<Outlet Branch>,<Loop Name>,<Loop Type>
+! <Plant Loop Connector Nodes>,<Connector Node Count>,<Connector Type>,<Connector Name>,<Inlet Node>,<Outlet Node>,<Loop Name>,<Loop Type>
+! <Plant Loop Supply Connection>,<Plant Loop Name>,<Supply Side Outlet Node Name>,<Demand Side Inlet Node Name>
+! <Plant Loop Return Connection>,<Plant Loop Name>,<Demand Side Outlet Node Name>,<Supply Side Inlet Node Name>
+! ===============================================================
+! <# Condenser Loops>,<Number of Condenser Loops>
+ #Condenser Loops,0
+! <Condenser Loop>,<Condenser Loop Name>,<Loop Type>,<Inlet Node Name>,<Outlet Node Name>,<Branch List>,<Connector List>
+! <Condenser Loop Connector>,<Connector Type>,<Connector Name>,<Loop Name>,<Loop Type>,<Number of Inlets/Outlets>
+! <Condenser Loop Connector Branches>,<Connector Node Count>,<Connector Type>,<Connector Name>,<Inlet Branch>,<Outlet Branch>,<Loop Name>,<Loop Type>
+! <Condenser Loop Connector Nodes>,<Connector Node Count>,<Connector Type>,<Connector Name>,<Inlet Node>,<Outlet Node>,<Loop Name>,<Loop Type>
+! <Condenser Loop Supply Connection>,<Condenser Loop Name>,<Supply Side Outlet Node Name>,<Demand Side Inlet Node Name>
+! <Condenser Loop Return Connection>,<Condenser Loop Name>,<Demand Side Outlet Node Name>,<Supply Side Inlet Node Name>
+! ===============================================================
+! <# Controlled Zones>,<Number of Controlled Zones>
+ #Controlled Zones,130
+! <Controlled Zone>,<Controlled Zone Name>,<Equip List Name>,<Control List Name>,<Zone Node Name>,<# Inlet Nodes>,<# Exhaust Nodes>,<# Return Nodes>
+! <Controlled Zone Inlet>,<Inlet Node Count>,<Controlled Zone Name>,<Supply Air Inlet Node Name>,<SD Sys:Cooling/Heating [DD:Cooling] Inlet Node Name>,<DD Sys:Heating Inlet Node Name>
+! <Controlled Zone Exhaust>,<Exhaust Node Count>,<Controlled Zone Name>,<Exhaust Air Node Name>
+ Controlled Zone,01.0.2 _ KELLERRAUM-01-2,01.0.2 _ KELLERRAUM-01-2 EQUIPMENT,,01.0.2 _ KELLERRAUM-01-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,01.0.2 _ KELLERRAUM-01-2,01.0.2 _ KELLERRAUM-01-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,01.0.2 _ KELLERRAUM-01-2,01.0.2 _ KELLERRAUM-01-2 RETURN NODE
+ Controlled Zone,01.0.3 _ FLUR-01-1,01.0.3 _ FLUR-01-1 EQUIPMENT,,01.0.3 _ FLUR-01-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,01.0.3 _ FLUR-01-1,01.0.3 _ FLUR-01-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,01.0.3 _ FLUR-01-1,01.0.3 _ FLUR-01-1 RETURN NODE
+ Controlled Zone,01.1.1 _ WOHNEN _ KOCHEN-01-1,01.1.1 _ WOHNEN _ KOCHEN-01-1 EQUIPMENT,,01.1.1 _ WOHNEN _ KOCHEN-01-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,01.1.1 _ WOHNEN _ KOCHEN-01-1,01.1.1 _ WOHNEN _ KOCHEN-01-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,01.1.1 _ WOHNEN _ KOCHEN-01-1,01.1.1 _ WOHNEN _ KOCHEN-01-1 RETURN NODE
+ Controlled Zone,01.1.2 _ WC-01-1,01.1.2 _ WC-01-1 EQUIPMENT,,01.1.2 _ WC-01-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,01.1.2 _ WC-01-1,01.1.2 _ WC-01-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,01.1.2 _ WC-01-1,01.1.2 _ WC-01-1 RETURN NODE
+ Controlled Zone,01.1.3 _ FLUR-01-2,01.1.3 _ FLUR-01-2 EQUIPMENT,,01.1.3 _ FLUR-01-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,01.1.3 _ FLUR-01-2,01.1.3 _ FLUR-01-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,01.1.3 _ FLUR-01-2,01.1.3 _ FLUR-01-2 RETURN NODE
+ Controlled Zone,1.2.1 _ ZIMMER-1-1,1.2.1 _ ZIMMER-1-1 EQUIPMENT,,1.2.1 _ ZIMMER-1-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.2.1 _ ZIMMER-1-1,1.2.1 _ ZIMMER-1-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.2.1 _ ZIMMER-1-1,1.2.1 _ ZIMMER-1-1 RETURN NODE
+ Controlled Zone,1.2.1 _ ZIMMER-1-1 2,1.2.1 _ ZIMMER-1-1 2 EQUIPMENT,,1.2.1 _ ZIMMER-1-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.2.1 _ ZIMMER-1-1 2,1.2.1 _ ZIMMER-1-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.2.1 _ ZIMMER-1-1 2,1.2.1 _ ZIMMER-1-1 2 RETURN NODE
+ Controlled Zone,1.2.2 _ ZIMMER-1-2,1.2.2 _ ZIMMER-1-2 EQUIPMENT,,1.2.2 _ ZIMMER-1-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.2.2 _ ZIMMER-1-2,1.2.2 _ ZIMMER-1-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.2.2 _ ZIMMER-1-2,1.2.2 _ ZIMMER-1-2 RETURN NODE
+ Controlled Zone,1.2.2 _ ZIMMER-1-2 2,1.2.2 _ ZIMMER-1-2 2 EQUIPMENT,,1.2.2 _ ZIMMER-1-2 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.2.2 _ ZIMMER-1-2 2,1.2.2 _ ZIMMER-1-2 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.2.2 _ ZIMMER-1-2 2,1.2.2 _ ZIMMER-1-2 2 RETURN NODE
+ Controlled Zone,1.2.3 _ BAD _ WC-1-1,1.2.3 _ BAD _ WC-1-1 EQUIPMENT,,1.2.3 _ BAD _ WC-1-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.2.3 _ BAD _ WC-1-1,1.2.3 _ BAD _ WC-1-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.2.3 _ BAD _ WC-1-1,1.2.3 _ BAD _ WC-1-1 RETURN NODE
+ Controlled Zone,1.2.3 _ BAD _ WC-1-1 2,1.2.3 _ BAD _ WC-1-1 2 EQUIPMENT,,1.2.3 _ BAD _ WC-1-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.2.3 _ BAD _ WC-1-1 2,1.2.3 _ BAD _ WC-1-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.2.3 _ BAD _ WC-1-1 2,1.2.3 _ BAD _ WC-1-1 2 RETURN NODE
+ Controlled Zone,1.2.4 _ FLUR-1-3,1.2.4 _ FLUR-1-3 EQUIPMENT,,1.2.4 _ FLUR-1-3 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.2.4 _ FLUR-1-3,1.2.4 _ FLUR-1-3 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.2.4 _ FLUR-1-3,1.2.4 _ FLUR-1-3 RETURN NODE
+ Controlled Zone,1.2.4 _ FLUR-1-3 2,1.2.4 _ FLUR-1-3 2 EQUIPMENT,,1.2.4 _ FLUR-1-3 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.2.4 _ FLUR-1-3 2,1.2.4 _ FLUR-1-3 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.2.4 _ FLUR-1-3 2,1.2.4 _ FLUR-1-3 2 RETURN NODE
+ Controlled Zone,1.3.1 _ ZIMMER-1-3,1.3.1 _ ZIMMER-1-3 EQUIPMENT,,1.3.1 _ ZIMMER-1-3 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.3.1 _ ZIMMER-1-3,1.3.1 _ ZIMMER-1-3 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.3.1 _ ZIMMER-1-3,1.3.1 _ ZIMMER-1-3 RETURN NODE
+ Controlled Zone,1.3.1 _ ZIMMER-1-3 2,1.3.1 _ ZIMMER-1-3 2 EQUIPMENT,,1.3.1 _ ZIMMER-1-3 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.3.1 _ ZIMMER-1-3 2,1.3.1 _ ZIMMER-1-3 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.3.1 _ ZIMMER-1-3 2,1.3.1 _ ZIMMER-1-3 2 RETURN NODE
+ Controlled Zone,1.3.2 _ ZIMMER-1-4,1.3.2 _ ZIMMER-1-4 EQUIPMENT,,1.3.2 _ ZIMMER-1-4 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.3.2 _ ZIMMER-1-4,1.3.2 _ ZIMMER-1-4 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.3.2 _ ZIMMER-1-4,1.3.2 _ ZIMMER-1-4 RETURN NODE
+ Controlled Zone,1.3.2 _ ZIMMER-1-4 2,1.3.2 _ ZIMMER-1-4 2 EQUIPMENT,,1.3.2 _ ZIMMER-1-4 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.3.2 _ ZIMMER-1-4 2,1.3.2 _ ZIMMER-1-4 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.3.2 _ ZIMMER-1-4 2,1.3.2 _ ZIMMER-1-4 2 RETURN NODE
+ Controlled Zone,1.3.3 _ BAD _ WC-1-1,1.3.3 _ BAD _ WC-1-1 EQUIPMENT,,1.3.3 _ BAD _ WC-1-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.3.3 _ BAD _ WC-1-1,1.3.3 _ BAD _ WC-1-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.3.3 _ BAD _ WC-1-1,1.3.3 _ BAD _ WC-1-1 RETURN NODE
+ Controlled Zone,1.3.3 _ BAD _ WC-1-1 2,1.3.3 _ BAD _ WC-1-1 2 EQUIPMENT,,1.3.3 _ BAD _ WC-1-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.3.3 _ BAD _ WC-1-1 2,1.3.3 _ BAD _ WC-1-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.3.3 _ BAD _ WC-1-1 2,1.3.3 _ BAD _ WC-1-1 2 RETURN NODE
+ Controlled Zone,1.3.4 _ FLUR-1-4,1.3.4 _ FLUR-1-4 EQUIPMENT,,1.3.4 _ FLUR-1-4 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.3.4 _ FLUR-1-4,1.3.4 _ FLUR-1-4 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.3.4 _ FLUR-1-4,1.3.4 _ FLUR-1-4 RETURN NODE
+ Controlled Zone,1.3.4 _ FLUR-1-4 2,1.3.4 _ FLUR-1-4 2 EQUIPMENT,,1.3.4 _ FLUR-1-4 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,1.3.4 _ FLUR-1-4 2,1.3.4 _ FLUR-1-4 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,1.3.4 _ FLUR-1-4 2,1.3.4 _ FLUR-1-4 2 RETURN NODE
+ Controlled Zone,02.0.2 _ KELLERRAUM-02-2,02.0.2 _ KELLERRAUM-02-2 EQUIPMENT,,02.0.2 _ KELLERRAUM-02-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,02.0.2 _ KELLERRAUM-02-2,02.0.2 _ KELLERRAUM-02-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,02.0.2 _ KELLERRAUM-02-2,02.0.2 _ KELLERRAUM-02-2 RETURN NODE
+ Controlled Zone,02.0.3 _ FLUR-02-1,02.0.3 _ FLUR-02-1 EQUIPMENT,,02.0.3 _ FLUR-02-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,02.0.3 _ FLUR-02-1,02.0.3 _ FLUR-02-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,02.0.3 _ FLUR-02-1,02.0.3 _ FLUR-02-1 RETURN NODE
+ Controlled Zone,02.1.1 _ WOHNEN _ KOCHEN-02-1,02.1.1 _ WOHNEN _ KOCHEN-02-1 EQUIPMENT,,02.1.1 _ WOHNEN _ KOCHEN-02-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,02.1.1 _ WOHNEN _ KOCHEN-02-1,02.1.1 _ WOHNEN _ KOCHEN-02-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,02.1.1 _ WOHNEN _ KOCHEN-02-1,02.1.1 _ WOHNEN _ KOCHEN-02-1 RETURN NODE
+ Controlled Zone,02.1.2 _ WC-02-1,02.1.2 _ WC-02-1 EQUIPMENT,,02.1.2 _ WC-02-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,02.1.2 _ WC-02-1,02.1.2 _ WC-02-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,02.1.2 _ WC-02-1,02.1.2 _ WC-02-1 RETURN NODE
+ Controlled Zone,02.1.3 _ FLUR-02-2,02.1.3 _ FLUR-02-2 EQUIPMENT,,02.1.3 _ FLUR-02-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,02.1.3 _ FLUR-02-2,02.1.3 _ FLUR-02-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,02.1.3 _ FLUR-02-2,02.1.3 _ FLUR-02-2 RETURN NODE
+ Controlled Zone,2.2.1 _ ZIMMER-2-1,2.2.1 _ ZIMMER-2-1 EQUIPMENT,,2.2.1 _ ZIMMER-2-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.2.1 _ ZIMMER-2-1,2.2.1 _ ZIMMER-2-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.2.1 _ ZIMMER-2-1,2.2.1 _ ZIMMER-2-1 RETURN NODE
+ Controlled Zone,2.2.1 _ ZIMMER-2-1 2,2.2.1 _ ZIMMER-2-1 2 EQUIPMENT,,2.2.1 _ ZIMMER-2-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.2.1 _ ZIMMER-2-1 2,2.2.1 _ ZIMMER-2-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.2.1 _ ZIMMER-2-1 2,2.2.1 _ ZIMMER-2-1 2 RETURN NODE
+ Controlled Zone,2.2.2 _ ZIMMER-2-2,2.2.2 _ ZIMMER-2-2 EQUIPMENT,,2.2.2 _ ZIMMER-2-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.2.2 _ ZIMMER-2-2,2.2.2 _ ZIMMER-2-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.2.2 _ ZIMMER-2-2,2.2.2 _ ZIMMER-2-2 RETURN NODE
+ Controlled Zone,2.2.2 _ ZIMMER-2-2 2,2.2.2 _ ZIMMER-2-2 2 EQUIPMENT,,2.2.2 _ ZIMMER-2-2 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.2.2 _ ZIMMER-2-2 2,2.2.2 _ ZIMMER-2-2 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.2.2 _ ZIMMER-2-2 2,2.2.2 _ ZIMMER-2-2 2 RETURN NODE
+ Controlled Zone,2.2.3 _ BAD _ WC-2-1,2.2.3 _ BAD _ WC-2-1 EQUIPMENT,,2.2.3 _ BAD _ WC-2-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.2.3 _ BAD _ WC-2-1,2.2.3 _ BAD _ WC-2-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.2.3 _ BAD _ WC-2-1,2.2.3 _ BAD _ WC-2-1 RETURN NODE
+ Controlled Zone,2.2.3 _ BAD _ WC-2-1 2,2.2.3 _ BAD _ WC-2-1 2 EQUIPMENT,,2.2.3 _ BAD _ WC-2-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.2.3 _ BAD _ WC-2-1 2,2.2.3 _ BAD _ WC-2-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.2.3 _ BAD _ WC-2-1 2,2.2.3 _ BAD _ WC-2-1 2 RETURN NODE
+ Controlled Zone,2.2.4 _ FLUR-2-3,2.2.4 _ FLUR-2-3 EQUIPMENT,,2.2.4 _ FLUR-2-3 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.2.4 _ FLUR-2-3,2.2.4 _ FLUR-2-3 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.2.4 _ FLUR-2-3,2.2.4 _ FLUR-2-3 RETURN NODE
+ Controlled Zone,2.2.4 _ FLUR-2-3 2,2.2.4 _ FLUR-2-3 2 EQUIPMENT,,2.2.4 _ FLUR-2-3 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.2.4 _ FLUR-2-3 2,2.2.4 _ FLUR-2-3 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.2.4 _ FLUR-2-3 2,2.2.4 _ FLUR-2-3 2 RETURN NODE
+ Controlled Zone,2.3.1 _ ZIMMER-2-3,2.3.1 _ ZIMMER-2-3 EQUIPMENT,,2.3.1 _ ZIMMER-2-3 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.3.1 _ ZIMMER-2-3,2.3.1 _ ZIMMER-2-3 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.3.1 _ ZIMMER-2-3,2.3.1 _ ZIMMER-2-3 RETURN NODE
+ Controlled Zone,2.3.1 _ ZIMMER-2-3 2,2.3.1 _ ZIMMER-2-3 2 EQUIPMENT,,2.3.1 _ ZIMMER-2-3 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.3.1 _ ZIMMER-2-3 2,2.3.1 _ ZIMMER-2-3 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.3.1 _ ZIMMER-2-3 2,2.3.1 _ ZIMMER-2-3 2 RETURN NODE
+ Controlled Zone,2.3.2 _ ZIMMER-2-4,2.3.2 _ ZIMMER-2-4 EQUIPMENT,,2.3.2 _ ZIMMER-2-4 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.3.2 _ ZIMMER-2-4,2.3.2 _ ZIMMER-2-4 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.3.2 _ ZIMMER-2-4,2.3.2 _ ZIMMER-2-4 RETURN NODE
+ Controlled Zone,2.3.2 _ ZIMMER-2-4 2,2.3.2 _ ZIMMER-2-4 2 EQUIPMENT,,2.3.2 _ ZIMMER-2-4 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.3.2 _ ZIMMER-2-4 2,2.3.2 _ ZIMMER-2-4 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.3.2 _ ZIMMER-2-4 2,2.3.2 _ ZIMMER-2-4 2 RETURN NODE
+ Controlled Zone,2.3.3 _ BAD _ WC-2-1,2.3.3 _ BAD _ WC-2-1 EQUIPMENT,,2.3.3 _ BAD _ WC-2-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.3.3 _ BAD _ WC-2-1,2.3.3 _ BAD _ WC-2-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.3.3 _ BAD _ WC-2-1,2.3.3 _ BAD _ WC-2-1 RETURN NODE
+ Controlled Zone,2.3.3 _ BAD _ WC-2-1 2,2.3.3 _ BAD _ WC-2-1 2 EQUIPMENT,,2.3.3 _ BAD _ WC-2-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.3.3 _ BAD _ WC-2-1 2,2.3.3 _ BAD _ WC-2-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.3.3 _ BAD _ WC-2-1 2,2.3.3 _ BAD _ WC-2-1 2 RETURN NODE
+ Controlled Zone,2.3.4 _ FLUR-2-4,2.3.4 _ FLUR-2-4 EQUIPMENT,,2.3.4 _ FLUR-2-4 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.3.4 _ FLUR-2-4,2.3.4 _ FLUR-2-4 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.3.4 _ FLUR-2-4,2.3.4 _ FLUR-2-4 RETURN NODE
+ Controlled Zone,2.3.4 _ FLUR-2-4 2,2.3.4 _ FLUR-2-4 2 EQUIPMENT,,2.3.4 _ FLUR-2-4 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,2.3.4 _ FLUR-2-4 2,2.3.4 _ FLUR-2-4 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,2.3.4 _ FLUR-2-4 2,2.3.4 _ FLUR-2-4 2 RETURN NODE
+ Controlled Zone,03.0.2 _ KELLERRAUM-03-2,03.0.2 _ KELLERRAUM-03-2 EQUIPMENT,,03.0.2 _ KELLERRAUM-03-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,03.0.2 _ KELLERRAUM-03-2,03.0.2 _ KELLERRAUM-03-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,03.0.2 _ KELLERRAUM-03-2,03.0.2 _ KELLERRAUM-03-2 RETURN NODE
+ Controlled Zone,03.0.3 _ FLUR-03-1,03.0.3 _ FLUR-03-1 EQUIPMENT,,03.0.3 _ FLUR-03-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,03.0.3 _ FLUR-03-1,03.0.3 _ FLUR-03-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,03.0.3 _ FLUR-03-1,03.0.3 _ FLUR-03-1 RETURN NODE
+ Controlled Zone,03.1.1 _ WOHNEN _ KOCHEN-03-1,03.1.1 _ WOHNEN _ KOCHEN-03-1 EQUIPMENT,,03.1.1 _ WOHNEN _ KOCHEN-03-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,03.1.1 _ WOHNEN _ KOCHEN-03-1,03.1.1 _ WOHNEN _ KOCHEN-03-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,03.1.1 _ WOHNEN _ KOCHEN-03-1,03.1.1 _ WOHNEN _ KOCHEN-03-1 RETURN NODE
+ Controlled Zone,03.1.2 _ WC-03-1,03.1.2 _ WC-03-1 EQUIPMENT,,03.1.2 _ WC-03-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,03.1.2 _ WC-03-1,03.1.2 _ WC-03-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,03.1.2 _ WC-03-1,03.1.2 _ WC-03-1 RETURN NODE
+ Controlled Zone,03.1.3 _ FLUR-03-2,03.1.3 _ FLUR-03-2 EQUIPMENT,,03.1.3 _ FLUR-03-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,03.1.3 _ FLUR-03-2,03.1.3 _ FLUR-03-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,03.1.3 _ FLUR-03-2,03.1.3 _ FLUR-03-2 RETURN NODE
+ Controlled Zone,3.2.1 _ ZIMMER-3-1,3.2.1 _ ZIMMER-3-1 EQUIPMENT,,3.2.1 _ ZIMMER-3-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.2.1 _ ZIMMER-3-1,3.2.1 _ ZIMMER-3-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.2.1 _ ZIMMER-3-1,3.2.1 _ ZIMMER-3-1 RETURN NODE
+ Controlled Zone,3.2.1 _ ZIMMER-3-1 2,3.2.1 _ ZIMMER-3-1 2 EQUIPMENT,,3.2.1 _ ZIMMER-3-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.2.1 _ ZIMMER-3-1 2,3.2.1 _ ZIMMER-3-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.2.1 _ ZIMMER-3-1 2,3.2.1 _ ZIMMER-3-1 2 RETURN NODE
+ Controlled Zone,3.2.2 _ ZIMMER-3-2,3.2.2 _ ZIMMER-3-2 EQUIPMENT,,3.2.2 _ ZIMMER-3-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.2.2 _ ZIMMER-3-2,3.2.2 _ ZIMMER-3-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.2.2 _ ZIMMER-3-2,3.2.2 _ ZIMMER-3-2 RETURN NODE
+ Controlled Zone,3.2.2 _ ZIMMER-3-2 2,3.2.2 _ ZIMMER-3-2 2 EQUIPMENT,,3.2.2 _ ZIMMER-3-2 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.2.2 _ ZIMMER-3-2 2,3.2.2 _ ZIMMER-3-2 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.2.2 _ ZIMMER-3-2 2,3.2.2 _ ZIMMER-3-2 2 RETURN NODE
+ Controlled Zone,3.2.3 _ BAD _ WC-3-1,3.2.3 _ BAD _ WC-3-1 EQUIPMENT,,3.2.3 _ BAD _ WC-3-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.2.3 _ BAD _ WC-3-1,3.2.3 _ BAD _ WC-3-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.2.3 _ BAD _ WC-3-1,3.2.3 _ BAD _ WC-3-1 RETURN NODE
+ Controlled Zone,3.2.3 _ BAD _ WC-3-1 2,3.2.3 _ BAD _ WC-3-1 2 EQUIPMENT,,3.2.3 _ BAD _ WC-3-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.2.3 _ BAD _ WC-3-1 2,3.2.3 _ BAD _ WC-3-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.2.3 _ BAD _ WC-3-1 2,3.2.3 _ BAD _ WC-3-1 2 RETURN NODE
+ Controlled Zone,3.2.4 _ FLUR-3-3,3.2.4 _ FLUR-3-3 EQUIPMENT,,3.2.4 _ FLUR-3-3 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.2.4 _ FLUR-3-3,3.2.4 _ FLUR-3-3 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.2.4 _ FLUR-3-3,3.2.4 _ FLUR-3-3 RETURN NODE
+ Controlled Zone,3.2.4 _ FLUR-3-3 2,3.2.4 _ FLUR-3-3 2 EQUIPMENT,,3.2.4 _ FLUR-3-3 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.2.4 _ FLUR-3-3 2,3.2.4 _ FLUR-3-3 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.2.4 _ FLUR-3-3 2,3.2.4 _ FLUR-3-3 2 RETURN NODE
+ Controlled Zone,3.3.1 _ ZIMMER-3-3,3.3.1 _ ZIMMER-3-3 EQUIPMENT,,3.3.1 _ ZIMMER-3-3 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.3.1 _ ZIMMER-3-3,3.3.1 _ ZIMMER-3-3 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.3.1 _ ZIMMER-3-3,3.3.1 _ ZIMMER-3-3 RETURN NODE
+ Controlled Zone,3.3.1 _ ZIMMER-3-3 2,3.3.1 _ ZIMMER-3-3 2 EQUIPMENT,,3.3.1 _ ZIMMER-3-3 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.3.1 _ ZIMMER-3-3 2,3.3.1 _ ZIMMER-3-3 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.3.1 _ ZIMMER-3-3 2,3.3.1 _ ZIMMER-3-3 2 RETURN NODE
+ Controlled Zone,3.3.2 _ ZIMMER-3-4,3.3.2 _ ZIMMER-3-4 EQUIPMENT,,3.3.2 _ ZIMMER-3-4 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.3.2 _ ZIMMER-3-4,3.3.2 _ ZIMMER-3-4 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.3.2 _ ZIMMER-3-4,3.3.2 _ ZIMMER-3-4 RETURN NODE
+ Controlled Zone,3.3.2 _ ZIMMER-3-4 2,3.3.2 _ ZIMMER-3-4 2 EQUIPMENT,,3.3.2 _ ZIMMER-3-4 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.3.2 _ ZIMMER-3-4 2,3.3.2 _ ZIMMER-3-4 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.3.2 _ ZIMMER-3-4 2,3.3.2 _ ZIMMER-3-4 2 RETURN NODE
+ Controlled Zone,3.3.3 _ BAD _ WC-3-1,3.3.3 _ BAD _ WC-3-1 EQUIPMENT,,3.3.3 _ BAD _ WC-3-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.3.3 _ BAD _ WC-3-1,3.3.3 _ BAD _ WC-3-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.3.3 _ BAD _ WC-3-1,3.3.3 _ BAD _ WC-3-1 RETURN NODE
+ Controlled Zone,3.3.3 _ BAD _ WC-3-1 2,3.3.3 _ BAD _ WC-3-1 2 EQUIPMENT,,3.3.3 _ BAD _ WC-3-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.3.3 _ BAD _ WC-3-1 2,3.3.3 _ BAD _ WC-3-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.3.3 _ BAD _ WC-3-1 2,3.3.3 _ BAD _ WC-3-1 2 RETURN NODE
+ Controlled Zone,3.3.4 _ FLUR-3-4,3.3.4 _ FLUR-3-4 EQUIPMENT,,3.3.4 _ FLUR-3-4 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.3.4 _ FLUR-3-4,3.3.4 _ FLUR-3-4 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.3.4 _ FLUR-3-4,3.3.4 _ FLUR-3-4 RETURN NODE
+ Controlled Zone,3.3.4 _ FLUR-3-4 2,3.3.4 _ FLUR-3-4 2 EQUIPMENT,,3.3.4 _ FLUR-3-4 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,3.3.4 _ FLUR-3-4 2,3.3.4 _ FLUR-3-4 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,3.3.4 _ FLUR-3-4 2,3.3.4 _ FLUR-3-4 2 RETURN NODE
+ Controlled Zone,04.0.2 _ KELLERRAUM-04-2,04.0.2 _ KELLERRAUM-04-2 EQUIPMENT,,04.0.2 _ KELLERRAUM-04-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,04.0.2 _ KELLERRAUM-04-2,04.0.2 _ KELLERRAUM-04-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,04.0.2 _ KELLERRAUM-04-2,04.0.2 _ KELLERRAUM-04-2 RETURN NODE
+ Controlled Zone,04.0.3 _ FLUR-04-1,04.0.3 _ FLUR-04-1 EQUIPMENT,,04.0.3 _ FLUR-04-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,04.0.3 _ FLUR-04-1,04.0.3 _ FLUR-04-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,04.0.3 _ FLUR-04-1,04.0.3 _ FLUR-04-1 RETURN NODE
+ Controlled Zone,04.1.1 _ WOHNEN _ KOCHEN-04-1,04.1.1 _ WOHNEN _ KOCHEN-04-1 EQUIPMENT,,04.1.1 _ WOHNEN _ KOCHEN-04-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,04.1.1 _ WOHNEN _ KOCHEN-04-1,04.1.1 _ WOHNEN _ KOCHEN-04-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,04.1.1 _ WOHNEN _ KOCHEN-04-1,04.1.1 _ WOHNEN _ KOCHEN-04-1 RETURN NODE
+ Controlled Zone,04.1.2 _ WC-04-1,04.1.2 _ WC-04-1 EQUIPMENT,,04.1.2 _ WC-04-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,04.1.2 _ WC-04-1,04.1.2 _ WC-04-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,04.1.2 _ WC-04-1,04.1.2 _ WC-04-1 RETURN NODE
+ Controlled Zone,04.1.3 _ FLUR-04-2,04.1.3 _ FLUR-04-2 EQUIPMENT,,04.1.3 _ FLUR-04-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,04.1.3 _ FLUR-04-2,04.1.3 _ FLUR-04-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,04.1.3 _ FLUR-04-2,04.1.3 _ FLUR-04-2 RETURN NODE
+ Controlled Zone,4.2.1 _ ZIMMER-4-1,4.2.1 _ ZIMMER-4-1 EQUIPMENT,,4.2.1 _ ZIMMER-4-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.2.1 _ ZIMMER-4-1,4.2.1 _ ZIMMER-4-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.2.1 _ ZIMMER-4-1,4.2.1 _ ZIMMER-4-1 RETURN NODE
+ Controlled Zone,4.2.1 _ ZIMMER-4-1 2,4.2.1 _ ZIMMER-4-1 2 EQUIPMENT,,4.2.1 _ ZIMMER-4-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.2.1 _ ZIMMER-4-1 2,4.2.1 _ ZIMMER-4-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.2.1 _ ZIMMER-4-1 2,4.2.1 _ ZIMMER-4-1 2 RETURN NODE
+ Controlled Zone,4.2.2 _ ZIMMER-4-2,4.2.2 _ ZIMMER-4-2 EQUIPMENT,,4.2.2 _ ZIMMER-4-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.2.2 _ ZIMMER-4-2,4.2.2 _ ZIMMER-4-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.2.2 _ ZIMMER-4-2,4.2.2 _ ZIMMER-4-2 RETURN NODE
+ Controlled Zone,4.2.2 _ ZIMMER-4-2 2,4.2.2 _ ZIMMER-4-2 2 EQUIPMENT,,4.2.2 _ ZIMMER-4-2 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.2.2 _ ZIMMER-4-2 2,4.2.2 _ ZIMMER-4-2 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.2.2 _ ZIMMER-4-2 2,4.2.2 _ ZIMMER-4-2 2 RETURN NODE
+ Controlled Zone,4.2.3 _ BAD _ WC-4-1,4.2.3 _ BAD _ WC-4-1 EQUIPMENT,,4.2.3 _ BAD _ WC-4-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.2.3 _ BAD _ WC-4-1,4.2.3 _ BAD _ WC-4-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.2.3 _ BAD _ WC-4-1,4.2.3 _ BAD _ WC-4-1 RETURN NODE
+ Controlled Zone,4.2.3 _ BAD _ WC-4-1 2,4.2.3 _ BAD _ WC-4-1 2 EQUIPMENT,,4.2.3 _ BAD _ WC-4-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.2.3 _ BAD _ WC-4-1 2,4.2.3 _ BAD _ WC-4-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.2.3 _ BAD _ WC-4-1 2,4.2.3 _ BAD _ WC-4-1 2 RETURN NODE
+ Controlled Zone,4.2.4 _ FLUR-4-3,4.2.4 _ FLUR-4-3 EQUIPMENT,,4.2.4 _ FLUR-4-3 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.2.4 _ FLUR-4-3,4.2.4 _ FLUR-4-3 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.2.4 _ FLUR-4-3,4.2.4 _ FLUR-4-3 RETURN NODE
+ Controlled Zone,4.2.4 _ FLUR-4-3 2,4.2.4 _ FLUR-4-3 2 EQUIPMENT,,4.2.4 _ FLUR-4-3 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.2.4 _ FLUR-4-3 2,4.2.4 _ FLUR-4-3 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.2.4 _ FLUR-4-3 2,4.2.4 _ FLUR-4-3 2 RETURN NODE
+ Controlled Zone,4.3.1 _ ZIMMER-4-3,4.3.1 _ ZIMMER-4-3 EQUIPMENT,,4.3.1 _ ZIMMER-4-3 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.3.1 _ ZIMMER-4-3,4.3.1 _ ZIMMER-4-3 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.3.1 _ ZIMMER-4-3,4.3.1 _ ZIMMER-4-3 RETURN NODE
+ Controlled Zone,4.3.1 _ ZIMMER-4-3 2,4.3.1 _ ZIMMER-4-3 2 EQUIPMENT,,4.3.1 _ ZIMMER-4-3 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.3.1 _ ZIMMER-4-3 2,4.3.1 _ ZIMMER-4-3 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.3.1 _ ZIMMER-4-3 2,4.3.1 _ ZIMMER-4-3 2 RETURN NODE
+ Controlled Zone,4.3.2 _ ZIMMER-4-4,4.3.2 _ ZIMMER-4-4 EQUIPMENT,,4.3.2 _ ZIMMER-4-4 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.3.2 _ ZIMMER-4-4,4.3.2 _ ZIMMER-4-4 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.3.2 _ ZIMMER-4-4,4.3.2 _ ZIMMER-4-4 RETURN NODE
+ Controlled Zone,4.3.2 _ ZIMMER-4-4 2,4.3.2 _ ZIMMER-4-4 2 EQUIPMENT,,4.3.2 _ ZIMMER-4-4 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.3.2 _ ZIMMER-4-4 2,4.3.2 _ ZIMMER-4-4 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.3.2 _ ZIMMER-4-4 2,4.3.2 _ ZIMMER-4-4 2 RETURN NODE
+ Controlled Zone,4.3.3 _ BAD _ WC-4-1,4.3.3 _ BAD _ WC-4-1 EQUIPMENT,,4.3.3 _ BAD _ WC-4-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.3.3 _ BAD _ WC-4-1,4.3.3 _ BAD _ WC-4-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.3.3 _ BAD _ WC-4-1,4.3.3 _ BAD _ WC-4-1 RETURN NODE
+ Controlled Zone,4.3.3 _ BAD _ WC-4-1 2,4.3.3 _ BAD _ WC-4-1 2 EQUIPMENT,,4.3.3 _ BAD _ WC-4-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.3.3 _ BAD _ WC-4-1 2,4.3.3 _ BAD _ WC-4-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.3.3 _ BAD _ WC-4-1 2,4.3.3 _ BAD _ WC-4-1 2 RETURN NODE
+ Controlled Zone,4.3.4 _ FLUR-4-4,4.3.4 _ FLUR-4-4 EQUIPMENT,,4.3.4 _ FLUR-4-4 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.3.4 _ FLUR-4-4,4.3.4 _ FLUR-4-4 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.3.4 _ FLUR-4-4,4.3.4 _ FLUR-4-4 RETURN NODE
+ Controlled Zone,4.3.4 _ FLUR-4-4 2,4.3.4 _ FLUR-4-4 2 EQUIPMENT,,4.3.4 _ FLUR-4-4 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,4.3.4 _ FLUR-4-4 2,4.3.4 _ FLUR-4-4 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,4.3.4 _ FLUR-4-4 2,4.3.4 _ FLUR-4-4 2 RETURN NODE
+ Controlled Zone,05.0.2 _ KELLERRAUM-05-2,05.0.2 _ KELLERRAUM-05-2 EQUIPMENT,,05.0.2 _ KELLERRAUM-05-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,05.0.2 _ KELLERRAUM-05-2,05.0.2 _ KELLERRAUM-05-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,05.0.2 _ KELLERRAUM-05-2,05.0.2 _ KELLERRAUM-05-2 RETURN NODE
+ Controlled Zone,05.0.3 _ FLUR-05-1,05.0.3 _ FLUR-05-1 EQUIPMENT,,05.0.3 _ FLUR-05-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,05.0.3 _ FLUR-05-1,05.0.3 _ FLUR-05-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,05.0.3 _ FLUR-05-1,05.0.3 _ FLUR-05-1 RETURN NODE
+ Controlled Zone,05.1.1 _ WOHNEN _ KOCHEN-05-1,05.1.1 _ WOHNEN _ KOCHEN-05-1 EQUIPMENT,,05.1.1 _ WOHNEN _ KOCHEN-05-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,05.1.1 _ WOHNEN _ KOCHEN-05-1,05.1.1 _ WOHNEN _ KOCHEN-05-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,05.1.1 _ WOHNEN _ KOCHEN-05-1,05.1.1 _ WOHNEN _ KOCHEN-05-1 RETURN NODE
+ Controlled Zone,05.1.2 _ WC-05-1,05.1.2 _ WC-05-1 EQUIPMENT,,05.1.2 _ WC-05-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,05.1.2 _ WC-05-1,05.1.2 _ WC-05-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,05.1.2 _ WC-05-1,05.1.2 _ WC-05-1 RETURN NODE
+ Controlled Zone,05.1.3 _ FLUR-05-2,05.1.3 _ FLUR-05-2 EQUIPMENT,,05.1.3 _ FLUR-05-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,05.1.3 _ FLUR-05-2,05.1.3 _ FLUR-05-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,05.1.3 _ FLUR-05-2,05.1.3 _ FLUR-05-2 RETURN NODE
+ Controlled Zone,5.1.1 _ WOHNEN _ KOCHEN-5-1,5.1.1 _ WOHNEN _ KOCHEN-5-1 EQUIPMENT,,5.1.1 _ WOHNEN _ KOCHEN-5-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.1.1 _ WOHNEN _ KOCHEN-5-1,5.1.1 _ WOHNEN _ KOCHEN-5-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.1.1 _ WOHNEN _ KOCHEN-5-1,5.1.1 _ WOHNEN _ KOCHEN-5-1 RETURN NODE
+ Controlled Zone,5.2.1 _ ZIMMER-5-1,5.2.1 _ ZIMMER-5-1 EQUIPMENT,,5.2.1 _ ZIMMER-5-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.2.1 _ ZIMMER-5-1,5.2.1 _ ZIMMER-5-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.2.1 _ ZIMMER-5-1,5.2.1 _ ZIMMER-5-1 RETURN NODE
+ Controlled Zone,5.2.1 _ ZIMMER-5-1 2,5.2.1 _ ZIMMER-5-1 2 EQUIPMENT,,5.2.1 _ ZIMMER-5-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.2.1 _ ZIMMER-5-1 2,5.2.1 _ ZIMMER-5-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.2.1 _ ZIMMER-5-1 2,5.2.1 _ ZIMMER-5-1 2 RETURN NODE
+ Controlled Zone,5.2.2 _ ZIMMER-5-2,5.2.2 _ ZIMMER-5-2 EQUIPMENT,,5.2.2 _ ZIMMER-5-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.2.2 _ ZIMMER-5-2,5.2.2 _ ZIMMER-5-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.2.2 _ ZIMMER-5-2,5.2.2 _ ZIMMER-5-2 RETURN NODE
+ Controlled Zone,5.2.2 _ ZIMMER-5-2 2,5.2.2 _ ZIMMER-5-2 2 EQUIPMENT,,5.2.2 _ ZIMMER-5-2 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.2.2 _ ZIMMER-5-2 2,5.2.2 _ ZIMMER-5-2 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.2.2 _ ZIMMER-5-2 2,5.2.2 _ ZIMMER-5-2 2 RETURN NODE
+ Controlled Zone,5.2.3 _ BAD _ WC-5-1,5.2.3 _ BAD _ WC-5-1 EQUIPMENT,,5.2.3 _ BAD _ WC-5-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.2.3 _ BAD _ WC-5-1,5.2.3 _ BAD _ WC-5-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.2.3 _ BAD _ WC-5-1,5.2.3 _ BAD _ WC-5-1 RETURN NODE
+ Controlled Zone,5.2.3 _ BAD _ WC-5-1 2,5.2.3 _ BAD _ WC-5-1 2 EQUIPMENT,,5.2.3 _ BAD _ WC-5-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.2.3 _ BAD _ WC-5-1 2,5.2.3 _ BAD _ WC-5-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.2.3 _ BAD _ WC-5-1 2,5.2.3 _ BAD _ WC-5-1 2 RETURN NODE
+ Controlled Zone,5.2.4 _ FLUR-5-3,5.2.4 _ FLUR-5-3 EQUIPMENT,,5.2.4 _ FLUR-5-3 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.2.4 _ FLUR-5-3,5.2.4 _ FLUR-5-3 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.2.4 _ FLUR-5-3,5.2.4 _ FLUR-5-3 RETURN NODE
+ Controlled Zone,5.2.4 _ FLUR-5-3 2,5.2.4 _ FLUR-5-3 2 EQUIPMENT,,5.2.4 _ FLUR-5-3 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.2.4 _ FLUR-5-3 2,5.2.4 _ FLUR-5-3 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.2.4 _ FLUR-5-3 2,5.2.4 _ FLUR-5-3 2 RETURN NODE
+ Controlled Zone,5.3.1 _ ZIMMER-5-3,5.3.1 _ ZIMMER-5-3 EQUIPMENT,,5.3.1 _ ZIMMER-5-3 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.3.1 _ ZIMMER-5-3,5.3.1 _ ZIMMER-5-3 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.3.1 _ ZIMMER-5-3,5.3.1 _ ZIMMER-5-3 RETURN NODE
+ Controlled Zone,5.3.1 _ ZIMMER-5-3 2,5.3.1 _ ZIMMER-5-3 2 EQUIPMENT,,5.3.1 _ ZIMMER-5-3 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.3.1 _ ZIMMER-5-3 2,5.3.1 _ ZIMMER-5-3 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.3.1 _ ZIMMER-5-3 2,5.3.1 _ ZIMMER-5-3 2 RETURN NODE
+ Controlled Zone,5.3.2 _ ZIMMER-5-4,5.3.2 _ ZIMMER-5-4 EQUIPMENT,,5.3.2 _ ZIMMER-5-4 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.3.2 _ ZIMMER-5-4,5.3.2 _ ZIMMER-5-4 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.3.2 _ ZIMMER-5-4,5.3.2 _ ZIMMER-5-4 RETURN NODE
+ Controlled Zone,5.3.2 _ ZIMMER-5-4 2,5.3.2 _ ZIMMER-5-4 2 EQUIPMENT,,5.3.2 _ ZIMMER-5-4 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.3.2 _ ZIMMER-5-4 2,5.3.2 _ ZIMMER-5-4 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.3.2 _ ZIMMER-5-4 2,5.3.2 _ ZIMMER-5-4 2 RETURN NODE
+ Controlled Zone,5.3.3 _ BAD _ WC-5-1,5.3.3 _ BAD _ WC-5-1 EQUIPMENT,,5.3.3 _ BAD _ WC-5-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.3.3 _ BAD _ WC-5-1,5.3.3 _ BAD _ WC-5-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.3.3 _ BAD _ WC-5-1,5.3.3 _ BAD _ WC-5-1 RETURN NODE
+ Controlled Zone,5.3.3 _ BAD _ WC-5-1 2,5.3.3 _ BAD _ WC-5-1 2 EQUIPMENT,,5.3.3 _ BAD _ WC-5-1 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.3.3 _ BAD _ WC-5-1 2,5.3.3 _ BAD _ WC-5-1 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.3.3 _ BAD _ WC-5-1 2,5.3.3 _ BAD _ WC-5-1 2 RETURN NODE
+ Controlled Zone,5.3.4 _ FLUR-5-4,5.3.4 _ FLUR-5-4 EQUIPMENT,,5.3.4 _ FLUR-5-4 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.3.4 _ FLUR-5-4,5.3.4 _ FLUR-5-4 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.3.4 _ FLUR-5-4,5.3.4 _ FLUR-5-4 RETURN NODE
+ Controlled Zone,5.3.4 _ FLUR-5-4 2,5.3.4 _ FLUR-5-4 2 EQUIPMENT,,5.3.4 _ FLUR-5-4 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,5.3.4 _ FLUR-5-4 2,5.3.4 _ FLUR-5-4 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,5.3.4 _ FLUR-5-4 2,5.3.4 _ FLUR-5-4 2 RETURN NODE
+ Controlled Zone,06.0.2 _ KELLERRAUM-06-2,06.0.2 _ KELLERRAUM-06-2 EQUIPMENT,,06.0.2 _ KELLERRAUM-06-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,06.0.2 _ KELLERRAUM-06-2,06.0.2 _ KELLERRAUM-06-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,06.0.2 _ KELLERRAUM-06-2,06.0.2 _ KELLERRAUM-06-2 RETURN NODE
+ Controlled Zone,06.0.3 _ FLUR-06-1,06.0.3 _ FLUR-06-1 EQUIPMENT,,06.0.3 _ FLUR-06-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,06.0.3 _ FLUR-06-1,06.0.3 _ FLUR-06-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,06.0.3 _ FLUR-06-1,06.0.3 _ FLUR-06-1 RETURN NODE
+ Controlled Zone,06.1.1 _ WOHNEN _ KOCHEN-06-1,06.1.1 _ WOHNEN _ KOCHEN-06-1 EQUIPMENT,,06.1.1 _ WOHNEN _ KOCHEN-06-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,06.1.1 _ WOHNEN _ KOCHEN-06-1,06.1.1 _ WOHNEN _ KOCHEN-06-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,06.1.1 _ WOHNEN _ KOCHEN-06-1,06.1.1 _ WOHNEN _ KOCHEN-06-1 RETURN NODE
+ Controlled Zone,06.1.2 _ WC-06-1,06.1.2 _ WC-06-1 EQUIPMENT,,06.1.2 _ WC-06-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,06.1.2 _ WC-06-1,06.1.2 _ WC-06-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,06.1.2 _ WC-06-1,06.1.2 _ WC-06-1 RETURN NODE
+ Controlled Zone,06.1.3 _ FLUR-06-2,06.1.3 _ FLUR-06-2 EQUIPMENT,,06.1.3 _ FLUR-06-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,06.1.3 _ FLUR-06-2,06.1.3 _ FLUR-06-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,06.1.3 _ FLUR-06-2,06.1.3 _ FLUR-06-2 RETURN NODE
+ Controlled Zone,07.0.2 _ KELLERRAUM-07-2,07.0.2 _ KELLERRAUM-07-2 EQUIPMENT,,07.0.2 _ KELLERRAUM-07-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,07.0.2 _ KELLERRAUM-07-2,07.0.2 _ KELLERRAUM-07-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,07.0.2 _ KELLERRAUM-07-2,07.0.2 _ KELLERRAUM-07-2 RETURN NODE
+ Controlled Zone,07.0.3 _ FLUR-07-1,07.0.3 _ FLUR-07-1 EQUIPMENT,,07.0.3 _ FLUR-07-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,07.0.3 _ FLUR-07-1,07.0.3 _ FLUR-07-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,07.0.3 _ FLUR-07-1,07.0.3 _ FLUR-07-1 RETURN NODE
+ Controlled Zone,07.1.2 _ WC-07-1,07.1.2 _ WC-07-1 EQUIPMENT,,07.1.2 _ WC-07-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,07.1.2 _ WC-07-1,07.1.2 _ WC-07-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,07.1.2 _ WC-07-1,07.1.2 _ WC-07-1 RETURN NODE
+ Controlled Zone,07.1.3 _ FLUR-07-2,07.1.3 _ FLUR-07-2 EQUIPMENT,,07.1.3 _ FLUR-07-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,07.1.3 _ FLUR-07-2,07.1.3 _ FLUR-07-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,07.1.3 _ FLUR-07-2,07.1.3 _ FLUR-07-2 RETURN NODE
+ Controlled Zone,08.0.2 _ KELLERRAUM-08-2,08.0.2 _ KELLERRAUM-08-2 EQUIPMENT,,08.0.2 _ KELLERRAUM-08-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,08.0.2 _ KELLERRAUM-08-2,08.0.2 _ KELLERRAUM-08-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,08.0.2 _ KELLERRAUM-08-2,08.0.2 _ KELLERRAUM-08-2 RETURN NODE
+ Controlled Zone,08.0.3 _ FLUR-08-1,08.0.3 _ FLUR-08-1 EQUIPMENT,,08.0.3 _ FLUR-08-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,08.0.3 _ FLUR-08-1,08.0.3 _ FLUR-08-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,08.0.3 _ FLUR-08-1,08.0.3 _ FLUR-08-1 RETURN NODE
+ Controlled Zone,08.1.1 _ WOHNEN _ KOCHEN-08-1,08.1.1 _ WOHNEN _ KOCHEN-08-1 EQUIPMENT,,08.1.1 _ WOHNEN _ KOCHEN-08-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,08.1.1 _ WOHNEN _ KOCHEN-08-1,08.1.1 _ WOHNEN _ KOCHEN-08-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,08.1.1 _ WOHNEN _ KOCHEN-08-1,08.1.1 _ WOHNEN _ KOCHEN-08-1 RETURN NODE
+ Controlled Zone,08.1.2 _ WC-08-1,08.1.2 _ WC-08-1 EQUIPMENT,,08.1.2 _ WC-08-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,08.1.2 _ WC-08-1,08.1.2 _ WC-08-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,08.1.2 _ WC-08-1,08.1.2 _ WC-08-1 RETURN NODE
+ Controlled Zone,08.1.3 _ FLUR-08-2,08.1.3 _ FLUR-08-2 EQUIPMENT,,08.1.3 _ FLUR-08-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,08.1.3 _ FLUR-08-2,08.1.3 _ FLUR-08-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,08.1.3 _ FLUR-08-2,08.1.3 _ FLUR-08-2 RETURN NODE
+ Controlled Zone,09.0.2 _ KELLERRAUM-09-2,09.0.2 _ KELLERRAUM-09-2 EQUIPMENT,,09.0.2 _ KELLERRAUM-09-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,09.0.2 _ KELLERRAUM-09-2,09.0.2 _ KELLERRAUM-09-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,09.0.2 _ KELLERRAUM-09-2,09.0.2 _ KELLERRAUM-09-2 RETURN NODE
+ Controlled Zone,09.0.3 _ FLUR-09-1,09.0.3 _ FLUR-09-1 EQUIPMENT,,09.0.3 _ FLUR-09-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,09.0.3 _ FLUR-09-1,09.0.3 _ FLUR-09-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,09.0.3 _ FLUR-09-1,09.0.3 _ FLUR-09-1 RETURN NODE
+ Controlled Zone,09.1.1 _ WOHNEN _ KOCHEN-09-1,09.1.1 _ WOHNEN _ KOCHEN-09-1 EQUIPMENT,,09.1.1 _ WOHNEN _ KOCHEN-09-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,09.1.1 _ WOHNEN _ KOCHEN-09-1,09.1.1 _ WOHNEN _ KOCHEN-09-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,09.1.1 _ WOHNEN _ KOCHEN-09-1,09.1.1 _ WOHNEN _ KOCHEN-09-1 RETURN NODE
+ Controlled Zone,09.1.2 _ WC-09-1,09.1.2 _ WC-09-1 EQUIPMENT,,09.1.2 _ WC-09-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,09.1.2 _ WC-09-1,09.1.2 _ WC-09-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,09.1.2 _ WC-09-1,09.1.2 _ WC-09-1 RETURN NODE
+ Controlled Zone,10.0.2 _ KELLERRAUM-10-2,10.0.2 _ KELLERRAUM-10-2 EQUIPMENT,,10.0.2 _ KELLERRAUM-10-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,10.0.2 _ KELLERRAUM-10-2,10.0.2 _ KELLERRAUM-10-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,10.0.2 _ KELLERRAUM-10-2,10.0.2 _ KELLERRAUM-10-2 RETURN NODE
+ Controlled Zone,10.0.3 _ FLUR-10-1,10.0.3 _ FLUR-10-1 EQUIPMENT,,10.0.3 _ FLUR-10-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,10.0.3 _ FLUR-10-1,10.0.3 _ FLUR-10-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,10.0.3 _ FLUR-10-1,10.0.3 _ FLUR-10-1 RETURN NODE
+ Controlled Zone,10.1.2 _ WC-10-1,10.1.2 _ WC-10-1 EQUIPMENT,,10.1.2 _ WC-10-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,10.1.2 _ WC-10-1,10.1.2 _ WC-10-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,10.1.2 _ WC-10-1,10.1.2 _ WC-10-1 RETURN NODE
+ Controlled Zone,10.1.3 _ FLUR-10-2,10.1.3 _ FLUR-10-2 EQUIPMENT,,10.1.3 _ FLUR-10-2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,10.1.3 _ FLUR-10-2,10.1.3 _ FLUR-10-2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,10.1.3 _ FLUR-10-2,10.1.3 _ FLUR-10-2 RETURN NODE
+ Controlled Zone,10.1.3 _ FLUR-10-2 2,10.1.3 _ FLUR-10-2 2 EQUIPMENT,,10.1.3 _ FLUR-10-2 2 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,10.1.3 _ FLUR-10-2 2,10.1.3 _ FLUR-10-2 2 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,10.1.3 _ FLUR-10-2 2,10.1.3 _ FLUR-10-2 2 RETURN NODE
+ Controlled Zone,067.1.1 _ WOHNEN _ KOCHEN-07-1,067.1.1 _ WOHNEN _ KOCHEN-07-1 EQUIPMENT,,067.1.1 _ WOHNEN _ KOCHEN-07-1 AIR NODE,1,0,1
+   Controlled Zone Inlet,1,067.1.1 _ WOHNEN _ KOCHEN-07-1,067.1.1 _ WOHNEN _ KOCHEN-07-1 SUPPLY NODE,Undefined,N/A
+   Controlled Zone Return,1,067.1.1 _ WOHNEN _ KOCHEN-07-1,067.1.1 _ WOHNEN _ KOCHEN-07-1 RETURN NODE
+! ===============================================================
+! <#Zone Equipment Lists>,<Number of Zone Equipment Lists>
+ #Zone Equipment Lists,130
+! <Zone Equipment List>,<Zone Equipment List Count>,<Zone Equipment List Name>,<Zone Name>,<Number of Components>
+! <Zone Equipment Component>,<Component Count>,<Component Type>,<Component Name>,<Zone Name>,<Heating Priority>,<Cooling Priority>
+ Zone Equipment List,2,01.0.2 _ KELLERRAUM-01-2 EQUIPMENT,01.0.2 _ KELLERRAUM-01-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,01.0.2 _ KELLERRAUM-01-2 IDEAL LOADS,01.0.2 _ KELLERRAUM-01-2,1,1
+ Zone Equipment List,3,01.0.3 _ FLUR-01-1 EQUIPMENT,01.0.3 _ FLUR-01-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,01.0.3 _ FLUR-01-1 IDEAL LOADS,01.0.3 _ FLUR-01-1,1,1
+ Zone Equipment List,4,01.1.1 _ WOHNEN _ KOCHEN-01-1 EQUIPMENT,01.1.1 _ WOHNEN _ KOCHEN-01-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,01.1.1 _ WOHNEN _ KOCHEN-01-1 IDEAL LOADS,01.1.1 _ WOHNEN _ KOCHEN-01-1,1,1
+ Zone Equipment List,5,01.1.2 _ WC-01-1 EQUIPMENT,01.1.2 _ WC-01-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,01.1.2 _ WC-01-1 IDEAL LOADS,01.1.2 _ WC-01-1,1,1
+ Zone Equipment List,6,01.1.3 _ FLUR-01-2 EQUIPMENT,01.1.3 _ FLUR-01-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,01.1.3 _ FLUR-01-2 IDEAL LOADS,01.1.3 _ FLUR-01-2,1,1
+ Zone Equipment List,7,1.2.1 _ ZIMMER-1-1 EQUIPMENT,1.2.1 _ ZIMMER-1-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.1 _ ZIMMER-1-1 IDEAL LOADS,1.2.1 _ ZIMMER-1-1,1,1
+ Zone Equipment List,8,1.2.1 _ ZIMMER-1-1 2 EQUIPMENT,1.2.1 _ ZIMMER-1-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.1 _ ZIMMER-1-1 2 IDEAL LOADS,1.2.1 _ ZIMMER-1-1 2,1,1
+ Zone Equipment List,9,1.2.2 _ ZIMMER-1-2 EQUIPMENT,1.2.2 _ ZIMMER-1-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.2 _ ZIMMER-1-2 IDEAL LOADS,1.2.2 _ ZIMMER-1-2,1,1
+ Zone Equipment List,10,1.2.2 _ ZIMMER-1-2 2 EQUIPMENT,1.2.2 _ ZIMMER-1-2 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.2 _ ZIMMER-1-2 2 IDEAL LOADS,1.2.2 _ ZIMMER-1-2 2,1,1
+ Zone Equipment List,11,1.2.3 _ BAD _ WC-1-1 EQUIPMENT,1.2.3 _ BAD _ WC-1-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.3 _ BAD _ WC-1-1 IDEAL LOADS,1.2.3 _ BAD _ WC-1-1,1,1
+ Zone Equipment List,12,1.2.3 _ BAD _ WC-1-1 2 EQUIPMENT,1.2.3 _ BAD _ WC-1-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.3 _ BAD _ WC-1-1 2 IDEAL LOADS,1.2.3 _ BAD _ WC-1-1 2,1,1
+ Zone Equipment List,13,1.2.4 _ FLUR-1-3 EQUIPMENT,1.2.4 _ FLUR-1-3,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.4 _ FLUR-1-3 IDEAL LOADS,1.2.4 _ FLUR-1-3,1,1
+ Zone Equipment List,14,1.2.4 _ FLUR-1-3 2 EQUIPMENT,1.2.4 _ FLUR-1-3 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.4 _ FLUR-1-3 2 IDEAL LOADS,1.2.4 _ FLUR-1-3 2,1,1
+ Zone Equipment List,15,1.3.1 _ ZIMMER-1-3 EQUIPMENT,1.3.1 _ ZIMMER-1-3,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.1 _ ZIMMER-1-3 IDEAL LOADS,1.3.1 _ ZIMMER-1-3,1,1
+ Zone Equipment List,16,1.3.1 _ ZIMMER-1-3 2 EQUIPMENT,1.3.1 _ ZIMMER-1-3 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.1 _ ZIMMER-1-3 2 IDEAL LOADS,1.3.1 _ ZIMMER-1-3 2,1,1
+ Zone Equipment List,17,1.3.2 _ ZIMMER-1-4 EQUIPMENT,1.3.2 _ ZIMMER-1-4,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.2 _ ZIMMER-1-4 IDEAL LOADS,1.3.2 _ ZIMMER-1-4,1,1
+ Zone Equipment List,18,1.3.2 _ ZIMMER-1-4 2 EQUIPMENT,1.3.2 _ ZIMMER-1-4 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.2 _ ZIMMER-1-4 2 IDEAL LOADS,1.3.2 _ ZIMMER-1-4 2,1,1
+ Zone Equipment List,19,1.3.3 _ BAD _ WC-1-1 EQUIPMENT,1.3.3 _ BAD _ WC-1-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.3 _ BAD _ WC-1-1 IDEAL LOADS,1.3.3 _ BAD _ WC-1-1,1,1
+ Zone Equipment List,20,1.3.3 _ BAD _ WC-1-1 2 EQUIPMENT,1.3.3 _ BAD _ WC-1-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.3 _ BAD _ WC-1-1 2 IDEAL LOADS,1.3.3 _ BAD _ WC-1-1 2,1,1
+ Zone Equipment List,21,1.3.4 _ FLUR-1-4 EQUIPMENT,1.3.4 _ FLUR-1-4,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.4 _ FLUR-1-4 IDEAL LOADS,1.3.4 _ FLUR-1-4,1,1
+ Zone Equipment List,22,1.3.4 _ FLUR-1-4 2 EQUIPMENT,1.3.4 _ FLUR-1-4 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.4 _ FLUR-1-4 2 IDEAL LOADS,1.3.4 _ FLUR-1-4 2,1,1
+ Zone Equipment List,24,02.0.2 _ KELLERRAUM-02-2 EQUIPMENT,02.0.2 _ KELLERRAUM-02-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,02.0.2 _ KELLERRAUM-02-2 IDEAL LOADS,02.0.2 _ KELLERRAUM-02-2,1,1
+ Zone Equipment List,25,02.0.3 _ FLUR-02-1 EQUIPMENT,02.0.3 _ FLUR-02-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,02.0.3 _ FLUR-02-1 IDEAL LOADS,02.0.3 _ FLUR-02-1,1,1
+ Zone Equipment List,26,02.1.1 _ WOHNEN _ KOCHEN-02-1 EQUIPMENT,02.1.1 _ WOHNEN _ KOCHEN-02-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,02.1.1 _ WOHNEN _ KOCHEN-02-1 IDEAL LOADS,02.1.1 _ WOHNEN _ KOCHEN-02-1,1,1
+ Zone Equipment List,27,02.1.2 _ WC-02-1 EQUIPMENT,02.1.2 _ WC-02-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,02.1.2 _ WC-02-1 IDEAL LOADS,02.1.2 _ WC-02-1,1,1
+ Zone Equipment List,28,02.1.3 _ FLUR-02-2 EQUIPMENT,02.1.3 _ FLUR-02-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,02.1.3 _ FLUR-02-2 IDEAL LOADS,02.1.3 _ FLUR-02-2,1,1
+ Zone Equipment List,29,2.2.1 _ ZIMMER-2-1 EQUIPMENT,2.2.1 _ ZIMMER-2-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.1 _ ZIMMER-2-1 IDEAL LOADS,2.2.1 _ ZIMMER-2-1,1,1
+ Zone Equipment List,30,2.2.1 _ ZIMMER-2-1 2 EQUIPMENT,2.2.1 _ ZIMMER-2-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.1 _ ZIMMER-2-1 2 IDEAL LOADS,2.2.1 _ ZIMMER-2-1 2,1,1
+ Zone Equipment List,31,2.2.2 _ ZIMMER-2-2 EQUIPMENT,2.2.2 _ ZIMMER-2-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.2 _ ZIMMER-2-2 IDEAL LOADS,2.2.2 _ ZIMMER-2-2,1,1
+ Zone Equipment List,32,2.2.2 _ ZIMMER-2-2 2 EQUIPMENT,2.2.2 _ ZIMMER-2-2 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.2 _ ZIMMER-2-2 2 IDEAL LOADS,2.2.2 _ ZIMMER-2-2 2,1,1
+ Zone Equipment List,33,2.2.3 _ BAD _ WC-2-1 EQUIPMENT,2.2.3 _ BAD _ WC-2-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.3 _ BAD _ WC-2-1 IDEAL LOADS,2.2.3 _ BAD _ WC-2-1,1,1
+ Zone Equipment List,34,2.2.3 _ BAD _ WC-2-1 2 EQUIPMENT,2.2.3 _ BAD _ WC-2-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.3 _ BAD _ WC-2-1 2 IDEAL LOADS,2.2.3 _ BAD _ WC-2-1 2,1,1
+ Zone Equipment List,35,2.2.4 _ FLUR-2-3 EQUIPMENT,2.2.4 _ FLUR-2-3,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.4 _ FLUR-2-3 IDEAL LOADS,2.2.4 _ FLUR-2-3,1,1
+ Zone Equipment List,36,2.2.4 _ FLUR-2-3 2 EQUIPMENT,2.2.4 _ FLUR-2-3 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.4 _ FLUR-2-3 2 IDEAL LOADS,2.2.4 _ FLUR-2-3 2,1,1
+ Zone Equipment List,37,2.3.1 _ ZIMMER-2-3 EQUIPMENT,2.3.1 _ ZIMMER-2-3,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.1 _ ZIMMER-2-3 IDEAL LOADS,2.3.1 _ ZIMMER-2-3,1,1
+ Zone Equipment List,38,2.3.1 _ ZIMMER-2-3 2 EQUIPMENT,2.3.1 _ ZIMMER-2-3 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.1 _ ZIMMER-2-3 2 IDEAL LOADS,2.3.1 _ ZIMMER-2-3 2,1,1
+ Zone Equipment List,39,2.3.2 _ ZIMMER-2-4 EQUIPMENT,2.3.2 _ ZIMMER-2-4,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.2 _ ZIMMER-2-4 IDEAL LOADS,2.3.2 _ ZIMMER-2-4,1,1
+ Zone Equipment List,40,2.3.2 _ ZIMMER-2-4 2 EQUIPMENT,2.3.2 _ ZIMMER-2-4 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.2 _ ZIMMER-2-4 2 IDEAL LOADS,2.3.2 _ ZIMMER-2-4 2,1,1
+ Zone Equipment List,41,2.3.3 _ BAD _ WC-2-1 EQUIPMENT,2.3.3 _ BAD _ WC-2-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.3 _ BAD _ WC-2-1 IDEAL LOADS,2.3.3 _ BAD _ WC-2-1,1,1
+ Zone Equipment List,42,2.3.3 _ BAD _ WC-2-1 2 EQUIPMENT,2.3.3 _ BAD _ WC-2-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.3 _ BAD _ WC-2-1 2 IDEAL LOADS,2.3.3 _ BAD _ WC-2-1 2,1,1
+ Zone Equipment List,43,2.3.4 _ FLUR-2-4 EQUIPMENT,2.3.4 _ FLUR-2-4,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.4 _ FLUR-2-4 IDEAL LOADS,2.3.4 _ FLUR-2-4,1,1
+ Zone Equipment List,44,2.3.4 _ FLUR-2-4 2 EQUIPMENT,2.3.4 _ FLUR-2-4 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.4 _ FLUR-2-4 2 IDEAL LOADS,2.3.4 _ FLUR-2-4 2,1,1
+ Zone Equipment List,46,03.0.2 _ KELLERRAUM-03-2 EQUIPMENT,03.0.2 _ KELLERRAUM-03-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,03.0.2 _ KELLERRAUM-03-2 IDEAL LOADS,03.0.2 _ KELLERRAUM-03-2,1,1
+ Zone Equipment List,47,03.0.3 _ FLUR-03-1 EQUIPMENT,03.0.3 _ FLUR-03-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,03.0.3 _ FLUR-03-1 IDEAL LOADS,03.0.3 _ FLUR-03-1,1,1
+ Zone Equipment List,48,03.1.1 _ WOHNEN _ KOCHEN-03-1 EQUIPMENT,03.1.1 _ WOHNEN _ KOCHEN-03-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,03.1.1 _ WOHNEN _ KOCHEN-03-1 IDEAL LOADS,03.1.1 _ WOHNEN _ KOCHEN-03-1,1,1
+ Zone Equipment List,49,03.1.2 _ WC-03-1 EQUIPMENT,03.1.2 _ WC-03-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,03.1.2 _ WC-03-1 IDEAL LOADS,03.1.2 _ WC-03-1,1,1
+ Zone Equipment List,50,03.1.3 _ FLUR-03-2 EQUIPMENT,03.1.3 _ FLUR-03-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,03.1.3 _ FLUR-03-2 IDEAL LOADS,03.1.3 _ FLUR-03-2,1,1
+ Zone Equipment List,51,3.2.1 _ ZIMMER-3-1 EQUIPMENT,3.2.1 _ ZIMMER-3-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.1 _ ZIMMER-3-1 IDEAL LOADS,3.2.1 _ ZIMMER-3-1,1,1
+ Zone Equipment List,52,3.2.1 _ ZIMMER-3-1 2 EQUIPMENT,3.2.1 _ ZIMMER-3-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.1 _ ZIMMER-3-1 2 IDEAL LOADS,3.2.1 _ ZIMMER-3-1 2,1,1
+ Zone Equipment List,53,3.2.2 _ ZIMMER-3-2 EQUIPMENT,3.2.2 _ ZIMMER-3-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.2 _ ZIMMER-3-2 IDEAL LOADS,3.2.2 _ ZIMMER-3-2,1,1
+ Zone Equipment List,54,3.2.2 _ ZIMMER-3-2 2 EQUIPMENT,3.2.2 _ ZIMMER-3-2 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.2 _ ZIMMER-3-2 2 IDEAL LOADS,3.2.2 _ ZIMMER-3-2 2,1,1
+ Zone Equipment List,55,3.2.3 _ BAD _ WC-3-1 EQUIPMENT,3.2.3 _ BAD _ WC-3-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.3 _ BAD _ WC-3-1 IDEAL LOADS,3.2.3 _ BAD _ WC-3-1,1,1
+ Zone Equipment List,56,3.2.3 _ BAD _ WC-3-1 2 EQUIPMENT,3.2.3 _ BAD _ WC-3-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.3 _ BAD _ WC-3-1 2 IDEAL LOADS,3.2.3 _ BAD _ WC-3-1 2,1,1
+ Zone Equipment List,57,3.2.4 _ FLUR-3-3 EQUIPMENT,3.2.4 _ FLUR-3-3,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.4 _ FLUR-3-3 IDEAL LOADS,3.2.4 _ FLUR-3-3,1,1
+ Zone Equipment List,58,3.2.4 _ FLUR-3-3 2 EQUIPMENT,3.2.4 _ FLUR-3-3 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.4 _ FLUR-3-3 2 IDEAL LOADS,3.2.4 _ FLUR-3-3 2,1,1
+ Zone Equipment List,59,3.3.1 _ ZIMMER-3-3 EQUIPMENT,3.3.1 _ ZIMMER-3-3,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.1 _ ZIMMER-3-3 IDEAL LOADS,3.3.1 _ ZIMMER-3-3,1,1
+ Zone Equipment List,60,3.3.1 _ ZIMMER-3-3 2 EQUIPMENT,3.3.1 _ ZIMMER-3-3 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.1 _ ZIMMER-3-3 2 IDEAL LOADS,3.3.1 _ ZIMMER-3-3 2,1,1
+ Zone Equipment List,61,3.3.2 _ ZIMMER-3-4 EQUIPMENT,3.3.2 _ ZIMMER-3-4,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.2 _ ZIMMER-3-4 IDEAL LOADS,3.3.2 _ ZIMMER-3-4,1,1
+ Zone Equipment List,62,3.3.2 _ ZIMMER-3-4 2 EQUIPMENT,3.3.2 _ ZIMMER-3-4 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.2 _ ZIMMER-3-4 2 IDEAL LOADS,3.3.2 _ ZIMMER-3-4 2,1,1
+ Zone Equipment List,63,3.3.3 _ BAD _ WC-3-1 EQUIPMENT,3.3.3 _ BAD _ WC-3-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.3 _ BAD _ WC-3-1 IDEAL LOADS,3.3.3 _ BAD _ WC-3-1,1,1
+ Zone Equipment List,64,3.3.3 _ BAD _ WC-3-1 2 EQUIPMENT,3.3.3 _ BAD _ WC-3-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.3 _ BAD _ WC-3-1 2 IDEAL LOADS,3.3.3 _ BAD _ WC-3-1 2,1,1
+ Zone Equipment List,65,3.3.4 _ FLUR-3-4 EQUIPMENT,3.3.4 _ FLUR-3-4,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.4 _ FLUR-3-4 IDEAL LOADS,3.3.4 _ FLUR-3-4,1,1
+ Zone Equipment List,66,3.3.4 _ FLUR-3-4 2 EQUIPMENT,3.3.4 _ FLUR-3-4 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.4 _ FLUR-3-4 2 IDEAL LOADS,3.3.4 _ FLUR-3-4 2,1,1
+ Zone Equipment List,68,04.0.2 _ KELLERRAUM-04-2 EQUIPMENT,04.0.2 _ KELLERRAUM-04-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,04.0.2 _ KELLERRAUM-04-2 IDEAL LOADS,04.0.2 _ KELLERRAUM-04-2,1,1
+ Zone Equipment List,69,04.0.3 _ FLUR-04-1 EQUIPMENT,04.0.3 _ FLUR-04-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,04.0.3 _ FLUR-04-1 IDEAL LOADS,04.0.3 _ FLUR-04-1,1,1
+ Zone Equipment List,70,04.1.1 _ WOHNEN _ KOCHEN-04-1 EQUIPMENT,04.1.1 _ WOHNEN _ KOCHEN-04-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,04.1.1 _ WOHNEN _ KOCHEN-04-1 IDEAL LOADS,04.1.1 _ WOHNEN _ KOCHEN-04-1,1,1
+ Zone Equipment List,71,04.1.2 _ WC-04-1 EQUIPMENT,04.1.2 _ WC-04-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,04.1.2 _ WC-04-1 IDEAL LOADS,04.1.2 _ WC-04-1,1,1
+ Zone Equipment List,72,04.1.3 _ FLUR-04-2 EQUIPMENT,04.1.3 _ FLUR-04-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,04.1.3 _ FLUR-04-2 IDEAL LOADS,04.1.3 _ FLUR-04-2,1,1
+ Zone Equipment List,73,4.2.1 _ ZIMMER-4-1 EQUIPMENT,4.2.1 _ ZIMMER-4-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.1 _ ZIMMER-4-1 IDEAL LOADS,4.2.1 _ ZIMMER-4-1,1,1
+ Zone Equipment List,74,4.2.1 _ ZIMMER-4-1 2 EQUIPMENT,4.2.1 _ ZIMMER-4-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.1 _ ZIMMER-4-1 2 IDEAL LOADS,4.2.1 _ ZIMMER-4-1 2,1,1
+ Zone Equipment List,75,4.2.2 _ ZIMMER-4-2 EQUIPMENT,4.2.2 _ ZIMMER-4-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.2 _ ZIMMER-4-2 IDEAL LOADS,4.2.2 _ ZIMMER-4-2,1,1
+ Zone Equipment List,76,4.2.2 _ ZIMMER-4-2 2 EQUIPMENT,4.2.2 _ ZIMMER-4-2 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.2 _ ZIMMER-4-2 2 IDEAL LOADS,4.2.2 _ ZIMMER-4-2 2,1,1
+ Zone Equipment List,77,4.2.3 _ BAD _ WC-4-1 EQUIPMENT,4.2.3 _ BAD _ WC-4-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.3 _ BAD _ WC-4-1 IDEAL LOADS,4.2.3 _ BAD _ WC-4-1,1,1
+ Zone Equipment List,78,4.2.3 _ BAD _ WC-4-1 2 EQUIPMENT,4.2.3 _ BAD _ WC-4-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.3 _ BAD _ WC-4-1 2 IDEAL LOADS,4.2.3 _ BAD _ WC-4-1 2,1,1
+ Zone Equipment List,79,4.2.4 _ FLUR-4-3 EQUIPMENT,4.2.4 _ FLUR-4-3,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.4 _ FLUR-4-3 IDEAL LOADS,4.2.4 _ FLUR-4-3,1,1
+ Zone Equipment List,80,4.2.4 _ FLUR-4-3 2 EQUIPMENT,4.2.4 _ FLUR-4-3 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.4 _ FLUR-4-3 2 IDEAL LOADS,4.2.4 _ FLUR-4-3 2,1,1
+ Zone Equipment List,81,4.3.1 _ ZIMMER-4-3 EQUIPMENT,4.3.1 _ ZIMMER-4-3,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.1 _ ZIMMER-4-3 IDEAL LOADS,4.3.1 _ ZIMMER-4-3,1,1
+ Zone Equipment List,82,4.3.1 _ ZIMMER-4-3 2 EQUIPMENT,4.3.1 _ ZIMMER-4-3 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.1 _ ZIMMER-4-3 2 IDEAL LOADS,4.3.1 _ ZIMMER-4-3 2,1,1
+ Zone Equipment List,83,4.3.2 _ ZIMMER-4-4 EQUIPMENT,4.3.2 _ ZIMMER-4-4,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.2 _ ZIMMER-4-4 IDEAL LOADS,4.3.2 _ ZIMMER-4-4,1,1
+ Zone Equipment List,84,4.3.2 _ ZIMMER-4-4 2 EQUIPMENT,4.3.2 _ ZIMMER-4-4 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.2 _ ZIMMER-4-4 2 IDEAL LOADS,4.3.2 _ ZIMMER-4-4 2,1,1
+ Zone Equipment List,85,4.3.3 _ BAD _ WC-4-1 EQUIPMENT,4.3.3 _ BAD _ WC-4-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.3 _ BAD _ WC-4-1 IDEAL LOADS,4.3.3 _ BAD _ WC-4-1,1,1
+ Zone Equipment List,86,4.3.3 _ BAD _ WC-4-1 2 EQUIPMENT,4.3.3 _ BAD _ WC-4-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.3 _ BAD _ WC-4-1 2 IDEAL LOADS,4.3.3 _ BAD _ WC-4-1 2,1,1
+ Zone Equipment List,87,4.3.4 _ FLUR-4-4 EQUIPMENT,4.3.4 _ FLUR-4-4,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.4 _ FLUR-4-4 IDEAL LOADS,4.3.4 _ FLUR-4-4,1,1
+ Zone Equipment List,88,4.3.4 _ FLUR-4-4 2 EQUIPMENT,4.3.4 _ FLUR-4-4 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.4 _ FLUR-4-4 2 IDEAL LOADS,4.3.4 _ FLUR-4-4 2,1,1
+ Zone Equipment List,90,05.0.2 _ KELLERRAUM-05-2 EQUIPMENT,05.0.2 _ KELLERRAUM-05-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,05.0.2 _ KELLERRAUM-05-2 IDEAL LOADS,05.0.2 _ KELLERRAUM-05-2,1,1
+ Zone Equipment List,91,05.0.3 _ FLUR-05-1 EQUIPMENT,05.0.3 _ FLUR-05-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,05.0.3 _ FLUR-05-1 IDEAL LOADS,05.0.3 _ FLUR-05-1,1,1
+ Zone Equipment List,92,05.1.1 _ WOHNEN _ KOCHEN-05-1 EQUIPMENT,05.1.1 _ WOHNEN _ KOCHEN-05-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,05.1.1 _ WOHNEN _ KOCHEN-05-1 IDEAL LOADS,05.1.1 _ WOHNEN _ KOCHEN-05-1,1,1
+ Zone Equipment List,93,05.1.2 _ WC-05-1 EQUIPMENT,05.1.2 _ WC-05-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,05.1.2 _ WC-05-1 IDEAL LOADS,05.1.2 _ WC-05-1,1,1
+ Zone Equipment List,94,05.1.3 _ FLUR-05-2 EQUIPMENT,05.1.3 _ FLUR-05-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,05.1.3 _ FLUR-05-2 IDEAL LOADS,05.1.3 _ FLUR-05-2,1,1
+ Zone Equipment List,95,5.1.1 _ WOHNEN _ KOCHEN-5-1 EQUIPMENT,5.1.1 _ WOHNEN _ KOCHEN-5-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.1.1 _ WOHNEN _ KOCHEN-5-1 IDEAL LOADS,5.1.1 _ WOHNEN _ KOCHEN-5-1,1,1
+ Zone Equipment List,96,5.2.1 _ ZIMMER-5-1 EQUIPMENT,5.2.1 _ ZIMMER-5-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.1 _ ZIMMER-5-1 IDEAL LOADS,5.2.1 _ ZIMMER-5-1,1,1
+ Zone Equipment List,97,5.2.1 _ ZIMMER-5-1 2 EQUIPMENT,5.2.1 _ ZIMMER-5-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.1 _ ZIMMER-5-1 2 IDEAL LOADS,5.2.1 _ ZIMMER-5-1 2,1,1
+ Zone Equipment List,98,5.2.2 _ ZIMMER-5-2 EQUIPMENT,5.2.2 _ ZIMMER-5-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.2 _ ZIMMER-5-2 IDEAL LOADS,5.2.2 _ ZIMMER-5-2,1,1
+ Zone Equipment List,99,5.2.2 _ ZIMMER-5-2 2 EQUIPMENT,5.2.2 _ ZIMMER-5-2 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.2 _ ZIMMER-5-2 2 IDEAL LOADS,5.2.2 _ ZIMMER-5-2 2,1,1
+ Zone Equipment List,100,5.2.3 _ BAD _ WC-5-1 EQUIPMENT,5.2.3 _ BAD _ WC-5-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.3 _ BAD _ WC-5-1 IDEAL LOADS,5.2.3 _ BAD _ WC-5-1,1,1
+ Zone Equipment List,101,5.2.3 _ BAD _ WC-5-1 2 EQUIPMENT,5.2.3 _ BAD _ WC-5-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.3 _ BAD _ WC-5-1 2 IDEAL LOADS,5.2.3 _ BAD _ WC-5-1 2,1,1
+ Zone Equipment List,102,5.2.4 _ FLUR-5-3 EQUIPMENT,5.2.4 _ FLUR-5-3,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.4 _ FLUR-5-3 IDEAL LOADS,5.2.4 _ FLUR-5-3,1,1
+ Zone Equipment List,103,5.2.4 _ FLUR-5-3 2 EQUIPMENT,5.2.4 _ FLUR-5-3 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.4 _ FLUR-5-3 2 IDEAL LOADS,5.2.4 _ FLUR-5-3 2,1,1
+ Zone Equipment List,104,5.3.1 _ ZIMMER-5-3 EQUIPMENT,5.3.1 _ ZIMMER-5-3,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.1 _ ZIMMER-5-3 IDEAL LOADS,5.3.1 _ ZIMMER-5-3,1,1
+ Zone Equipment List,105,5.3.1 _ ZIMMER-5-3 2 EQUIPMENT,5.3.1 _ ZIMMER-5-3 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.1 _ ZIMMER-5-3 2 IDEAL LOADS,5.3.1 _ ZIMMER-5-3 2,1,1
+ Zone Equipment List,106,5.3.2 _ ZIMMER-5-4 EQUIPMENT,5.3.2 _ ZIMMER-5-4,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.2 _ ZIMMER-5-4 IDEAL LOADS,5.3.2 _ ZIMMER-5-4,1,1
+ Zone Equipment List,107,5.3.2 _ ZIMMER-5-4 2 EQUIPMENT,5.3.2 _ ZIMMER-5-4 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.2 _ ZIMMER-5-4 2 IDEAL LOADS,5.3.2 _ ZIMMER-5-4 2,1,1
+ Zone Equipment List,108,5.3.3 _ BAD _ WC-5-1 EQUIPMENT,5.3.3 _ BAD _ WC-5-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.3 _ BAD _ WC-5-1 IDEAL LOADS,5.3.3 _ BAD _ WC-5-1,1,1
+ Zone Equipment List,109,5.3.3 _ BAD _ WC-5-1 2 EQUIPMENT,5.3.3 _ BAD _ WC-5-1 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.3 _ BAD _ WC-5-1 2 IDEAL LOADS,5.3.3 _ BAD _ WC-5-1 2,1,1
+ Zone Equipment List,110,5.3.4 _ FLUR-5-4 EQUIPMENT,5.3.4 _ FLUR-5-4,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.4 _ FLUR-5-4 IDEAL LOADS,5.3.4 _ FLUR-5-4,1,1
+ Zone Equipment List,111,5.3.4 _ FLUR-5-4 2 EQUIPMENT,5.3.4 _ FLUR-5-4 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.4 _ FLUR-5-4 2 IDEAL LOADS,5.3.4 _ FLUR-5-4 2,1,1
+ Zone Equipment List,113,06.0.2 _ KELLERRAUM-06-2 EQUIPMENT,06.0.2 _ KELLERRAUM-06-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,06.0.2 _ KELLERRAUM-06-2 IDEAL LOADS,06.0.2 _ KELLERRAUM-06-2,1,1
+ Zone Equipment List,114,06.0.3 _ FLUR-06-1 EQUIPMENT,06.0.3 _ FLUR-06-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,06.0.3 _ FLUR-06-1 IDEAL LOADS,06.0.3 _ FLUR-06-1,1,1
+ Zone Equipment List,115,06.1.1 _ WOHNEN _ KOCHEN-06-1 EQUIPMENT,06.1.1 _ WOHNEN _ KOCHEN-06-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,06.1.1 _ WOHNEN _ KOCHEN-06-1 IDEAL LOADS,06.1.1 _ WOHNEN _ KOCHEN-06-1,1,1
+ Zone Equipment List,116,06.1.2 _ WC-06-1 EQUIPMENT,06.1.2 _ WC-06-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,06.1.2 _ WC-06-1 IDEAL LOADS,06.1.2 _ WC-06-1,1,1
+ Zone Equipment List,117,06.1.3 _ FLUR-06-2 EQUIPMENT,06.1.3 _ FLUR-06-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,06.1.3 _ FLUR-06-2 IDEAL LOADS,06.1.3 _ FLUR-06-2,1,1
+ Zone Equipment List,119,07.0.2 _ KELLERRAUM-07-2 EQUIPMENT,07.0.2 _ KELLERRAUM-07-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,07.0.2 _ KELLERRAUM-07-2 IDEAL LOADS,07.0.2 _ KELLERRAUM-07-2,1,1
+ Zone Equipment List,120,07.0.3 _ FLUR-07-1 EQUIPMENT,07.0.3 _ FLUR-07-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,07.0.3 _ FLUR-07-1 IDEAL LOADS,07.0.3 _ FLUR-07-1,1,1
+ Zone Equipment List,121,07.1.2 _ WC-07-1 EQUIPMENT,07.1.2 _ WC-07-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,07.1.2 _ WC-07-1 IDEAL LOADS,07.1.2 _ WC-07-1,1,1
+ Zone Equipment List,122,07.1.3 _ FLUR-07-2 EQUIPMENT,07.1.3 _ FLUR-07-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,07.1.3 _ FLUR-07-2 IDEAL LOADS,07.1.3 _ FLUR-07-2,1,1
+ Zone Equipment List,124,08.0.2 _ KELLERRAUM-08-2 EQUIPMENT,08.0.2 _ KELLERRAUM-08-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,08.0.2 _ KELLERRAUM-08-2 IDEAL LOADS,08.0.2 _ KELLERRAUM-08-2,1,1
+ Zone Equipment List,125,08.0.3 _ FLUR-08-1 EQUIPMENT,08.0.3 _ FLUR-08-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,08.0.3 _ FLUR-08-1 IDEAL LOADS,08.0.3 _ FLUR-08-1,1,1
+ Zone Equipment List,126,08.1.1 _ WOHNEN _ KOCHEN-08-1 EQUIPMENT,08.1.1 _ WOHNEN _ KOCHEN-08-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,08.1.1 _ WOHNEN _ KOCHEN-08-1 IDEAL LOADS,08.1.1 _ WOHNEN _ KOCHEN-08-1,1,1
+ Zone Equipment List,127,08.1.2 _ WC-08-1 EQUIPMENT,08.1.2 _ WC-08-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,08.1.2 _ WC-08-1 IDEAL LOADS,08.1.2 _ WC-08-1,1,1
+ Zone Equipment List,128,08.1.3 _ FLUR-08-2 EQUIPMENT,08.1.3 _ FLUR-08-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,08.1.3 _ FLUR-08-2 IDEAL LOADS,08.1.3 _ FLUR-08-2,1,1
+ Zone Equipment List,130,09.0.2 _ KELLERRAUM-09-2 EQUIPMENT,09.0.2 _ KELLERRAUM-09-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,09.0.2 _ KELLERRAUM-09-2 IDEAL LOADS,09.0.2 _ KELLERRAUM-09-2,1,1
+ Zone Equipment List,131,09.0.3 _ FLUR-09-1 EQUIPMENT,09.0.3 _ FLUR-09-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,09.0.3 _ FLUR-09-1 IDEAL LOADS,09.0.3 _ FLUR-09-1,1,1
+ Zone Equipment List,132,09.1.1 _ WOHNEN _ KOCHEN-09-1 EQUIPMENT,09.1.1 _ WOHNEN _ KOCHEN-09-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,09.1.1 _ WOHNEN _ KOCHEN-09-1 IDEAL LOADS,09.1.1 _ WOHNEN _ KOCHEN-09-1,1,1
+ Zone Equipment List,133,09.1.2 _ WC-09-1 EQUIPMENT,09.1.2 _ WC-09-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,09.1.2 _ WC-09-1 IDEAL LOADS,09.1.2 _ WC-09-1,1,1
+ Zone Equipment List,135,10.0.2 _ KELLERRAUM-10-2 EQUIPMENT,10.0.2 _ KELLERRAUM-10-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,10.0.2 _ KELLERRAUM-10-2 IDEAL LOADS,10.0.2 _ KELLERRAUM-10-2,1,1
+ Zone Equipment List,136,10.0.3 _ FLUR-10-1 EQUIPMENT,10.0.3 _ FLUR-10-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,10.0.3 _ FLUR-10-1 IDEAL LOADS,10.0.3 _ FLUR-10-1,1,1
+ Zone Equipment List,137,10.1.2 _ WC-10-1 EQUIPMENT,10.1.2 _ WC-10-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,10.1.2 _ WC-10-1 IDEAL LOADS,10.1.2 _ WC-10-1,1,1
+ Zone Equipment List,138,10.1.3 _ FLUR-10-2 EQUIPMENT,10.1.3 _ FLUR-10-2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,10.1.3 _ FLUR-10-2 IDEAL LOADS,10.1.3 _ FLUR-10-2,1,1
+ Zone Equipment List,139,10.1.3 _ FLUR-10-2 2 EQUIPMENT,10.1.3 _ FLUR-10-2 2,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,10.1.3 _ FLUR-10-2 2 IDEAL LOADS,10.1.3 _ FLUR-10-2 2,1,1
+ Zone Equipment List,140,067.1.1 _ WOHNEN _ KOCHEN-07-1 EQUIPMENT,067.1.1 _ WOHNEN _ KOCHEN-07-1,1
+   Zone Equipment Component,1,ZONEHVAC:IDEALLOADSAIRSYSTEM,067.1.1 _ WOHNEN _ KOCHEN-07-1 IDEAL LOADS,067.1.1 _ WOHNEN _ KOCHEN-07-1,1,1
+! ===============================================================
+! <#AirLoopHVACs>,<Number of AirLoopHVACs>
+ #AirLoopHVACs,0
+! <AirLoopHVAC>,<Air Loop Name>,<# Return Nodes>,<# Supply Nodes>,<# Zones Cooled>,<# Zones Heated>,<Outdoor Air Used>
+! <AirLoop Return Connections>,<Connection Count>,<AirLoopHVAC Name>,<Zn Eqp Return Node #>,<Zn Eqp Return Node Name>,<AirLoop Return Node #>,<Air Loop Return Node Name>
+! <AirLoop Supply Connections>,<Connection Count>,<AirLoopHVAC Name>,<Zn Eqp Supply Node #>,<Zn Eqp Supply Node Name>,<AirLoop Supply Node #>,<Air Loop Supply Node Name>
+! <Cooled Zone Info>,<Cooled Zone Count>,<Cooled Zone Name>,<Cooled Zone Inlet Node #>,<Cooled Zone Inlet Node Name>,<AirLoopHVAC Name>
+! <Heated Zone Info>,<Heated Zone Count>,<Heated Zone Name>,<Heated Zone Inlet Node #>,<Heated Zone Inlet Node Name>,<AirLoopHVAC Name>
+! <Outdoor Air Connections>,<OA Inlet Node #>,<OA Return Air Inlet Node Name>,<OA Outlet Node #>,<OA Mixed Air Outlet Node Name>,<AirLoopHVAC Name>
+! <AirLoopHVAC Connector>,<Connector Type>,<Connector Name>,<Loop Name>,<Loop Type>,<Number of Inlets/Outlets>
+! <AirLoopHVAC Connector Branches>,<Connector Node Count>,<Connector Type>,<Connector Name>,<Inlet Branch>,<Outlet Branch>,<Loop Name>,<Loop Type>
+! <AirLoopHVAC Connector Nodes>,<Connector Node Count>,<Connector Type>,<Connector Name>,<Inlet Node>,<Outlet Node>,<Loop Name>,<Loop Type>
+! ===============================================================
+! <#Parent Node Connections>,<Number of Parent Node Connections>
+ #Parent Node Connections,0
+! <Parent Node Connection>,<Node Name>,<Node ObjectType>,<Node ObjectName>,<Node ConnectionType>,<Node FluidStream>
+! ===============================================================
+! <#Non-Parent Node Connections>,<Number of Non-Parent Node Connections>
+ #Non-Parent Node Connections,520
+! <Non-Parent Node Connection>,<Node Name>,<Node ObjectType>,<Node ObjectName>,<Node ConnectionType>,<Node FluidStream>
+ Non-Parent Node Connection,01.0.2 _ KELLERRAUM-01-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.0.2 _ KELLERRAUM-01-2,ZoneNode,1
+ Non-Parent Node Connection,01.0.2 _ KELLERRAUM-01-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.0.2 _ KELLERRAUM-01-2,ZoneInlet,1
+ Non-Parent Node Connection,01.0.2 _ KELLERRAUM-01-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.0.2 _ KELLERRAUM-01-2,ZoneReturn,1
+ Non-Parent Node Connection,01.0.3 _ FLUR-01-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.0.3 _ FLUR-01-1,ZoneNode,1
+ Non-Parent Node Connection,01.0.3 _ FLUR-01-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.0.3 _ FLUR-01-1,ZoneInlet,1
+ Non-Parent Node Connection,01.0.3 _ FLUR-01-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.0.3 _ FLUR-01-1,ZoneReturn,1
+ Non-Parent Node Connection,01.1.1 _ WOHNEN _ KOCHEN-01-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.1.1 _ WOHNEN _ KOCHEN-01-1,ZoneNode,1
+ Non-Parent Node Connection,01.1.1 _ WOHNEN _ KOCHEN-01-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.1.1 _ WOHNEN _ KOCHEN-01-1,ZoneInlet,1
+ Non-Parent Node Connection,01.1.1 _ WOHNEN _ KOCHEN-01-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.1.1 _ WOHNEN _ KOCHEN-01-1,ZoneReturn,1
+ Non-Parent Node Connection,01.1.2 _ WC-01-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.1.2 _ WC-01-1,ZoneNode,1
+ Non-Parent Node Connection,01.1.2 _ WC-01-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.1.2 _ WC-01-1,ZoneInlet,1
+ Non-Parent Node Connection,01.1.2 _ WC-01-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.1.2 _ WC-01-1,ZoneReturn,1
+ Non-Parent Node Connection,01.1.3 _ FLUR-01-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.1.3 _ FLUR-01-2,ZoneNode,1
+ Non-Parent Node Connection,01.1.3 _ FLUR-01-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.1.3 _ FLUR-01-2,ZoneInlet,1
+ Non-Parent Node Connection,01.1.3 _ FLUR-01-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,01.1.3 _ FLUR-01-2,ZoneReturn,1
+ Non-Parent Node Connection,1.2.1 _ ZIMMER-1-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.1 _ ZIMMER-1-1 2,ZoneNode,1
+ Non-Parent Node Connection,1.2.1 _ ZIMMER-1-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.1 _ ZIMMER-1-1 2,ZoneInlet,1
+ Non-Parent Node Connection,1.2.1 _ ZIMMER-1-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.1 _ ZIMMER-1-1 2,ZoneReturn,1
+ Non-Parent Node Connection,1.2.1 _ ZIMMER-1-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.1 _ ZIMMER-1-1,ZoneNode,1
+ Non-Parent Node Connection,1.2.1 _ ZIMMER-1-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.1 _ ZIMMER-1-1,ZoneInlet,1
+ Non-Parent Node Connection,1.2.1 _ ZIMMER-1-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.1 _ ZIMMER-1-1,ZoneReturn,1
+ Non-Parent Node Connection,1.2.2 _ ZIMMER-1-2 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.2 _ ZIMMER-1-2 2,ZoneNode,1
+ Non-Parent Node Connection,1.2.2 _ ZIMMER-1-2 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.2 _ ZIMMER-1-2 2,ZoneInlet,1
+ Non-Parent Node Connection,1.2.2 _ ZIMMER-1-2 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.2 _ ZIMMER-1-2 2,ZoneReturn,1
+ Non-Parent Node Connection,1.2.2 _ ZIMMER-1-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.2 _ ZIMMER-1-2,ZoneNode,1
+ Non-Parent Node Connection,1.2.2 _ ZIMMER-1-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.2 _ ZIMMER-1-2,ZoneInlet,1
+ Non-Parent Node Connection,1.2.2 _ ZIMMER-1-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.2 _ ZIMMER-1-2,ZoneReturn,1
+ Non-Parent Node Connection,1.2.3 _ BAD _ WC-1-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.3 _ BAD _ WC-1-1 2,ZoneNode,1
+ Non-Parent Node Connection,1.2.3 _ BAD _ WC-1-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.3 _ BAD _ WC-1-1 2,ZoneInlet,1
+ Non-Parent Node Connection,1.2.3 _ BAD _ WC-1-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.3 _ BAD _ WC-1-1 2,ZoneReturn,1
+ Non-Parent Node Connection,1.2.3 _ BAD _ WC-1-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.3 _ BAD _ WC-1-1,ZoneNode,1
+ Non-Parent Node Connection,1.2.3 _ BAD _ WC-1-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.3 _ BAD _ WC-1-1,ZoneInlet,1
+ Non-Parent Node Connection,1.2.3 _ BAD _ WC-1-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.3 _ BAD _ WC-1-1,ZoneReturn,1
+ Non-Parent Node Connection,1.2.4 _ FLUR-1-3 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.4 _ FLUR-1-3 2,ZoneNode,1
+ Non-Parent Node Connection,1.2.4 _ FLUR-1-3 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.4 _ FLUR-1-3 2,ZoneInlet,1
+ Non-Parent Node Connection,1.2.4 _ FLUR-1-3 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.4 _ FLUR-1-3 2,ZoneReturn,1
+ Non-Parent Node Connection,1.2.4 _ FLUR-1-3 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.4 _ FLUR-1-3,ZoneNode,1
+ Non-Parent Node Connection,1.2.4 _ FLUR-1-3 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.4 _ FLUR-1-3,ZoneInlet,1
+ Non-Parent Node Connection,1.2.4 _ FLUR-1-3 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.2.4 _ FLUR-1-3,ZoneReturn,1
+ Non-Parent Node Connection,1.3.1 _ ZIMMER-1-3 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.1 _ ZIMMER-1-3 2,ZoneNode,1
+ Non-Parent Node Connection,1.3.1 _ ZIMMER-1-3 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.1 _ ZIMMER-1-3 2,ZoneInlet,1
+ Non-Parent Node Connection,1.3.1 _ ZIMMER-1-3 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.1 _ ZIMMER-1-3 2,ZoneReturn,1
+ Non-Parent Node Connection,1.3.1 _ ZIMMER-1-3 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.1 _ ZIMMER-1-3,ZoneNode,1
+ Non-Parent Node Connection,1.3.1 _ ZIMMER-1-3 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.1 _ ZIMMER-1-3,ZoneInlet,1
+ Non-Parent Node Connection,1.3.1 _ ZIMMER-1-3 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.1 _ ZIMMER-1-3,ZoneReturn,1
+ Non-Parent Node Connection,1.3.2 _ ZIMMER-1-4 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.2 _ ZIMMER-1-4 2,ZoneNode,1
+ Non-Parent Node Connection,1.3.2 _ ZIMMER-1-4 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.2 _ ZIMMER-1-4 2,ZoneInlet,1
+ Non-Parent Node Connection,1.3.2 _ ZIMMER-1-4 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.2 _ ZIMMER-1-4 2,ZoneReturn,1
+ Non-Parent Node Connection,1.3.2 _ ZIMMER-1-4 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.2 _ ZIMMER-1-4,ZoneNode,1
+ Non-Parent Node Connection,1.3.2 _ ZIMMER-1-4 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.2 _ ZIMMER-1-4,ZoneInlet,1
+ Non-Parent Node Connection,1.3.2 _ ZIMMER-1-4 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.2 _ ZIMMER-1-4,ZoneReturn,1
+ Non-Parent Node Connection,1.3.3 _ BAD _ WC-1-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.3 _ BAD _ WC-1-1 2,ZoneNode,1
+ Non-Parent Node Connection,1.3.3 _ BAD _ WC-1-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.3 _ BAD _ WC-1-1 2,ZoneInlet,1
+ Non-Parent Node Connection,1.3.3 _ BAD _ WC-1-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.3 _ BAD _ WC-1-1 2,ZoneReturn,1
+ Non-Parent Node Connection,1.3.3 _ BAD _ WC-1-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.3 _ BAD _ WC-1-1,ZoneNode,1
+ Non-Parent Node Connection,1.3.3 _ BAD _ WC-1-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.3 _ BAD _ WC-1-1,ZoneInlet,1
+ Non-Parent Node Connection,1.3.3 _ BAD _ WC-1-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.3 _ BAD _ WC-1-1,ZoneReturn,1
+ Non-Parent Node Connection,1.3.4 _ FLUR-1-4 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.4 _ FLUR-1-4 2,ZoneNode,1
+ Non-Parent Node Connection,1.3.4 _ FLUR-1-4 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.4 _ FLUR-1-4 2,ZoneInlet,1
+ Non-Parent Node Connection,1.3.4 _ FLUR-1-4 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.4 _ FLUR-1-4 2,ZoneReturn,1
+ Non-Parent Node Connection,1.3.4 _ FLUR-1-4 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.4 _ FLUR-1-4,ZoneNode,1
+ Non-Parent Node Connection,1.3.4 _ FLUR-1-4 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.4 _ FLUR-1-4,ZoneInlet,1
+ Non-Parent Node Connection,1.3.4 _ FLUR-1-4 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,1.3.4 _ FLUR-1-4,ZoneReturn,1
+ Non-Parent Node Connection,02.0.2 _ KELLERRAUM-02-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.0.2 _ KELLERRAUM-02-2,ZoneNode,1
+ Non-Parent Node Connection,02.0.2 _ KELLERRAUM-02-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.0.2 _ KELLERRAUM-02-2,ZoneInlet,1
+ Non-Parent Node Connection,02.0.2 _ KELLERRAUM-02-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.0.2 _ KELLERRAUM-02-2,ZoneReturn,1
+ Non-Parent Node Connection,02.0.3 _ FLUR-02-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.0.3 _ FLUR-02-1,ZoneNode,1
+ Non-Parent Node Connection,02.0.3 _ FLUR-02-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.0.3 _ FLUR-02-1,ZoneInlet,1
+ Non-Parent Node Connection,02.0.3 _ FLUR-02-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.0.3 _ FLUR-02-1,ZoneReturn,1
+ Non-Parent Node Connection,02.1.1 _ WOHNEN _ KOCHEN-02-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.1.1 _ WOHNEN _ KOCHEN-02-1,ZoneNode,1
+ Non-Parent Node Connection,02.1.1 _ WOHNEN _ KOCHEN-02-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.1.1 _ WOHNEN _ KOCHEN-02-1,ZoneInlet,1
+ Non-Parent Node Connection,02.1.1 _ WOHNEN _ KOCHEN-02-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.1.1 _ WOHNEN _ KOCHEN-02-1,ZoneReturn,1
+ Non-Parent Node Connection,02.1.2 _ WC-02-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.1.2 _ WC-02-1,ZoneNode,1
+ Non-Parent Node Connection,02.1.2 _ WC-02-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.1.2 _ WC-02-1,ZoneInlet,1
+ Non-Parent Node Connection,02.1.2 _ WC-02-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.1.2 _ WC-02-1,ZoneReturn,1
+ Non-Parent Node Connection,02.1.3 _ FLUR-02-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.1.3 _ FLUR-02-2,ZoneNode,1
+ Non-Parent Node Connection,02.1.3 _ FLUR-02-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.1.3 _ FLUR-02-2,ZoneInlet,1
+ Non-Parent Node Connection,02.1.3 _ FLUR-02-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,02.1.3 _ FLUR-02-2,ZoneReturn,1
+ Non-Parent Node Connection,2.2.1 _ ZIMMER-2-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.1 _ ZIMMER-2-1 2,ZoneNode,1
+ Non-Parent Node Connection,2.2.1 _ ZIMMER-2-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.1 _ ZIMMER-2-1 2,ZoneInlet,1
+ Non-Parent Node Connection,2.2.1 _ ZIMMER-2-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.1 _ ZIMMER-2-1 2,ZoneReturn,1
+ Non-Parent Node Connection,2.2.1 _ ZIMMER-2-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.1 _ ZIMMER-2-1,ZoneNode,1
+ Non-Parent Node Connection,2.2.1 _ ZIMMER-2-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.1 _ ZIMMER-2-1,ZoneInlet,1
+ Non-Parent Node Connection,2.2.1 _ ZIMMER-2-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.1 _ ZIMMER-2-1,ZoneReturn,1
+ Non-Parent Node Connection,2.2.2 _ ZIMMER-2-2 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.2 _ ZIMMER-2-2 2,ZoneNode,1
+ Non-Parent Node Connection,2.2.2 _ ZIMMER-2-2 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.2 _ ZIMMER-2-2 2,ZoneInlet,1
+ Non-Parent Node Connection,2.2.2 _ ZIMMER-2-2 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.2 _ ZIMMER-2-2 2,ZoneReturn,1
+ Non-Parent Node Connection,2.2.2 _ ZIMMER-2-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.2 _ ZIMMER-2-2,ZoneNode,1
+ Non-Parent Node Connection,2.2.2 _ ZIMMER-2-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.2 _ ZIMMER-2-2,ZoneInlet,1
+ Non-Parent Node Connection,2.2.2 _ ZIMMER-2-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.2 _ ZIMMER-2-2,ZoneReturn,1
+ Non-Parent Node Connection,2.2.3 _ BAD _ WC-2-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.3 _ BAD _ WC-2-1 2,ZoneNode,1
+ Non-Parent Node Connection,2.2.3 _ BAD _ WC-2-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.3 _ BAD _ WC-2-1 2,ZoneInlet,1
+ Non-Parent Node Connection,2.2.3 _ BAD _ WC-2-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.3 _ BAD _ WC-2-1 2,ZoneReturn,1
+ Non-Parent Node Connection,2.2.3 _ BAD _ WC-2-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.3 _ BAD _ WC-2-1,ZoneNode,1
+ Non-Parent Node Connection,2.2.3 _ BAD _ WC-2-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.3 _ BAD _ WC-2-1,ZoneInlet,1
+ Non-Parent Node Connection,2.2.3 _ BAD _ WC-2-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.3 _ BAD _ WC-2-1,ZoneReturn,1
+ Non-Parent Node Connection,2.2.4 _ FLUR-2-3 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.4 _ FLUR-2-3 2,ZoneNode,1
+ Non-Parent Node Connection,2.2.4 _ FLUR-2-3 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.4 _ FLUR-2-3 2,ZoneInlet,1
+ Non-Parent Node Connection,2.2.4 _ FLUR-2-3 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.4 _ FLUR-2-3 2,ZoneReturn,1
+ Non-Parent Node Connection,2.2.4 _ FLUR-2-3 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.4 _ FLUR-2-3,ZoneNode,1
+ Non-Parent Node Connection,2.2.4 _ FLUR-2-3 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.4 _ FLUR-2-3,ZoneInlet,1
+ Non-Parent Node Connection,2.2.4 _ FLUR-2-3 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.2.4 _ FLUR-2-3,ZoneReturn,1
+ Non-Parent Node Connection,2.3.1 _ ZIMMER-2-3 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.1 _ ZIMMER-2-3 2,ZoneNode,1
+ Non-Parent Node Connection,2.3.1 _ ZIMMER-2-3 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.1 _ ZIMMER-2-3 2,ZoneInlet,1
+ Non-Parent Node Connection,2.3.1 _ ZIMMER-2-3 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.1 _ ZIMMER-2-3 2,ZoneReturn,1
+ Non-Parent Node Connection,2.3.1 _ ZIMMER-2-3 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.1 _ ZIMMER-2-3,ZoneNode,1
+ Non-Parent Node Connection,2.3.1 _ ZIMMER-2-3 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.1 _ ZIMMER-2-3,ZoneInlet,1
+ Non-Parent Node Connection,2.3.1 _ ZIMMER-2-3 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.1 _ ZIMMER-2-3,ZoneReturn,1
+ Non-Parent Node Connection,2.3.2 _ ZIMMER-2-4 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.2 _ ZIMMER-2-4 2,ZoneNode,1
+ Non-Parent Node Connection,2.3.2 _ ZIMMER-2-4 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.2 _ ZIMMER-2-4 2,ZoneInlet,1
+ Non-Parent Node Connection,2.3.2 _ ZIMMER-2-4 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.2 _ ZIMMER-2-4 2,ZoneReturn,1
+ Non-Parent Node Connection,2.3.2 _ ZIMMER-2-4 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.2 _ ZIMMER-2-4,ZoneNode,1
+ Non-Parent Node Connection,2.3.2 _ ZIMMER-2-4 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.2 _ ZIMMER-2-4,ZoneInlet,1
+ Non-Parent Node Connection,2.3.2 _ ZIMMER-2-4 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.2 _ ZIMMER-2-4,ZoneReturn,1
+ Non-Parent Node Connection,2.3.3 _ BAD _ WC-2-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.3 _ BAD _ WC-2-1 2,ZoneNode,1
+ Non-Parent Node Connection,2.3.3 _ BAD _ WC-2-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.3 _ BAD _ WC-2-1 2,ZoneInlet,1
+ Non-Parent Node Connection,2.3.3 _ BAD _ WC-2-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.3 _ BAD _ WC-2-1 2,ZoneReturn,1
+ Non-Parent Node Connection,2.3.3 _ BAD _ WC-2-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.3 _ BAD _ WC-2-1,ZoneNode,1
+ Non-Parent Node Connection,2.3.3 _ BAD _ WC-2-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.3 _ BAD _ WC-2-1,ZoneInlet,1
+ Non-Parent Node Connection,2.3.3 _ BAD _ WC-2-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.3 _ BAD _ WC-2-1,ZoneReturn,1
+ Non-Parent Node Connection,2.3.4 _ FLUR-2-4 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.4 _ FLUR-2-4 2,ZoneNode,1
+ Non-Parent Node Connection,2.3.4 _ FLUR-2-4 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.4 _ FLUR-2-4 2,ZoneInlet,1
+ Non-Parent Node Connection,2.3.4 _ FLUR-2-4 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.4 _ FLUR-2-4 2,ZoneReturn,1
+ Non-Parent Node Connection,2.3.4 _ FLUR-2-4 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.4 _ FLUR-2-4,ZoneNode,1
+ Non-Parent Node Connection,2.3.4 _ FLUR-2-4 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.4 _ FLUR-2-4,ZoneInlet,1
+ Non-Parent Node Connection,2.3.4 _ FLUR-2-4 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,2.3.4 _ FLUR-2-4,ZoneReturn,1
+ Non-Parent Node Connection,03.0.2 _ KELLERRAUM-03-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.0.2 _ KELLERRAUM-03-2,ZoneNode,1
+ Non-Parent Node Connection,03.0.2 _ KELLERRAUM-03-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.0.2 _ KELLERRAUM-03-2,ZoneInlet,1
+ Non-Parent Node Connection,03.0.2 _ KELLERRAUM-03-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.0.2 _ KELLERRAUM-03-2,ZoneReturn,1
+ Non-Parent Node Connection,03.0.3 _ FLUR-03-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.0.3 _ FLUR-03-1,ZoneNode,1
+ Non-Parent Node Connection,03.0.3 _ FLUR-03-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.0.3 _ FLUR-03-1,ZoneInlet,1
+ Non-Parent Node Connection,03.0.3 _ FLUR-03-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.0.3 _ FLUR-03-1,ZoneReturn,1
+ Non-Parent Node Connection,03.1.1 _ WOHNEN _ KOCHEN-03-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.1.1 _ WOHNEN _ KOCHEN-03-1,ZoneNode,1
+ Non-Parent Node Connection,03.1.1 _ WOHNEN _ KOCHEN-03-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.1.1 _ WOHNEN _ KOCHEN-03-1,ZoneInlet,1
+ Non-Parent Node Connection,03.1.1 _ WOHNEN _ KOCHEN-03-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.1.1 _ WOHNEN _ KOCHEN-03-1,ZoneReturn,1
+ Non-Parent Node Connection,03.1.2 _ WC-03-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.1.2 _ WC-03-1,ZoneNode,1
+ Non-Parent Node Connection,03.1.2 _ WC-03-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.1.2 _ WC-03-1,ZoneInlet,1
+ Non-Parent Node Connection,03.1.2 _ WC-03-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.1.2 _ WC-03-1,ZoneReturn,1
+ Non-Parent Node Connection,03.1.3 _ FLUR-03-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.1.3 _ FLUR-03-2,ZoneNode,1
+ Non-Parent Node Connection,03.1.3 _ FLUR-03-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.1.3 _ FLUR-03-2,ZoneInlet,1
+ Non-Parent Node Connection,03.1.3 _ FLUR-03-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,03.1.3 _ FLUR-03-2,ZoneReturn,1
+ Non-Parent Node Connection,3.2.1 _ ZIMMER-3-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.1 _ ZIMMER-3-1 2,ZoneNode,1
+ Non-Parent Node Connection,3.2.1 _ ZIMMER-3-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.1 _ ZIMMER-3-1 2,ZoneInlet,1
+ Non-Parent Node Connection,3.2.1 _ ZIMMER-3-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.1 _ ZIMMER-3-1 2,ZoneReturn,1
+ Non-Parent Node Connection,3.2.1 _ ZIMMER-3-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.1 _ ZIMMER-3-1,ZoneNode,1
+ Non-Parent Node Connection,3.2.1 _ ZIMMER-3-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.1 _ ZIMMER-3-1,ZoneInlet,1
+ Non-Parent Node Connection,3.2.1 _ ZIMMER-3-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.1 _ ZIMMER-3-1,ZoneReturn,1
+ Non-Parent Node Connection,3.2.2 _ ZIMMER-3-2 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.2 _ ZIMMER-3-2 2,ZoneNode,1
+ Non-Parent Node Connection,3.2.2 _ ZIMMER-3-2 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.2 _ ZIMMER-3-2 2,ZoneInlet,1
+ Non-Parent Node Connection,3.2.2 _ ZIMMER-3-2 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.2 _ ZIMMER-3-2 2,ZoneReturn,1
+ Non-Parent Node Connection,3.2.2 _ ZIMMER-3-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.2 _ ZIMMER-3-2,ZoneNode,1
+ Non-Parent Node Connection,3.2.2 _ ZIMMER-3-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.2 _ ZIMMER-3-2,ZoneInlet,1
+ Non-Parent Node Connection,3.2.2 _ ZIMMER-3-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.2 _ ZIMMER-3-2,ZoneReturn,1
+ Non-Parent Node Connection,3.2.3 _ BAD _ WC-3-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.3 _ BAD _ WC-3-1 2,ZoneNode,1
+ Non-Parent Node Connection,3.2.3 _ BAD _ WC-3-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.3 _ BAD _ WC-3-1 2,ZoneInlet,1
+ Non-Parent Node Connection,3.2.3 _ BAD _ WC-3-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.3 _ BAD _ WC-3-1 2,ZoneReturn,1
+ Non-Parent Node Connection,3.2.3 _ BAD _ WC-3-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.3 _ BAD _ WC-3-1,ZoneNode,1
+ Non-Parent Node Connection,3.2.3 _ BAD _ WC-3-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.3 _ BAD _ WC-3-1,ZoneInlet,1
+ Non-Parent Node Connection,3.2.3 _ BAD _ WC-3-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.3 _ BAD _ WC-3-1,ZoneReturn,1
+ Non-Parent Node Connection,3.2.4 _ FLUR-3-3 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.4 _ FLUR-3-3 2,ZoneNode,1
+ Non-Parent Node Connection,3.2.4 _ FLUR-3-3 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.4 _ FLUR-3-3 2,ZoneInlet,1
+ Non-Parent Node Connection,3.2.4 _ FLUR-3-3 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.4 _ FLUR-3-3 2,ZoneReturn,1
+ Non-Parent Node Connection,3.2.4 _ FLUR-3-3 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.4 _ FLUR-3-3,ZoneNode,1
+ Non-Parent Node Connection,3.2.4 _ FLUR-3-3 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.4 _ FLUR-3-3,ZoneInlet,1
+ Non-Parent Node Connection,3.2.4 _ FLUR-3-3 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.2.4 _ FLUR-3-3,ZoneReturn,1
+ Non-Parent Node Connection,3.3.1 _ ZIMMER-3-3 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.1 _ ZIMMER-3-3 2,ZoneNode,1
+ Non-Parent Node Connection,3.3.1 _ ZIMMER-3-3 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.1 _ ZIMMER-3-3 2,ZoneInlet,1
+ Non-Parent Node Connection,3.3.1 _ ZIMMER-3-3 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.1 _ ZIMMER-3-3 2,ZoneReturn,1
+ Non-Parent Node Connection,3.3.1 _ ZIMMER-3-3 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.1 _ ZIMMER-3-3,ZoneNode,1
+ Non-Parent Node Connection,3.3.1 _ ZIMMER-3-3 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.1 _ ZIMMER-3-3,ZoneInlet,1
+ Non-Parent Node Connection,3.3.1 _ ZIMMER-3-3 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.1 _ ZIMMER-3-3,ZoneReturn,1
+ Non-Parent Node Connection,3.3.2 _ ZIMMER-3-4 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.2 _ ZIMMER-3-4 2,ZoneNode,1
+ Non-Parent Node Connection,3.3.2 _ ZIMMER-3-4 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.2 _ ZIMMER-3-4 2,ZoneInlet,1
+ Non-Parent Node Connection,3.3.2 _ ZIMMER-3-4 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.2 _ ZIMMER-3-4 2,ZoneReturn,1
+ Non-Parent Node Connection,3.3.2 _ ZIMMER-3-4 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.2 _ ZIMMER-3-4,ZoneNode,1
+ Non-Parent Node Connection,3.3.2 _ ZIMMER-3-4 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.2 _ ZIMMER-3-4,ZoneInlet,1
+ Non-Parent Node Connection,3.3.2 _ ZIMMER-3-4 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.2 _ ZIMMER-3-4,ZoneReturn,1
+ Non-Parent Node Connection,3.3.3 _ BAD _ WC-3-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.3 _ BAD _ WC-3-1 2,ZoneNode,1
+ Non-Parent Node Connection,3.3.3 _ BAD _ WC-3-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.3 _ BAD _ WC-3-1 2,ZoneInlet,1
+ Non-Parent Node Connection,3.3.3 _ BAD _ WC-3-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.3 _ BAD _ WC-3-1 2,ZoneReturn,1
+ Non-Parent Node Connection,3.3.3 _ BAD _ WC-3-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.3 _ BAD _ WC-3-1,ZoneNode,1
+ Non-Parent Node Connection,3.3.3 _ BAD _ WC-3-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.3 _ BAD _ WC-3-1,ZoneInlet,1
+ Non-Parent Node Connection,3.3.3 _ BAD _ WC-3-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.3 _ BAD _ WC-3-1,ZoneReturn,1
+ Non-Parent Node Connection,3.3.4 _ FLUR-3-4 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.4 _ FLUR-3-4 2,ZoneNode,1
+ Non-Parent Node Connection,3.3.4 _ FLUR-3-4 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.4 _ FLUR-3-4 2,ZoneInlet,1
+ Non-Parent Node Connection,3.3.4 _ FLUR-3-4 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.4 _ FLUR-3-4 2,ZoneReturn,1
+ Non-Parent Node Connection,3.3.4 _ FLUR-3-4 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.4 _ FLUR-3-4,ZoneNode,1
+ Non-Parent Node Connection,3.3.4 _ FLUR-3-4 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.4 _ FLUR-3-4,ZoneInlet,1
+ Non-Parent Node Connection,3.3.4 _ FLUR-3-4 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,3.3.4 _ FLUR-3-4,ZoneReturn,1
+ Non-Parent Node Connection,04.0.2 _ KELLERRAUM-04-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.0.2 _ KELLERRAUM-04-2,ZoneNode,1
+ Non-Parent Node Connection,04.0.2 _ KELLERRAUM-04-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.0.2 _ KELLERRAUM-04-2,ZoneInlet,1
+ Non-Parent Node Connection,04.0.2 _ KELLERRAUM-04-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.0.2 _ KELLERRAUM-04-2,ZoneReturn,1
+ Non-Parent Node Connection,04.0.3 _ FLUR-04-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.0.3 _ FLUR-04-1,ZoneNode,1
+ Non-Parent Node Connection,04.0.3 _ FLUR-04-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.0.3 _ FLUR-04-1,ZoneInlet,1
+ Non-Parent Node Connection,04.0.3 _ FLUR-04-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.0.3 _ FLUR-04-1,ZoneReturn,1
+ Non-Parent Node Connection,04.1.1 _ WOHNEN _ KOCHEN-04-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.1.1 _ WOHNEN _ KOCHEN-04-1,ZoneNode,1
+ Non-Parent Node Connection,04.1.1 _ WOHNEN _ KOCHEN-04-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.1.1 _ WOHNEN _ KOCHEN-04-1,ZoneInlet,1
+ Non-Parent Node Connection,04.1.1 _ WOHNEN _ KOCHEN-04-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.1.1 _ WOHNEN _ KOCHEN-04-1,ZoneReturn,1
+ Non-Parent Node Connection,04.1.2 _ WC-04-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.1.2 _ WC-04-1,ZoneNode,1
+ Non-Parent Node Connection,04.1.2 _ WC-04-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.1.2 _ WC-04-1,ZoneInlet,1
+ Non-Parent Node Connection,04.1.2 _ WC-04-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.1.2 _ WC-04-1,ZoneReturn,1
+ Non-Parent Node Connection,04.1.3 _ FLUR-04-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.1.3 _ FLUR-04-2,ZoneNode,1
+ Non-Parent Node Connection,04.1.3 _ FLUR-04-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.1.3 _ FLUR-04-2,ZoneInlet,1
+ Non-Parent Node Connection,04.1.3 _ FLUR-04-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,04.1.3 _ FLUR-04-2,ZoneReturn,1
+ Non-Parent Node Connection,4.2.1 _ ZIMMER-4-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.1 _ ZIMMER-4-1 2,ZoneNode,1
+ Non-Parent Node Connection,4.2.1 _ ZIMMER-4-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.1 _ ZIMMER-4-1 2,ZoneInlet,1
+ Non-Parent Node Connection,4.2.1 _ ZIMMER-4-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.1 _ ZIMMER-4-1 2,ZoneReturn,1
+ Non-Parent Node Connection,4.2.1 _ ZIMMER-4-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.1 _ ZIMMER-4-1,ZoneNode,1
+ Non-Parent Node Connection,4.2.1 _ ZIMMER-4-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.1 _ ZIMMER-4-1,ZoneInlet,1
+ Non-Parent Node Connection,4.2.1 _ ZIMMER-4-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.1 _ ZIMMER-4-1,ZoneReturn,1
+ Non-Parent Node Connection,4.2.2 _ ZIMMER-4-2 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.2 _ ZIMMER-4-2 2,ZoneNode,1
+ Non-Parent Node Connection,4.2.2 _ ZIMMER-4-2 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.2 _ ZIMMER-4-2 2,ZoneInlet,1
+ Non-Parent Node Connection,4.2.2 _ ZIMMER-4-2 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.2 _ ZIMMER-4-2 2,ZoneReturn,1
+ Non-Parent Node Connection,4.2.2 _ ZIMMER-4-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.2 _ ZIMMER-4-2,ZoneNode,1
+ Non-Parent Node Connection,4.2.2 _ ZIMMER-4-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.2 _ ZIMMER-4-2,ZoneInlet,1
+ Non-Parent Node Connection,4.2.2 _ ZIMMER-4-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.2 _ ZIMMER-4-2,ZoneReturn,1
+ Non-Parent Node Connection,4.2.3 _ BAD _ WC-4-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.3 _ BAD _ WC-4-1 2,ZoneNode,1
+ Non-Parent Node Connection,4.2.3 _ BAD _ WC-4-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.3 _ BAD _ WC-4-1 2,ZoneInlet,1
+ Non-Parent Node Connection,4.2.3 _ BAD _ WC-4-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.3 _ BAD _ WC-4-1 2,ZoneReturn,1
+ Non-Parent Node Connection,4.2.3 _ BAD _ WC-4-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.3 _ BAD _ WC-4-1,ZoneNode,1
+ Non-Parent Node Connection,4.2.3 _ BAD _ WC-4-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.3 _ BAD _ WC-4-1,ZoneInlet,1
+ Non-Parent Node Connection,4.2.3 _ BAD _ WC-4-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.3 _ BAD _ WC-4-1,ZoneReturn,1
+ Non-Parent Node Connection,4.2.4 _ FLUR-4-3 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.4 _ FLUR-4-3 2,ZoneNode,1
+ Non-Parent Node Connection,4.2.4 _ FLUR-4-3 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.4 _ FLUR-4-3 2,ZoneInlet,1
+ Non-Parent Node Connection,4.2.4 _ FLUR-4-3 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.4 _ FLUR-4-3 2,ZoneReturn,1
+ Non-Parent Node Connection,4.2.4 _ FLUR-4-3 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.4 _ FLUR-4-3,ZoneNode,1
+ Non-Parent Node Connection,4.2.4 _ FLUR-4-3 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.4 _ FLUR-4-3,ZoneInlet,1
+ Non-Parent Node Connection,4.2.4 _ FLUR-4-3 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.2.4 _ FLUR-4-3,ZoneReturn,1
+ Non-Parent Node Connection,4.3.1 _ ZIMMER-4-3 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.1 _ ZIMMER-4-3 2,ZoneNode,1
+ Non-Parent Node Connection,4.3.1 _ ZIMMER-4-3 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.1 _ ZIMMER-4-3 2,ZoneInlet,1
+ Non-Parent Node Connection,4.3.1 _ ZIMMER-4-3 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.1 _ ZIMMER-4-3 2,ZoneReturn,1
+ Non-Parent Node Connection,4.3.1 _ ZIMMER-4-3 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.1 _ ZIMMER-4-3,ZoneNode,1
+ Non-Parent Node Connection,4.3.1 _ ZIMMER-4-3 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.1 _ ZIMMER-4-3,ZoneInlet,1
+ Non-Parent Node Connection,4.3.1 _ ZIMMER-4-3 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.1 _ ZIMMER-4-3,ZoneReturn,1
+ Non-Parent Node Connection,4.3.2 _ ZIMMER-4-4 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.2 _ ZIMMER-4-4 2,ZoneNode,1
+ Non-Parent Node Connection,4.3.2 _ ZIMMER-4-4 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.2 _ ZIMMER-4-4 2,ZoneInlet,1
+ Non-Parent Node Connection,4.3.2 _ ZIMMER-4-4 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.2 _ ZIMMER-4-4 2,ZoneReturn,1
+ Non-Parent Node Connection,4.3.2 _ ZIMMER-4-4 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.2 _ ZIMMER-4-4,ZoneNode,1
+ Non-Parent Node Connection,4.3.2 _ ZIMMER-4-4 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.2 _ ZIMMER-4-4,ZoneInlet,1
+ Non-Parent Node Connection,4.3.2 _ ZIMMER-4-4 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.2 _ ZIMMER-4-4,ZoneReturn,1
+ Non-Parent Node Connection,4.3.3 _ BAD _ WC-4-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.3 _ BAD _ WC-4-1 2,ZoneNode,1
+ Non-Parent Node Connection,4.3.3 _ BAD _ WC-4-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.3 _ BAD _ WC-4-1 2,ZoneInlet,1
+ Non-Parent Node Connection,4.3.3 _ BAD _ WC-4-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.3 _ BAD _ WC-4-1 2,ZoneReturn,1
+ Non-Parent Node Connection,4.3.3 _ BAD _ WC-4-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.3 _ BAD _ WC-4-1,ZoneNode,1
+ Non-Parent Node Connection,4.3.3 _ BAD _ WC-4-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.3 _ BAD _ WC-4-1,ZoneInlet,1
+ Non-Parent Node Connection,4.3.3 _ BAD _ WC-4-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.3 _ BAD _ WC-4-1,ZoneReturn,1
+ Non-Parent Node Connection,4.3.4 _ FLUR-4-4 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.4 _ FLUR-4-4 2,ZoneNode,1
+ Non-Parent Node Connection,4.3.4 _ FLUR-4-4 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.4 _ FLUR-4-4 2,ZoneInlet,1
+ Non-Parent Node Connection,4.3.4 _ FLUR-4-4 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.4 _ FLUR-4-4 2,ZoneReturn,1
+ Non-Parent Node Connection,4.3.4 _ FLUR-4-4 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.4 _ FLUR-4-4,ZoneNode,1
+ Non-Parent Node Connection,4.3.4 _ FLUR-4-4 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.4 _ FLUR-4-4,ZoneInlet,1
+ Non-Parent Node Connection,4.3.4 _ FLUR-4-4 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,4.3.4 _ FLUR-4-4,ZoneReturn,1
+ Non-Parent Node Connection,05.0.2 _ KELLERRAUM-05-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.0.2 _ KELLERRAUM-05-2,ZoneNode,1
+ Non-Parent Node Connection,05.0.2 _ KELLERRAUM-05-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.0.2 _ KELLERRAUM-05-2,ZoneInlet,1
+ Non-Parent Node Connection,05.0.2 _ KELLERRAUM-05-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.0.2 _ KELLERRAUM-05-2,ZoneReturn,1
+ Non-Parent Node Connection,05.0.3 _ FLUR-05-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.0.3 _ FLUR-05-1,ZoneNode,1
+ Non-Parent Node Connection,05.0.3 _ FLUR-05-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.0.3 _ FLUR-05-1,ZoneInlet,1
+ Non-Parent Node Connection,05.0.3 _ FLUR-05-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.0.3 _ FLUR-05-1,ZoneReturn,1
+ Non-Parent Node Connection,05.1.1 _ WOHNEN _ KOCHEN-05-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.1.1 _ WOHNEN _ KOCHEN-05-1,ZoneNode,1
+ Non-Parent Node Connection,05.1.1 _ WOHNEN _ KOCHEN-05-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.1.1 _ WOHNEN _ KOCHEN-05-1,ZoneInlet,1
+ Non-Parent Node Connection,05.1.1 _ WOHNEN _ KOCHEN-05-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.1.1 _ WOHNEN _ KOCHEN-05-1,ZoneReturn,1
+ Non-Parent Node Connection,05.1.2 _ WC-05-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.1.2 _ WC-05-1,ZoneNode,1
+ Non-Parent Node Connection,05.1.2 _ WC-05-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.1.2 _ WC-05-1,ZoneInlet,1
+ Non-Parent Node Connection,05.1.2 _ WC-05-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.1.2 _ WC-05-1,ZoneReturn,1
+ Non-Parent Node Connection,05.1.3 _ FLUR-05-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.1.3 _ FLUR-05-2,ZoneNode,1
+ Non-Parent Node Connection,05.1.3 _ FLUR-05-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.1.3 _ FLUR-05-2,ZoneInlet,1
+ Non-Parent Node Connection,05.1.3 _ FLUR-05-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,05.1.3 _ FLUR-05-2,ZoneReturn,1
+ Non-Parent Node Connection,5.1.1 _ WOHNEN _ KOCHEN-5-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.1.1 _ WOHNEN _ KOCHEN-5-1,ZoneNode,1
+ Non-Parent Node Connection,5.1.1 _ WOHNEN _ KOCHEN-5-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.1.1 _ WOHNEN _ KOCHEN-5-1,ZoneInlet,1
+ Non-Parent Node Connection,5.1.1 _ WOHNEN _ KOCHEN-5-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.1.1 _ WOHNEN _ KOCHEN-5-1,ZoneReturn,1
+ Non-Parent Node Connection,5.2.1 _ ZIMMER-5-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.1 _ ZIMMER-5-1 2,ZoneNode,1
+ Non-Parent Node Connection,5.2.1 _ ZIMMER-5-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.1 _ ZIMMER-5-1 2,ZoneInlet,1
+ Non-Parent Node Connection,5.2.1 _ ZIMMER-5-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.1 _ ZIMMER-5-1 2,ZoneReturn,1
+ Non-Parent Node Connection,5.2.1 _ ZIMMER-5-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.1 _ ZIMMER-5-1,ZoneNode,1
+ Non-Parent Node Connection,5.2.1 _ ZIMMER-5-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.1 _ ZIMMER-5-1,ZoneInlet,1
+ Non-Parent Node Connection,5.2.1 _ ZIMMER-5-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.1 _ ZIMMER-5-1,ZoneReturn,1
+ Non-Parent Node Connection,5.2.2 _ ZIMMER-5-2 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.2 _ ZIMMER-5-2 2,ZoneNode,1
+ Non-Parent Node Connection,5.2.2 _ ZIMMER-5-2 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.2 _ ZIMMER-5-2 2,ZoneInlet,1
+ Non-Parent Node Connection,5.2.2 _ ZIMMER-5-2 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.2 _ ZIMMER-5-2 2,ZoneReturn,1
+ Non-Parent Node Connection,5.2.2 _ ZIMMER-5-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.2 _ ZIMMER-5-2,ZoneNode,1
+ Non-Parent Node Connection,5.2.2 _ ZIMMER-5-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.2 _ ZIMMER-5-2,ZoneInlet,1
+ Non-Parent Node Connection,5.2.2 _ ZIMMER-5-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.2 _ ZIMMER-5-2,ZoneReturn,1
+ Non-Parent Node Connection,5.2.3 _ BAD _ WC-5-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.3 _ BAD _ WC-5-1 2,ZoneNode,1
+ Non-Parent Node Connection,5.2.3 _ BAD _ WC-5-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.3 _ BAD _ WC-5-1 2,ZoneInlet,1
+ Non-Parent Node Connection,5.2.3 _ BAD _ WC-5-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.3 _ BAD _ WC-5-1 2,ZoneReturn,1
+ Non-Parent Node Connection,5.2.3 _ BAD _ WC-5-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.3 _ BAD _ WC-5-1,ZoneNode,1
+ Non-Parent Node Connection,5.2.3 _ BAD _ WC-5-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.3 _ BAD _ WC-5-1,ZoneInlet,1
+ Non-Parent Node Connection,5.2.3 _ BAD _ WC-5-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.3 _ BAD _ WC-5-1,ZoneReturn,1
+ Non-Parent Node Connection,5.2.4 _ FLUR-5-3 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.4 _ FLUR-5-3 2,ZoneNode,1
+ Non-Parent Node Connection,5.2.4 _ FLUR-5-3 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.4 _ FLUR-5-3 2,ZoneInlet,1
+ Non-Parent Node Connection,5.2.4 _ FLUR-5-3 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.4 _ FLUR-5-3 2,ZoneReturn,1
+ Non-Parent Node Connection,5.2.4 _ FLUR-5-3 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.4 _ FLUR-5-3,ZoneNode,1
+ Non-Parent Node Connection,5.2.4 _ FLUR-5-3 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.4 _ FLUR-5-3,ZoneInlet,1
+ Non-Parent Node Connection,5.2.4 _ FLUR-5-3 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.2.4 _ FLUR-5-3,ZoneReturn,1
+ Non-Parent Node Connection,5.3.1 _ ZIMMER-5-3 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.1 _ ZIMMER-5-3 2,ZoneNode,1
+ Non-Parent Node Connection,5.3.1 _ ZIMMER-5-3 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.1 _ ZIMMER-5-3 2,ZoneInlet,1
+ Non-Parent Node Connection,5.3.1 _ ZIMMER-5-3 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.1 _ ZIMMER-5-3 2,ZoneReturn,1
+ Non-Parent Node Connection,5.3.1 _ ZIMMER-5-3 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.1 _ ZIMMER-5-3,ZoneNode,1
+ Non-Parent Node Connection,5.3.1 _ ZIMMER-5-3 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.1 _ ZIMMER-5-3,ZoneInlet,1
+ Non-Parent Node Connection,5.3.1 _ ZIMMER-5-3 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.1 _ ZIMMER-5-3,ZoneReturn,1
+ Non-Parent Node Connection,5.3.2 _ ZIMMER-5-4 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.2 _ ZIMMER-5-4 2,ZoneNode,1
+ Non-Parent Node Connection,5.3.2 _ ZIMMER-5-4 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.2 _ ZIMMER-5-4 2,ZoneInlet,1
+ Non-Parent Node Connection,5.3.2 _ ZIMMER-5-4 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.2 _ ZIMMER-5-4 2,ZoneReturn,1
+ Non-Parent Node Connection,5.3.2 _ ZIMMER-5-4 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.2 _ ZIMMER-5-4,ZoneNode,1
+ Non-Parent Node Connection,5.3.2 _ ZIMMER-5-4 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.2 _ ZIMMER-5-4,ZoneInlet,1
+ Non-Parent Node Connection,5.3.2 _ ZIMMER-5-4 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.2 _ ZIMMER-5-4,ZoneReturn,1
+ Non-Parent Node Connection,5.3.3 _ BAD _ WC-5-1 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.3 _ BAD _ WC-5-1 2,ZoneNode,1
+ Non-Parent Node Connection,5.3.3 _ BAD _ WC-5-1 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.3 _ BAD _ WC-5-1 2,ZoneInlet,1
+ Non-Parent Node Connection,5.3.3 _ BAD _ WC-5-1 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.3 _ BAD _ WC-5-1 2,ZoneReturn,1
+ Non-Parent Node Connection,5.3.3 _ BAD _ WC-5-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.3 _ BAD _ WC-5-1,ZoneNode,1
+ Non-Parent Node Connection,5.3.3 _ BAD _ WC-5-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.3 _ BAD _ WC-5-1,ZoneInlet,1
+ Non-Parent Node Connection,5.3.3 _ BAD _ WC-5-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.3 _ BAD _ WC-5-1,ZoneReturn,1
+ Non-Parent Node Connection,5.3.4 _ FLUR-5-4 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.4 _ FLUR-5-4 2,ZoneNode,1
+ Non-Parent Node Connection,5.3.4 _ FLUR-5-4 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.4 _ FLUR-5-4 2,ZoneInlet,1
+ Non-Parent Node Connection,5.3.4 _ FLUR-5-4 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.4 _ FLUR-5-4 2,ZoneReturn,1
+ Non-Parent Node Connection,5.3.4 _ FLUR-5-4 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.4 _ FLUR-5-4,ZoneNode,1
+ Non-Parent Node Connection,5.3.4 _ FLUR-5-4 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.4 _ FLUR-5-4,ZoneInlet,1
+ Non-Parent Node Connection,5.3.4 _ FLUR-5-4 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,5.3.4 _ FLUR-5-4,ZoneReturn,1
+ Non-Parent Node Connection,06.0.2 _ KELLERRAUM-06-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.0.2 _ KELLERRAUM-06-2,ZoneNode,1
+ Non-Parent Node Connection,06.0.2 _ KELLERRAUM-06-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.0.2 _ KELLERRAUM-06-2,ZoneInlet,1
+ Non-Parent Node Connection,06.0.2 _ KELLERRAUM-06-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.0.2 _ KELLERRAUM-06-2,ZoneReturn,1
+ Non-Parent Node Connection,06.0.3 _ FLUR-06-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.0.3 _ FLUR-06-1,ZoneNode,1
+ Non-Parent Node Connection,06.0.3 _ FLUR-06-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.0.3 _ FLUR-06-1,ZoneInlet,1
+ Non-Parent Node Connection,06.0.3 _ FLUR-06-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.0.3 _ FLUR-06-1,ZoneReturn,1
+ Non-Parent Node Connection,06.1.1 _ WOHNEN _ KOCHEN-06-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.1.1 _ WOHNEN _ KOCHEN-06-1,ZoneNode,1
+ Non-Parent Node Connection,06.1.1 _ WOHNEN _ KOCHEN-06-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.1.1 _ WOHNEN _ KOCHEN-06-1,ZoneInlet,1
+ Non-Parent Node Connection,06.1.1 _ WOHNEN _ KOCHEN-06-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.1.1 _ WOHNEN _ KOCHEN-06-1,ZoneReturn,1
+ Non-Parent Node Connection,06.1.2 _ WC-06-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.1.2 _ WC-06-1,ZoneNode,1
+ Non-Parent Node Connection,06.1.2 _ WC-06-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.1.2 _ WC-06-1,ZoneInlet,1
+ Non-Parent Node Connection,06.1.2 _ WC-06-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.1.2 _ WC-06-1,ZoneReturn,1
+ Non-Parent Node Connection,06.1.3 _ FLUR-06-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.1.3 _ FLUR-06-2,ZoneNode,1
+ Non-Parent Node Connection,06.1.3 _ FLUR-06-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.1.3 _ FLUR-06-2,ZoneInlet,1
+ Non-Parent Node Connection,06.1.3 _ FLUR-06-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,06.1.3 _ FLUR-06-2,ZoneReturn,1
+ Non-Parent Node Connection,07.0.2 _ KELLERRAUM-07-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.0.2 _ KELLERRAUM-07-2,ZoneNode,1
+ Non-Parent Node Connection,07.0.2 _ KELLERRAUM-07-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.0.2 _ KELLERRAUM-07-2,ZoneInlet,1
+ Non-Parent Node Connection,07.0.2 _ KELLERRAUM-07-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.0.2 _ KELLERRAUM-07-2,ZoneReturn,1
+ Non-Parent Node Connection,07.0.3 _ FLUR-07-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.0.3 _ FLUR-07-1,ZoneNode,1
+ Non-Parent Node Connection,07.0.3 _ FLUR-07-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.0.3 _ FLUR-07-1,ZoneInlet,1
+ Non-Parent Node Connection,07.0.3 _ FLUR-07-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.0.3 _ FLUR-07-1,ZoneReturn,1
+ Non-Parent Node Connection,07.1.2 _ WC-07-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.1.2 _ WC-07-1,ZoneNode,1
+ Non-Parent Node Connection,07.1.2 _ WC-07-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.1.2 _ WC-07-1,ZoneInlet,1
+ Non-Parent Node Connection,07.1.2 _ WC-07-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.1.2 _ WC-07-1,ZoneReturn,1
+ Non-Parent Node Connection,07.1.3 _ FLUR-07-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.1.3 _ FLUR-07-2,ZoneNode,1
+ Non-Parent Node Connection,07.1.3 _ FLUR-07-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.1.3 _ FLUR-07-2,ZoneInlet,1
+ Non-Parent Node Connection,07.1.3 _ FLUR-07-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,07.1.3 _ FLUR-07-2,ZoneReturn,1
+ Non-Parent Node Connection,08.0.2 _ KELLERRAUM-08-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.0.2 _ KELLERRAUM-08-2,ZoneNode,1
+ Non-Parent Node Connection,08.0.2 _ KELLERRAUM-08-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.0.2 _ KELLERRAUM-08-2,ZoneInlet,1
+ Non-Parent Node Connection,08.0.2 _ KELLERRAUM-08-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.0.2 _ KELLERRAUM-08-2,ZoneReturn,1
+ Non-Parent Node Connection,08.0.3 _ FLUR-08-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.0.3 _ FLUR-08-1,ZoneNode,1
+ Non-Parent Node Connection,08.0.3 _ FLUR-08-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.0.3 _ FLUR-08-1,ZoneInlet,1
+ Non-Parent Node Connection,08.0.3 _ FLUR-08-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.0.3 _ FLUR-08-1,ZoneReturn,1
+ Non-Parent Node Connection,08.1.1 _ WOHNEN _ KOCHEN-08-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.1.1 _ WOHNEN _ KOCHEN-08-1,ZoneNode,1
+ Non-Parent Node Connection,08.1.1 _ WOHNEN _ KOCHEN-08-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.1.1 _ WOHNEN _ KOCHEN-08-1,ZoneInlet,1
+ Non-Parent Node Connection,08.1.1 _ WOHNEN _ KOCHEN-08-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.1.1 _ WOHNEN _ KOCHEN-08-1,ZoneReturn,1
+ Non-Parent Node Connection,08.1.2 _ WC-08-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.1.2 _ WC-08-1,ZoneNode,1
+ Non-Parent Node Connection,08.1.2 _ WC-08-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.1.2 _ WC-08-1,ZoneInlet,1
+ Non-Parent Node Connection,08.1.2 _ WC-08-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.1.2 _ WC-08-1,ZoneReturn,1
+ Non-Parent Node Connection,08.1.3 _ FLUR-08-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.1.3 _ FLUR-08-2,ZoneNode,1
+ Non-Parent Node Connection,08.1.3 _ FLUR-08-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.1.3 _ FLUR-08-2,ZoneInlet,1
+ Non-Parent Node Connection,08.1.3 _ FLUR-08-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,08.1.3 _ FLUR-08-2,ZoneReturn,1
+ Non-Parent Node Connection,09.0.2 _ KELLERRAUM-09-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.0.2 _ KELLERRAUM-09-2,ZoneNode,1
+ Non-Parent Node Connection,09.0.2 _ KELLERRAUM-09-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.0.2 _ KELLERRAUM-09-2,ZoneInlet,1
+ Non-Parent Node Connection,09.0.2 _ KELLERRAUM-09-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.0.2 _ KELLERRAUM-09-2,ZoneReturn,1
+ Non-Parent Node Connection,09.0.3 _ FLUR-09-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.0.3 _ FLUR-09-1,ZoneNode,1
+ Non-Parent Node Connection,09.0.3 _ FLUR-09-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.0.3 _ FLUR-09-1,ZoneInlet,1
+ Non-Parent Node Connection,09.0.3 _ FLUR-09-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.0.3 _ FLUR-09-1,ZoneReturn,1
+ Non-Parent Node Connection,09.1.1 _ WOHNEN _ KOCHEN-09-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.1.1 _ WOHNEN _ KOCHEN-09-1,ZoneNode,1
+ Non-Parent Node Connection,09.1.1 _ WOHNEN _ KOCHEN-09-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.1.1 _ WOHNEN _ KOCHEN-09-1,ZoneInlet,1
+ Non-Parent Node Connection,09.1.1 _ WOHNEN _ KOCHEN-09-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.1.1 _ WOHNEN _ KOCHEN-09-1,ZoneReturn,1
+ Non-Parent Node Connection,09.1.2 _ WC-09-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.1.2 _ WC-09-1,ZoneNode,1
+ Non-Parent Node Connection,09.1.2 _ WC-09-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.1.2 _ WC-09-1,ZoneInlet,1
+ Non-Parent Node Connection,09.1.2 _ WC-09-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,09.1.2 _ WC-09-1,ZoneReturn,1
+ Non-Parent Node Connection,10.0.2 _ KELLERRAUM-10-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.0.2 _ KELLERRAUM-10-2,ZoneNode,1
+ Non-Parent Node Connection,10.0.2 _ KELLERRAUM-10-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.0.2 _ KELLERRAUM-10-2,ZoneInlet,1
+ Non-Parent Node Connection,10.0.2 _ KELLERRAUM-10-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.0.2 _ KELLERRAUM-10-2,ZoneReturn,1
+ Non-Parent Node Connection,10.0.3 _ FLUR-10-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.0.3 _ FLUR-10-1,ZoneNode,1
+ Non-Parent Node Connection,10.0.3 _ FLUR-10-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.0.3 _ FLUR-10-1,ZoneInlet,1
+ Non-Parent Node Connection,10.0.3 _ FLUR-10-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.0.3 _ FLUR-10-1,ZoneReturn,1
+ Non-Parent Node Connection,10.1.2 _ WC-10-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.1.2 _ WC-10-1,ZoneNode,1
+ Non-Parent Node Connection,10.1.2 _ WC-10-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.1.2 _ WC-10-1,ZoneInlet,1
+ Non-Parent Node Connection,10.1.2 _ WC-10-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.1.2 _ WC-10-1,ZoneReturn,1
+ Non-Parent Node Connection,10.1.3 _ FLUR-10-2 2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.1.3 _ FLUR-10-2 2,ZoneNode,1
+ Non-Parent Node Connection,10.1.3 _ FLUR-10-2 2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.1.3 _ FLUR-10-2 2,ZoneInlet,1
+ Non-Parent Node Connection,10.1.3 _ FLUR-10-2 2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.1.3 _ FLUR-10-2 2,ZoneReturn,1
+ Non-Parent Node Connection,10.1.3 _ FLUR-10-2 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.1.3 _ FLUR-10-2,ZoneNode,1
+ Non-Parent Node Connection,10.1.3 _ FLUR-10-2 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.1.3 _ FLUR-10-2,ZoneInlet,1
+ Non-Parent Node Connection,10.1.3 _ FLUR-10-2 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,10.1.3 _ FLUR-10-2,ZoneReturn,1
+ Non-Parent Node Connection,067.1.1 _ WOHNEN _ KOCHEN-07-1 AIR NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,067.1.1 _ WOHNEN _ KOCHEN-07-1,ZoneNode,1
+ Non-Parent Node Connection,067.1.1 _ WOHNEN _ KOCHEN-07-1 SUPPLY NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,067.1.1 _ WOHNEN _ KOCHEN-07-1,ZoneInlet,1
+ Non-Parent Node Connection,067.1.1 _ WOHNEN _ KOCHEN-07-1 RETURN NODE,ZONEHVAC:EQUIPMENTCONNECTIONS,067.1.1 _ WOHNEN _ KOCHEN-07-1,ZoneReturn,1
+ Non-Parent Node Connection,01.0.2 _ KELLERRAUM-01-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,01.0.2 _ KELLERRAUM-01-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,01.0.3 _ FLUR-01-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,01.0.3 _ FLUR-01-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,01.1.1 _ WOHNEN _ KOCHEN-01-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,01.1.1 _ WOHNEN _ KOCHEN-01-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,01.1.2 _ WC-01-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,01.1.2 _ WC-01-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,01.1.3 _ FLUR-01-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,01.1.3 _ FLUR-01-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.2.1 _ ZIMMER-1-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.1 _ ZIMMER-1-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.2.1 _ ZIMMER-1-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.1 _ ZIMMER-1-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.2.2 _ ZIMMER-1-2 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.2 _ ZIMMER-1-2 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.2.2 _ ZIMMER-1-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.2 _ ZIMMER-1-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.2.3 _ BAD _ WC-1-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.3 _ BAD _ WC-1-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.2.3 _ BAD _ WC-1-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.3 _ BAD _ WC-1-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.2.4 _ FLUR-1-3 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.4 _ FLUR-1-3 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.2.4 _ FLUR-1-3 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.2.4 _ FLUR-1-3 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.3.1 _ ZIMMER-1-3 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.1 _ ZIMMER-1-3 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.3.1 _ ZIMMER-1-3 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.1 _ ZIMMER-1-3 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.3.2 _ ZIMMER-1-4 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.2 _ ZIMMER-1-4 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.3.2 _ ZIMMER-1-4 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.2 _ ZIMMER-1-4 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.3.3 _ BAD _ WC-1-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.3 _ BAD _ WC-1-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.3.3 _ BAD _ WC-1-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.3 _ BAD _ WC-1-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.3.4 _ FLUR-1-4 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.4 _ FLUR-1-4 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,1.3.4 _ FLUR-1-4 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,1.3.4 _ FLUR-1-4 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,02.0.2 _ KELLERRAUM-02-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,02.0.2 _ KELLERRAUM-02-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,02.0.3 _ FLUR-02-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,02.0.3 _ FLUR-02-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,02.1.1 _ WOHNEN _ KOCHEN-02-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,02.1.1 _ WOHNEN _ KOCHEN-02-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,02.1.2 _ WC-02-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,02.1.2 _ WC-02-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,02.1.3 _ FLUR-02-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,02.1.3 _ FLUR-02-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.2.1 _ ZIMMER-2-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.1 _ ZIMMER-2-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.2.1 _ ZIMMER-2-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.1 _ ZIMMER-2-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.2.2 _ ZIMMER-2-2 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.2 _ ZIMMER-2-2 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.2.2 _ ZIMMER-2-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.2 _ ZIMMER-2-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.2.3 _ BAD _ WC-2-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.3 _ BAD _ WC-2-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.2.3 _ BAD _ WC-2-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.3 _ BAD _ WC-2-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.2.4 _ FLUR-2-3 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.4 _ FLUR-2-3 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.2.4 _ FLUR-2-3 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.2.4 _ FLUR-2-3 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.3.1 _ ZIMMER-2-3 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.1 _ ZIMMER-2-3 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.3.1 _ ZIMMER-2-3 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.1 _ ZIMMER-2-3 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.3.2 _ ZIMMER-2-4 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.2 _ ZIMMER-2-4 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.3.2 _ ZIMMER-2-4 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.2 _ ZIMMER-2-4 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.3.3 _ BAD _ WC-2-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.3 _ BAD _ WC-2-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.3.3 _ BAD _ WC-2-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.3 _ BAD _ WC-2-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.3.4 _ FLUR-2-4 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.4 _ FLUR-2-4 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,2.3.4 _ FLUR-2-4 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,2.3.4 _ FLUR-2-4 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,03.0.2 _ KELLERRAUM-03-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,03.0.2 _ KELLERRAUM-03-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,03.0.3 _ FLUR-03-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,03.0.3 _ FLUR-03-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,03.1.1 _ WOHNEN _ KOCHEN-03-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,03.1.1 _ WOHNEN _ KOCHEN-03-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,03.1.2 _ WC-03-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,03.1.2 _ WC-03-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,03.1.3 _ FLUR-03-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,03.1.3 _ FLUR-03-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.2.1 _ ZIMMER-3-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.1 _ ZIMMER-3-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.2.1 _ ZIMMER-3-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.1 _ ZIMMER-3-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.2.2 _ ZIMMER-3-2 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.2 _ ZIMMER-3-2 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.2.2 _ ZIMMER-3-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.2 _ ZIMMER-3-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.2.3 _ BAD _ WC-3-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.3 _ BAD _ WC-3-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.2.3 _ BAD _ WC-3-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.3 _ BAD _ WC-3-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.2.4 _ FLUR-3-3 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.4 _ FLUR-3-3 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.2.4 _ FLUR-3-3 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.2.4 _ FLUR-3-3 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.3.1 _ ZIMMER-3-3 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.1 _ ZIMMER-3-3 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.3.1 _ ZIMMER-3-3 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.1 _ ZIMMER-3-3 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.3.2 _ ZIMMER-3-4 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.2 _ ZIMMER-3-4 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.3.2 _ ZIMMER-3-4 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.2 _ ZIMMER-3-4 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.3.3 _ BAD _ WC-3-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.3 _ BAD _ WC-3-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.3.3 _ BAD _ WC-3-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.3 _ BAD _ WC-3-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.3.4 _ FLUR-3-4 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.4 _ FLUR-3-4 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,3.3.4 _ FLUR-3-4 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,3.3.4 _ FLUR-3-4 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,04.0.2 _ KELLERRAUM-04-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,04.0.2 _ KELLERRAUM-04-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,04.0.3 _ FLUR-04-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,04.0.3 _ FLUR-04-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,04.1.1 _ WOHNEN _ KOCHEN-04-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,04.1.1 _ WOHNEN _ KOCHEN-04-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,04.1.2 _ WC-04-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,04.1.2 _ WC-04-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,04.1.3 _ FLUR-04-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,04.1.3 _ FLUR-04-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.2.1 _ ZIMMER-4-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.1 _ ZIMMER-4-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.2.1 _ ZIMMER-4-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.1 _ ZIMMER-4-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.2.2 _ ZIMMER-4-2 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.2 _ ZIMMER-4-2 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.2.2 _ ZIMMER-4-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.2 _ ZIMMER-4-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.2.3 _ BAD _ WC-4-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.3 _ BAD _ WC-4-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.2.3 _ BAD _ WC-4-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.3 _ BAD _ WC-4-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.2.4 _ FLUR-4-3 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.4 _ FLUR-4-3 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.2.4 _ FLUR-4-3 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.2.4 _ FLUR-4-3 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.3.1 _ ZIMMER-4-3 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.1 _ ZIMMER-4-3 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.3.1 _ ZIMMER-4-3 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.1 _ ZIMMER-4-3 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.3.2 _ ZIMMER-4-4 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.2 _ ZIMMER-4-4 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.3.2 _ ZIMMER-4-4 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.2 _ ZIMMER-4-4 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.3.3 _ BAD _ WC-4-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.3 _ BAD _ WC-4-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.3.3 _ BAD _ WC-4-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.3 _ BAD _ WC-4-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.3.4 _ FLUR-4-4 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.4 _ FLUR-4-4 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,4.3.4 _ FLUR-4-4 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,4.3.4 _ FLUR-4-4 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,05.0.2 _ KELLERRAUM-05-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,05.0.2 _ KELLERRAUM-05-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,05.0.3 _ FLUR-05-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,05.0.3 _ FLUR-05-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,05.1.1 _ WOHNEN _ KOCHEN-05-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,05.1.1 _ WOHNEN _ KOCHEN-05-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,05.1.2 _ WC-05-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,05.1.2 _ WC-05-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,05.1.3 _ FLUR-05-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,05.1.3 _ FLUR-05-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.1.1 _ WOHNEN _ KOCHEN-5-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.1.1 _ WOHNEN _ KOCHEN-5-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.2.1 _ ZIMMER-5-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.1 _ ZIMMER-5-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.2.1 _ ZIMMER-5-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.1 _ ZIMMER-5-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.2.2 _ ZIMMER-5-2 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.2 _ ZIMMER-5-2 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.2.2 _ ZIMMER-5-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.2 _ ZIMMER-5-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.2.3 _ BAD _ WC-5-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.3 _ BAD _ WC-5-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.2.3 _ BAD _ WC-5-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.3 _ BAD _ WC-5-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.2.4 _ FLUR-5-3 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.4 _ FLUR-5-3 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.2.4 _ FLUR-5-3 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.2.4 _ FLUR-5-3 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.3.1 _ ZIMMER-5-3 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.1 _ ZIMMER-5-3 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.3.1 _ ZIMMER-5-3 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.1 _ ZIMMER-5-3 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.3.2 _ ZIMMER-5-4 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.2 _ ZIMMER-5-4 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.3.2 _ ZIMMER-5-4 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.2 _ ZIMMER-5-4 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.3.3 _ BAD _ WC-5-1 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.3 _ BAD _ WC-5-1 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.3.3 _ BAD _ WC-5-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.3 _ BAD _ WC-5-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.3.4 _ FLUR-5-4 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.4 _ FLUR-5-4 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,5.3.4 _ FLUR-5-4 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,5.3.4 _ FLUR-5-4 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,06.0.2 _ KELLERRAUM-06-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,06.0.2 _ KELLERRAUM-06-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,06.0.3 _ FLUR-06-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,06.0.3 _ FLUR-06-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,06.1.1 _ WOHNEN _ KOCHEN-06-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,06.1.1 _ WOHNEN _ KOCHEN-06-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,06.1.2 _ WC-06-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,06.1.2 _ WC-06-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,06.1.3 _ FLUR-06-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,06.1.3 _ FLUR-06-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,07.0.2 _ KELLERRAUM-07-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,07.0.2 _ KELLERRAUM-07-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,07.0.3 _ FLUR-07-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,07.0.3 _ FLUR-07-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,07.1.2 _ WC-07-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,07.1.2 _ WC-07-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,07.1.3 _ FLUR-07-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,07.1.3 _ FLUR-07-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,08.0.2 _ KELLERRAUM-08-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,08.0.2 _ KELLERRAUM-08-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,08.0.3 _ FLUR-08-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,08.0.3 _ FLUR-08-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,08.1.1 _ WOHNEN _ KOCHEN-08-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,08.1.1 _ WOHNEN _ KOCHEN-08-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,08.1.2 _ WC-08-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,08.1.2 _ WC-08-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,08.1.3 _ FLUR-08-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,08.1.3 _ FLUR-08-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,09.0.2 _ KELLERRAUM-09-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,09.0.2 _ KELLERRAUM-09-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,09.0.3 _ FLUR-09-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,09.0.3 _ FLUR-09-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,09.1.1 _ WOHNEN _ KOCHEN-09-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,09.1.1 _ WOHNEN _ KOCHEN-09-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,09.1.2 _ WC-09-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,09.1.2 _ WC-09-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,10.0.2 _ KELLERRAUM-10-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,10.0.2 _ KELLERRAUM-10-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,10.0.3 _ FLUR-10-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,10.0.3 _ FLUR-10-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,10.1.2 _ WC-10-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,10.1.2 _ WC-10-1 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,10.1.3 _ FLUR-10-2 2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,10.1.3 _ FLUR-10-2 2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,10.1.3 _ FLUR-10-2 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,10.1.3 _ FLUR-10-2 IDEAL LOADS,Outlet,1
+ Non-Parent Node Connection,067.1.1 _ WOHNEN _ KOCHEN-07-1 SUPPLY NODE,ZONEHVAC:IDEALLOADSAIRSYSTEM,067.1.1 _ WOHNEN _ KOCHEN-07-1 IDEAL LOADS,Outlet,1
